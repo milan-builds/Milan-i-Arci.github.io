@@ -1,0 +1,96 @@
+<!doctype html><canvas id=c></canvas><canvas id=o></canvas><script>
+const FS=`#version 300 es
+precision highp float;
+uniform sampler2D A,Ad,B,Bd;uniform vec2 E;uniform vec4 oa,ob;/* okvir u udelu ekrana: x,y,w,h */
+uniform vec2 za,zb;uniform vec4 ka,kb;/* zum, prilaz, pomak x, pomak y */uniform float p;uniform int nacin;uniform float usko;uniform vec4 fa,fb;
+out vec4 iz;
+float h(vec2 p){p=fract(p*vec2(123.34,345.45));p+=dot(p,p+34.345);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*f*(f*(f*6.-15.)+10.);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
+float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<6;i++){s+=a*n(p);p=mat2(1.6,1.2,-1.2,1.6)*p+3.7;a*=.5;}return s;}
+vec3 slika(sampler2D S,sampler2D D,vec2 px,vec4 o,vec2 z0,vec4 k,vec4 f){
+  vec2 u=(px/E-o.xy)/o.zw,g=u;u=z0+(u-z0)/k.x;vec2 v=k.zw+(u-z0)*k.y;
+  float z=1.,dz=1./40.,d=0.,pz=1.,pd=0.;vec2 q=u;
+  if(abs(k.y)+abs(k.z)+abs(k.w)>.0001){for(int i=0;i<41;i++){q=u-v*(z-.45);d=texture(D,q).r;if(d>=z)break;pz=z;pd=d;z-=dz;}
+  float a=pz-pd,b=d-z;z=mix(pz,z,clamp(a/max(a+b,1e-4),0.,1.));q=u-v*(z-.45);}
+  vec3 c=texture(S,q,-.6).rgb;
+  /* ivice fotografije tonu u mrak strane */
+  vec2 e0=(px/E-o.xy)*vec2(E.x/E.y,1.),e1=(o.xy+o.zw-px/E)*vec2(E.x/E.y,1.);
+  float m=mix(1.,smoothstep(0.,.42,e0.x),f.x)*mix(1.,smoothstep(0.,.3,e0.y),f.y)*mix(1.,smoothstep(0.,.42,e1.x),f.z)*mix(1.,smoothstep(0.,.3,e1.y),f.w);
+  vec3 mr=vec3(.024,.066,.048);c=mix(mr,c,m);
+  /* mesto za tekst */
+  vec2 s=px/E;float t=usko>.5?max(smoothstep(.46,.0,s.y)*.94,smoothstep(.86,1.,s.y)*.7):smoothstep(.60,.02,s.x)*.90;
+  return max(mix(c,mr,t),mr*.9);
+}
+void main(){
+  vec2 px=vec2(gl_FragCoord.x,E.y-gl_FragCoord.y),s=px/E,w=px/min(E.x,E.y);
+  vec3 b=slika(B,Bd,px,ob,zb,kb,fb);
+  if(nacin==9){iz=vec4(b,1);return;}
+  if(nacin==0){ /* snimak gori: žar jede sliku od plamena ka ivicama */
+    vec2 c0=usko>.5?vec2(.52,.64):vec2(.70,.56);vec2 r=(s-c0)*vec2(E.x/E.y,1.)/(usko>.5?1.:1.35);
+    float ne=fbm(w*3.1)*.62+fbm(w*11.+9.)*.26+fbm(w*34.)*.10,d=length(r)*.86+(ne-.47)*.95;
+    float g=mix(-.16,usko>.5?.84:1.22,pow(p,.92)),x=g-d; /* x>0 izgorelo */
+    float aa=.0022;float rup=smoothstep(-aa,aa,x);
+    float ugl=smoothstep(-.115,-.006,x)*(1.-rup),fin=fbm(w*52.);
+    float zar=smoothstep(-.040,-.001,x)*(1.-rup),lin=exp(-pow((x+.004)/.0052,2.));
+    float pega=smoothstep(.56,.78,fin)*smoothstep(-.10,-.02,x)*(1.-rup);
+    vec3 e=vec3(1.,.34,.06)*zar*(.25+1.1*fin)+vec3(1.,.72,.30)*lin*(.7+.7*fin)*1.25+vec3(1.,.40,.08)*pega*.9;
+    /* svetlost žara pada na jelo iza */
+    float sjaj=exp(-max(x,0.)/.10)*rup;vec3 u=b*(1.+sjaj*vec3(1.0,.42,.12))+sjaj*vec3(.10,.035,.008);
+    /* iskre */
+    float isk=0.;for(int i=0;i<3;i++){float k=float(i);vec2 q=w*vec2(9.+k*5.)+vec2(sin(w.y*5.+k+p*7.)*.35,p*(9.+k*5.));vec2 id=floor(q),f=fract(q)-.5;f-=(vec2(h(id+k*3.),h(id+7.+k))-.5)*.7;
+      float bl=step(.80,h(id+k*11.));isk+=bl*smoothstep(.055,.0,length(f*vec2(1.,.38+.3*h(id+2.))))*(.5+h(id+4.));}
+    isk*=smoothstep(.34,.0,abs(x+.05))*smoothstep(0.,.08,p)*smoothstep(1.,.86,p);
+    float al=max(max(rup,ugl*.96),clamp(max(e.r,isk),0.,1.));
+    vec3 c=mix(vec3(.010,.006,.004)*1.,u,rup)*max(rup,ugl)+e+vec3(1.,.66,.26)*isk*1.4;
+    al=mix(al,1.,smoothstep(.93,1.,p));iz=vec4(clamp(c/max(al,.001),0.,1.),al);return;}
+  vec3 a=slika(A,Ad,px,oa,za,ka,fa);
+  if(nacin==1){ /* para se diže iz činije kao zavesa; ispod nje je već biftek, iznad nje još čorba */
+    vec2 r=vec2((s.x-(usko>.5?.5:.68))*E.x/E.y,s.y);
+    vec2 q=vec2(w.x*2.1,w.y*.78+p*1.9);vec2 v=vec2(fbm(q+p*.5),fbm(q+5.2-p*.3))-.5;float f=fbm(q+v*1.15);
+    vec2 q2=vec2(w.x*5.2+v.x*2.4,w.y*1.5+p*3.4);float f2=fbm(q2+v*1.4); /* tanji pramenovi */
+    float y=1.-s.y,fr=mix(-.42,1.50,p)-abs(r.x)*abs(r.x)*.16+(f-.48)*.62; /* visina do koje je para stigla */
+    float d=y-fr,pojas=smoothstep(.44,.02,d)*smoothstep(-.62,-.02,d);
+    float gus=pojas*smoothstep(.30,.80,f*.55+f2*.50);
+    float me=smoothstep(.07,-.09,d+(f2-.5)*.34);vec3 c=mix(a,b,me);
+    float se=fbm(q+v*1.15+vec2(.07,.10))-f;
+    vec3 pa=mix(vec3(.60,.58,.52),vec3(.98,.95,.88),smoothstep(0.,1.,.55+(f2-.5)*1.1-se*2.2));
+    float o=clamp(gus*1.12+.62*exp(-pow(d/.13,2.))*(.55+.6*f2),0.,1.);o=o*o*(3.-2.*o)*.86;c=c*(1.-.72*o)+pa*o*.86;iz=vec4(min(c,1.),1);return;}
+  /* šećer u prahu: tanke niti zrnaca padaju odozgo, a tamo gde padnu ostaje krempita */
+  vec2 zp=px*900./E.y; /* zrno iste veličine na svakoj slici */
+  float ne=fbm(vec2(w.x*3.2,w.y*.9-p*1.1)),fr=mix(-.45,1.55,p)+(ne-.48)*.75,d=s.y-fr;
+  float pojas=smoothstep(.16,-.06,d)*smoothstep(-.62,-.10,d);
+  float nit=n(vec2(zp.x*.80,zp.y*.030-p*30.))*.30+n(vec2(zp.x*1.3,zp.y*.09-p*60.))*.22+n(vec2(zp.x*.050,zp.y*.006-p*7.))*.30+fbm(vec2(zp.x*.012,zp.y*.006-p*4.))*.18;
+  float zr=n(zp*1.15+vec2(0.,-p*900.)),zr2=n(zp*.62+vec2(7.,-p*620.));
+  float prah=pojas*(.30+.72*smoothstep(.34,.64,nit));
+  prah+=.34*exp(-pow((d+.145)/.11,2.));float zrna=smoothstep(.60,.80,zr)*.7+smoothstep(.72,.86,zr2)*.9; /* pojedinačna zrna na ivici zavese */
+  float ivica=smoothstep(.42,.0,d)*smoothstep(-.95,-.30,d);
+  float gus=clamp(prah*(.62+.62*zr)+ivica*zrna*smoothstep(.36,.62,nit)*.85,0.,.92);
+  float me=smoothstep(-.10,-.19,d+(nit-.5)*.22);
+  vec3 pr=mix(vec3(.66,.64,.60),vec3(.99,.97,.92),clamp(nit*.75+zr*.42,0.,1.));
+  float krajevi=smoothstep(0.,.06,p)*smoothstep(1.,.93,p);
+  vec3 c=mix(mix(a,b,me),pr,gus*mix(krajevi,1.,step(.06,p)*step(p,.93)));iz=vec4(min(c,1.),1);
+}`;
+const VS='#version 300 es\nvoid main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0,1);}';
+const c=document.getElementById('c'),o=document.getElementById('o'),gl=c.getContext('webgl2',{alpha:true,premultipliedAlpha:false,preserveDrawingBuffer:true,antialias:false});
+const pr=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]]){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))document.title='ERR '+gl.getShaderInfoLog(x);gl.attachShader(pr,x)}gl.linkProgram(pr);gl.useProgram(pr);gl.bindVertexArray(gl.createVertexArray());
+const U=n=>gl.getUniformLocation(pr,n),T={};
+async function tx(n){for(const f of[n+'.jpg',n+'-d.png']){const i=new Image;i.src=f;await i.decode();const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB8,gl.RGB,gl.UNSIGNED_BYTE,i);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);T[f.split('.')[0]]=t}T[n]._=1}
+/* gde žiža fotografije stoji u kadru */
+const J={corba:{o:1.5,z:[.425,.44],s:[.70,.53,.94],u:[.5,.665,1.75]},biftek:{o:1.5,z:[.60,.56],s:[.70,.55,1.12],u:[.52,.67,1.95]},krempita:{o:2/3,z:[.50,.70],s:[.70,.64,.74],u:[.5,.665,1.28]}};
+function okv(n,W,H,us){const j=J[n],m=us?j.u:j.s,w=m[2],h=w*W/j.o/H;return[m[0]-j.z[0]*w,m[1]-j.z[1]*h,w,h]}
+const ec=x=>1-Math.pow(1-x,3),ei=x=>x*x*x,S1=1.07;
+window.kadar=async function(W,H,us,a,b,mode,p,Q,ss){
+  const w=Math.round(W*ss),h=Math.round(H*ss);if(c.width!=w||c.height!=h){c.width=w;c.height=h}gl.viewport(0,0,w,h);
+  for(const n of[a,b])if(!T[n])await tx(n);
+  [[a,'A',0],[a+'-d','Ad',1],[b,'B',2],[b+'-d','Bd',3]].forEach(([t,u,i])=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,T[t]);gl.uniform1i(U(u),i)});
+  const ra=okv(a,W,H,us),rb=okv(b,W,H,us),iv=r=>[r[0]>.002?1:0,r[1]>.002?1:0,r[0]+r[2]<.998?1:0,r[1]+r[3]<.998?1:0];
+  gl.uniform2f(U('E'),w,h);gl.uniform4f(U('oa'),...ra);gl.uniform4f(U('ob'),...rb);gl.uniform4f(U('fa'),...iv(ra));gl.uniform4f(U('fb'),...iv(rb));gl.uniform2f(U('za'),...J[a].z);gl.uniform2f(U('zb'),...J[b].z);
+  /* odlazak ubrzava ka jelu, dolazak se smiruje iz krupnog kadra */
+  const od=ei(p),dol=1-ec(Math.max(0,mode==0?p:(p-.25)/.75)),kr=[.10,.85,.38][mode]||0;
+  gl.uniform4f(U('ka'),S1*(1+.55*od),.42*od,0,-.02*od);
+  if(mode==9)gl.uniform4f(U('kb'),1,0,0,0);else gl.uniform4f(U('kb'),1+kr*dol,.30*dol,(mode==1?-.055:.045)*dol,mode==0?-.03*dol:.02*dol);
+  gl.uniform1f(U('p'),p);gl.uniform1i(U('nacin'),mode);gl.uniform1f(U('usko'),us?1:0);gl.drawArrays(gl.TRIANGLES,0,3);gl.finish();
+  o.width=W;o.height=H;const x=o.getContext('2d');x.imageSmoothingQuality='high';x.clearRect(0,0,W,H);x.drawImage(c,0,0,W,H);
+  return (await new Promise(r=>o.toBlob(b=>{const f=new FileReader;f.onload=()=>r(f.result.split(',')[1]);f.readAsDataURL(b)},'image/webp',Q)));
+}
+</script>

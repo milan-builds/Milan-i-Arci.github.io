@@ -1,0 +1,4 @@
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http'),path=require('path');
+(async()=>{const s=http.createServer((q,r)=>fs.readFile(path.join(__dirname,q.url.split('?')[0]),(e,d)=>{r.writeHead(e?404:200,{'content-type':q.url.endsWith('html')?'text/html':q.url.endsWith('js')?'text/javascript':'image/png'});r.end(d)})).listen(0);
+const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await b.newPage();p.on('pageerror',e=>console.log(String(e)));await p.goto('http://localhost:'+s.address().port+'/sala.html');
+const K=[9,13,17.8,18.5,19.2,20,21];for(let i=0;i<7;i++){for(const[x,W,H,k]of[['',2400,1600,[0,1]],['-m',1500,1430,[.06,.6993]]]){fs.writeFileSync(`kadrovi/sala-${i}${x}.webp`,Buffer.from(await p.evaluate(a=>kadar(...a),[K[i],W,H,k]),'base64'))}}await b.close();s.close()})();

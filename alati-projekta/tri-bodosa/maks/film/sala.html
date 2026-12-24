@@ -1,0 +1,7 @@
+<!doctype html><canvas id=c></canvas><canvas id=o></canvas><script src=dubina.js></script><script>
+const SV=[[9,[.84,.94,1.05],[.98,1,1.05],0,0,.05],[13,[1.08,1.04,.98],[1.08,1.08,1.06],0,0,0],[17.8,[1.02,.82,.60],[1.18,.74,.40],.35,0,1],[19.2,[.50,.45,.44],[.42,.36,.50],.72,.30,.45],[20,[.33,.33,.37],[.14,.21,.37],1.1,.75,.05],[21,[.27,.28,.27],[.024,.05,.072],1.2,1.1,0]];
+function iz(x){let i=1;while(i<SV.length-1&&x>SV[i][0])i++;const a=SV[i-1],b=SV[i],k=(x-a[0])/(b[0]-a[0]);return a.map((v,n)=>Array.isArray(v)?v.map((q,m)=>q+(b[n][m]-q)*k):v+(b[n]-v)*k)}
+let S;const c=document.getElementById('c'),o=document.getElementById('o');const g0=c.getContext.bind(c);c.getContext=(t,a)=>g0(t,{...a,preserveDrawingBuffer:true});
+window.kadar=async function(h,W,H,k){S=S||await TBDubina.sala(c,['sala.jpg','sala-d.png','sala-m.png']);const w=2600,v=1733;if(c.width!=w)S.velicina(w,v,1);const l=iz(h);S.crtaj([0,0,w,v],[0,0],{A:l[1],N:l[2],G:l[3],S:l[4],zlat:l[5]},900);
+o.width=W;o.height=H;const x=o.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(c,k[0]*w,0,k[1]*w,v,0,0,W,H);return o.toDataURL('image/webp',.97).split(',')[1]}
+</script>

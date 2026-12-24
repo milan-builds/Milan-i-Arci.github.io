@@ -1,0 +1,417 @@
+0|Palma — café & bar, Sombor|Palma — kávézó és bár, Zombor|Palma — Café-Bar, Sombor|Palma — кафе-бар, Сомбор|Palma — kaviareň a bar, Sombor|Palma — cafenea și bar, Sombor
+1|Palma café-bar in the centre of Sombor: Serbian coffee, tea, beer and wine. Open daily 08–24, Kralja Petra I 2.|Palma kávézó és bár Zombor központjában: szerb kávé, tea, sör és bor. Minden nap 8–24, Kralja Petra I 2.|Café-Bar Palma im Zentrum von Sombor: serbischer Mokka, Tee, Bier und Wein. Täglich 8–24 Uhr, Kralja Petra I 2.|Кафе-бар Palma в центре Сомбора: сербский кофе, чай, пиво и вино. Ежедневно 08–24, Kralja Petra I 2.|Kaviareň a bar Palma v centre Sombora: srbská káva, čaj, pivo a víno. Denne 8–24, Kralja Petra I 2.|Cafenea-bar Palma în centrul orașului Sombor: cafea sârbească, ceai, bere și vin. Zilnic 08–24, Kralja Petra I 2.
+3|Open now · until midnight|Most nyitva · 24 óráig|Jetzt geöffnet · bis 24 Uhr|Сейчас открыто · до 24:00|Teraz otvorené · do 24:00|Deschis acum · până la 24:00
+5|Main navigation|Fő navigáció|Hauptnavigation|Главная навигация|Hlavná navigácia|Navigare principală
+6|Menu|Menü|Menü|Меню|Menu|Meniu
+7|Price list|Árlista|Preisliste|Цены|Cenník|Prețuri
+8|About us|Rólunk|Über uns|О нас|O nás|Despre noi
+9|Reviews|Vélemények|Bewertungen|Отзывы|Recenzie|Recenzii
+10|Contact|Kapcsolat|Kontakt|Контакты|Kontakt|Contact
+11|Call|Hívás|Anrufen|Позвонить|Zavolať|Sunați
+12|Call 069 420 3957|Hívás: 069 420 3957|069 420 3957 anrufen|Позвонить 069 420 3957|Zavolať 069 420 3957|Sunați la 069 420 3957
+13|4.6 on Google Maps|4,6 a Google Térképen|4,6 auf Google Maps|4,6 на Google Картах|4,6 na Mapách Google|4,6 pe Google Maps
+14|Café & bar · Sombor|Kávézó és bár · Zombor|Café-Bar · Sombor|Кафе-бар · Сомбор|Kaviareň a bar · Sombor|Cafenea și bar · Sombor
+15|Coffee, tea|Kávé, tea|Kaffee, Tee|Кофе, чай|Káva, čaj|Cafea, ceai
+16|and a garden|és kert|und ein Garten|и терраса|a záhradka|și o grădină
+17|in the heart|a város szívében,|im Herzen|в сердце|v srdci|în inima
+18|of Sombor.|Zomborban.|von Sombor.|Сомбора.|Sombora.|Somborului.
+19|Serbian coffee in the morning, a cappuccino by the laptop and a glass of wine in the evening. A quiet place with a garden, no crowds and no waiting.|Reggel szerb kávé, laptop mellé kapucsínó, este egy pohár bor. Nyugodt hely kerthelyiséggel, tömeg és várakozás nélkül.|Morgens ein serbischer Mokka, zum Laptop ein Cappuccino, abends ein Glas Wein. Ein ruhiger Ort mit Garten, ohne Gedränge und ohne Wartezeit.|Утром сербский кофе, капучино за ноутбуком, вечером бокал вина. Тихое место с террасой, без толпы и ожидания.|Ráno srbská káva, kapučíno pri notebooku a večer pohár vína. Pokojné miesto so záhradkou, bez davu a bez čakania.|Dimineața o cafea sârbească, un cappuccino lângă laptop și seara un pahar de vin. Un loc liniștit cu grădină, fără aglomerație și fără așteptare.
+20|See the menu|Megnézem az itallapot|Zur Karte|Посмотреть меню|Pozrieť menu|Vezi meniul
+21|How to find us|Így talál ránk|So finden Sie uns|Как нас найти|Ako k nám|Cum ajungeți la noi
+22|every day|minden nap|täglich|каждый день|každý deň|în fiecare zi
+23|RSD per person|dinár/fő|RSD pro Person|RSD на человека|RSD na osobu|RSD de persoană
+24|Garden|Kert|Garten|Терраса|Záhradka|Grădină
+25|outdoors|a szabadban|draußen|на свежем воздухе|vonku|în aer liber
+26|Coffee with a latte-art heart, seen from above|Kávé latte art szívvel, felülnézetből|Kaffee mit Latte-Art-Herz, von oben|Кофе с сердцем латте-арт, вид сверху|Káva so srdcom latte art, pohľad zhora|Cafea cu o inimă latte art, văzută de sus
+27|Most praised|A legtöbbet dicsért|Am meisten gelobt|Хвалят чаще всего|Najviac chválené|Cea mai lăudată
+28|Serbian coffee|Szerb kávé|Serbischer Mokka|Сербский кофе|Srbská káva|Cafea sârbească
+29|What we serve|Kínálatunk|Was wir bieten|Что у нас есть|Čo ponúkame|Ce vă oferim
+30|Daily 08–24|Minden nap 8–24|Täglich 8–24 Uhr|Ежедневно 08–24|Denne 8–24|Zilnic 08–24
+32|Quiet and cosy|Csendes és meghitt|Ruhig und gemütlich|Тихо и уютно|Ticho a útulne|Liniștit și primitor
+33|Up to 500 din per person|Legfeljebb 500 din személyenként|Bis 500 din pro Person|До 500 din на человека|Do 500 din na osobu|Până la 500 din de persoană
+34|Great for laptop work|Laptopos munkához is|Gut zum Arbeiten am Laptop|Удобно работать за ноутбуком|Na prácu s notebookom|Bun pentru lucrul la laptop
+35|Espresso|Eszpresszó|Espresso|Эспрессо|Espresso|Espresso
+36|Cappuccino|Kapucsínó|Cappuccino|Капучино|Kapučíno|Cappuccino
+37|Tea|Tea|Tee|Чай|Čaj|Ceai
+38|Cold beer|Hideg sör|Kaltes Bier|Холодное пиво|Studené pivo|Bere rece
+39|Wine|Bor|Wein|Вино|Víno|Vin
+40|Most popular|Legkeresettebb|Am beliebtesten|Чаще всего заказывают|Najžiadanejšie|Cele mai cerute
+41|Full price list|A teljes árlista|Ganze Preisliste|Все цены|Celý cenník|Toată lista de prețuri
+42|What our guests praise most|Amit vendégeink a legjobban dicsérnek|Was unsere Gäste am meisten loben|То, что гости хвалят больше всего|To, čo hostia chvália najviac|Ce laudă cel mai mult oaspeții
+43|With a laptop and a quiet morning|Laptop és nyugodt délelőtt mellé|Zum Laptop und einem ruhigen Vormittag|К ноутбуку и спокойному утру|K notebooku a pokojnému dopoludniu|Lângă laptop, într-o dimineață liniștită
+44|A glass of wine|Egy pohár bor|Ein Glas Wein|Бокал вина|Pohár vína|Un pahar de vin
+45|White, red and rosé|Fehér, vörös és rozé|Weiß, Rot und Rosé|Белое, красное и розе|Biele, červené a ružové|Alb, roșu și roze
+46|For an evening in the garden|Kerti estékhez|Für einen Abend im Garten|Для вечера на террасе|Na večer v záhradke|Pentru o seară în grădină
+47|What we drink here|Mit iszunk itt|Was man hier trinkt|Что здесь пьют|Čo sa tu pije|Ce se bea aici
+48|Scroll and the drinks change one by one. Or pick one from the bar below.|Görgessen, és az italok egymás után váltakoznak. Vagy válasszon az alsó sávból.|Scrollen Sie, und die Getränke wechseln nacheinander. Oder wählen Sie unten aus der Leiste.|Листайте, и напитки сменяют друг друга. Или выберите на панели внизу.|Rolujte a nápoje sa striedajú jeden za druhým. Alebo si vyberte z lišty dole.|Derulați și băuturile se schimbă una după alta. Sau alegeți din bara de jos.
+49|Drinks menu|Itallap|Getränkekarte|Меню напитков|Nápojový lístok|Meniul de băuturi
+50|Choose a drink|Válasszon italt|Getränk wählen|Выберите напиток|Vyberte si nápoj|Alegeți băutura
+51|Serbian Coffee|Szerb kávé|Serbischer Mokka|Сербский кофе|Srbská káva|Cafea sârbească
+52|Small Espresso|Kis eszpresszó|Kleiner Espresso|Малый эспрессо|Malé espresso|Espresso mic
+53|Hot Cappuccino|Forró kapucsínó|Heißer Cappuccino|Горячий капучино|Teplé kapučíno|Cappuccino cald
+54|Cold Beer|Hideg sör|Kaltes Bier|Холодное пиво|Studené pivo|Bere rece
+55|A cup of Serbian coffee with a sugar cube and Turkish delight, seen from above|Egy csésze szerb kávé kockacukorral és rahat lokummal, felülnézetből|Tasse serbischer Mokka mit Würfelzucker und Lokum, von oben|Чашка сербского кофе с кусочком сахара и рахат-лукумом, вид сверху|Šálka srbskej kávy s kockou cukru a tureckým medom, pohľad zhora|Ceașcă de cafea sârbească cu un cub de zahăr și rahat, văzută de sus
+56|Espresso with thick crema in a small cup, seen from above|Sűrű krémű eszpresszó kis csészében, felülnézetből|Espresso mit dichter Crema in kleiner Tasse, von oben|Эспрессо с густой пенкой в маленькой чашке, вид сверху|Espresso s hustou penou v malej šálke, pohľad zhora|Espresso cu cremă densă într-o ceașcă mică, văzut de sus
+57|Cappuccino with a milk heart in a large cup, seen from above|Kapucsínó tejszívvel nagy csészében, felülnézetből|Cappuccino mit Milchherz in großer Tasse, von oben|Капучино с молочным сердцем в большой чашке, вид сверху|Kapučíno so srdcom z mlieka vo veľkej šálke, pohľad zhora|Cappuccino cu inimă din lapte într-o ceașcă mare, văzut de sus
+58|A glass of beer with foam on a green coaster, seen from above|Egy pohár habos sör zöld alátéten, felülnézetből|Glas Bier mit Schaum auf grünem Untersetzer, von oben|Бокал пива с пеной на зелёной подставке, вид сверху|Pohár piva s penou na zelenej podložke, pohľad zhora|Pahar de bere cu spumă pe un suport verde, văzut de sus
+59|Our guests’ favourite|Vendégeink kedvence|Der Favorit der Gäste|Гости хвалят его больше всего|Hostia ju chvália najviac|Preferata oaspeților
+60|Serbian|Szerb|Serbischer|Сербский|Srbská|Cafea
+61|Coffee|Kávé|Mokka|Кофе|Káva|Sârbească
+62|For a quick start to the day|Gyors napkezdéshez|Für einen schnellen Start in den Tag|Для быстрого начала дня|Na rýchly začiatok dňa|Pentru un început rapid de zi
+63|Small|Kis|Kleiner|Малый|Malé|Mic
+64|For a longer stay|Hosszabb üldögéléshez|Zum längeren Verweilen|Чтобы посидеть подольше|Na dlhšie posedenie|Pentru o ședere mai lungă
+65|Hot|Forró|Heißer|Горячий|Teplé|Cald
+66|A good choice of beers|Jó sörválaszték|Gute Auswahl an Bieren|Хороший выбор пива|Dobrý výber pív|O selecție bună de beri
+67|Cold|Hideg|Kaltes|Холодное|Studené|Rece
+68|Beer|Sör|Bier|Пиво|Pivo|Bere
+69|Details|Részletek|Details|Подробнее|Podrobnosti|Detalii
+70|About|Leírás|Beschreibung|Описание|Opis|Descriere
+71|Options|Választék|Auswahl|Выбор|Výber|Opțiuni
+72|Palma bar|Palma bár|Palma Bar|Бар Palma|Palma bar|Palma bar
+73|Brewed slowly in a cezve, with a thick foam. Served with a sugar cube and Turkish delight, just like at home.|Lassan, dzsezvában főzve, vastag habbal. Kockacukorral és rahat lokummal, mint otthon.|Langsam in der Džezva gekocht, mit dichtem Schaum. Dazu Würfelzucker und Lokum, wie zu Hause.|Медленно сварен в джезве, с густой пенкой. К нему кусочек сахара и рахат-лукум, как дома.|Pomaly varená v džezve, s hustou penou. K nej kocka cukru a turecký med, ako doma.|Fiartă încet la ibric, cu caimac gros. Alături, un cub de zahăr și rahat, ca acasă.
+74|I like it|Tetszik|Gefällt mir|Нравится|Páči sa mi|Îmi place
+75|Not for me|Nem nekem való|Nichts für mich|Не для меня|Nie je pre mňa|Nu e pentru mine
+76|Short, strong and with thick crema. From eight in the morning, at the bar or out in the garden.|Rövid, erős, sűrű krémmel. Reggel nyolctól, a pultnál vagy kint a kertben.|Kurz, stark und mit dichter Crema. Ab acht Uhr morgens, an der Bar oder draußen im Garten.|Короткий, крепкий, с густой пенкой. С восьми утра, за стойкой или на террасе.|Krátke, silné a s hustou penou. Od ôsmej ráno, pri bare alebo vonku v záhradke.|Scurt, tare și cu cremă densă. De la opt dimineața, la bar sau afară, în grădină.
+77|Espresso and milk foam in a large cup. Good company for a laptop and a quiet morning.|Eszpresszó és tejhab nagy csészében. Jó társ a laptophoz és a nyugodt délelőtthöz.|Espresso und Milchschaum in großer Tasse. Gute Gesellschaft für Laptop und ruhigen Vormittag.|Эспрессо и молочная пена в большой чашке. Хорошая компания для ноутбука и спокойного утра.|Espresso a mliečna pena vo veľkej šálke. Dobrá spoločnosť k notebooku a pokojnému dopoludniu.|Espresso și spumă de lapte într-o ceașcă mare. Companie bună pentru laptop și o dimineață liniștită.
+78|Local and imported beers, cold, by the glass or bottle. For an evening in the garden with friends.|Hazai és külföldi sörök, hidegen, pohárban vagy üvegben. Baráti estékhez a kertben.|Heimische und ausländische Biere, kalt, im Glas oder in der Flasche. Für einen Abend mit Freunden im Garten.|Местное и импортное пиво, холодное, в бокале или бутылке. Для вечера с друзьями на террасе.|Domáce a zahraničné pivá, studené, v pohári alebo fľaši. Na večer v záhradke s priateľmi.|Beri locale și de import, reci, la pahar sau la sticlă. Pentru o seară în grădină cu prietenii.
+79|Previous drink|Előző ital|Vorheriges Getränk|Предыдущий напиток|Predchádzajúci nápoj|Băutura anterioară
+80|Next drink|Következő ital|Nächstes Getränk|Следующий напиток|Ďalší nápoj|Băutura următoare
+=Piće # od #: *|Drink # of #: *|#. ital, összesen #: *|Getränk # von #: *|Напиток # из #: *|Nápoj # z #: *|Băutura # din #: *
+82|Prices include VAT. Most items are under 500 din per person.|Az árak áfával értendők. A legtöbb tétel 500 din alatt van személyenként.|Preise inkl. MwSt. Das meiste kostet unter 500 din pro Person.|Цены с НДС. Почти всё до 500 din на человека.|Ceny sú s DPH. Väčšina položiek je do 500 din na osobu.|Prețurile includ TVA. Majoritatea sunt sub 500 din de persoană.
+83|Espresso with milk|Tejes eszpresszó|Espresso mit Milch|Эспрессо с молоком|Espresso s mliekom|Espresso cu lapte
+84|Instant coffee|Neszkávé|Nescafé|Растворимый кофе|Instantná káva|Ness
+85|Iced coffee|Jegeskávé|Eiskaffee|Холодный кофе|Ľadová káva|Cafea cu gheață
+86|Tea and hot drinks|Teák és forró italok|Tee und Heißgetränke|Чай и горячие напитки|Čaj a teplé nápoje|Ceai și băuturi calde
+87|Tea (black, green, herbal)|Tea (fekete, zöld, gyógynövényes)|Tee (schwarz, grün, Kräuter)|Чай (чёрный, зелёный, травяной)|Čaj (čierny, zelený, bylinkový)|Ceai (negru, verde, din plante)
+88|Hot chocolate|Forró csokoládé|Heiße Schokolade|Горячий шоколад|Horúca čokoláda|Ciocolată caldă
+89|Mulled wine (winter)|Forralt bor (télen)|Glühwein (im Winter)|Глинтвейн (зимой)|Varené víno (v zime)|Vin fiert (iarna)
+90|Juices and water|Üdítők és víz|Säfte und Wasser|Соки и вода|Džúsy a voda|Sucuri și apă
+91|Fresh orange juice|Frissen facsart narancslé|Frisch gepresster Orangensaft|Свежевыжатый апельсиновый сок|Čerstvá pomarančová šťava|Fresh de portocale
+92|Fruit nectar|Rostos üdítő|Fruchtnektar|Сок с мякотью|Hustý džús|Nectar de fructe
+93|Fizzy drink|Szénsavas üdítő|Limonade|Газировка|Sýtený nápoj|Suc carbogazos
+94|Sparkling / still water|Szénsavas / mentes víz|Wasser mit / ohne Kohlensäure|Газированная / негазированная вода|Perlivá / neperlivá voda|Apă minerală / plată
+95|Local beer 0.5|Hazai sör 0,5|Heimisches Bier 0,5|Местное пиво 0,5|Domáce pivo 0,5|Bere locală 0,5
+96|Imported beer 0.33|Külföldi sör 0,33|Ausländisches Bier 0,33|Импортное пиво 0,33|Zahraničné pivo 0,33|Bere de import 0,33
+97|Alcohol-free beer|Alkoholmentes sör|Alkoholfreies Bier|Безалкогольное пиво|Nealkoholické pivo|Bere fără alcool
+98|White wine 0.1|Fehérbor 0,1|Weißwein 0,1|Белое вино 0,1|Biele víno 0,1|Vin alb 0,1
+99|Red wine 0.1|Vörösbor 0,1|Rotwein 0,1|Красное вино 0,1|Červené víno 0,1|Vin roșu 0,1
+100|Spritzer|Fröccs|Weinschorle|Шприцер|Vínny strek|Șpriț
+101|Spirits|Rövidital|Spirituosen|Крепкие напитки|Tvrdý alkohol|Tării
+102|Homemade rakija 0.03|Házi pálinka 0,03|Hausgemachter Rakija 0,03|Домашняя ракия 0,03|Domáca pálenka 0,03|Țuică de casă 0,03
+103|Brandy (vinjak) 0.03|Borpárlat (vinyak) 0,03|Weinbrand (Vinjak) 0,03|Бренди (виньяк) 0,03|Vínovica (vinjak) 0,03|Vinars (vinjak) 0,03
+104|Whisky 0.03|Whisky 0,03|Whisky 0,03|Виски 0,03|Whisky 0,03|Whisky 0,03
+105|A barista making coffee|Barista kávét készít|Barista bereitet Kaffee zu|Бариста готовит кофе|Barista pripravuje kávu|Un barista prepară cafea
+106|every day|minden nap|jeden Tag|каждый день|každý deň|în fiecare zi
+107|A small garden, good coffee, peace.|Kis kert, jó kávé, nyugalom.|Kleiner Garten, guter Kaffee, Ruhe.|Маленькая терраса, хороший кофе, покой.|Malá záhradka, dobrá káva, pokoj.|O grădină mică, cafea bună, liniște.
+108|Palma is a café in the centre of Sombor for every part of the day: Serbian coffee before work, a cappuccino by the laptop, beer and wine in the evening with friends.|A Palma kávézó Zombor központjában, a nap minden szakára: szerb kávé munka előtt, kapucsínó a laptop mellé, este sör és bor barátokkal.|Palma ist ein Café im Zentrum von Sombor für jede Tageszeit: Mokka vor der Arbeit, Cappuccino am Laptop, abends Bier und Wein mit Freunden.|Palma: кафе в центре Сомбора на любое время дня. Кофе перед работой, капучино за ноутбуком, вечером пиво и вино с друзьями.|Palma je kaviareň v centre Sombora na každú časť dňa: srbská káva pred prácou, kapučíno pri notebooku, večer pivo a víno s priateľmi.|Palma este o cafenea în centrul orașului Sombor pentru orice moment al zilei: cafea înainte de serviciu, cappuccino lângă laptop, seara bere și vin cu prietenii.
+109|Quiet|Csendes|Ruhig|Тихо|Ticho|Liniște
+110|You can talk without shouting, which guests mention most often.|Kiabálás nélkül lehet beszélgetni, ezt emelik ki leggyakrabban a vendégek.|Man kann sich ohne Schreien unterhalten, das loben Gäste am häufigsten.|Можно говорить, не повышая голоса: гости отмечают это чаще всего.|Dá sa rozprávať bez kriku, hostia to spomínajú najčastejšie.|Se poate vorbi fără să strigi, lucru pe care oaspeții îl remarcă cel mai des.
+111|Outdoor garden|Kerthelyiség kint|Garten im Freien|Терраса на улице|Záhradka vonku|Grădină afară
+112|A table in the open air, whenever the weather allows.|Asztal a szabad levegőn, amikor csak az idő engedi.|Ein Tisch an der frischen Luft, wann immer das Wetter es erlaubt.|Столик на свежем воздухе, когда позволяет погода.|Stôl na čerstvom vzduchu, kedykoľvek to počasie dovolí.|O masă în aer liber, ori de câte ori permite vremea.
+113|Stay as long as you need, nobody will rush you.|Maradjon, ameddig szeretne, senki sem sietteti.|Bleiben Sie, solange Sie möchten, niemand drängt Sie.|Оставайтесь сколько нужно, никто не торопит.|Zostaňte, ako dlho potrebujete, nikto vás nenaháňa.|Rămâneți cât aveți nevoie, nimeni nu vă grăbește.
+114|For groups|Társaságoknak|Für Gruppen|Для компании|Pre partiu|Pentru grupuri
+115|Room for larger groups too, with beer and wine until midnight.|Nagyobb társaságoknak is van hely, sör és bor éjfélig.|Auch Platz für größere Runden, Bier und Wein bis Mitternacht.|Есть места и для больших компаний, пиво и вино до полуночи.|Miesto aj pre väčšie skupiny, pivo a víno do polnoci.|Loc și pentru grupuri mai mari, bere și vin până la miezul nopții.
+116|No waiting|Várakozás nélkül|Keine Wartezeit|Без ожидания|Bez čakania|Fără așteptare
+117|Friendly staff and quick service.|Kedves személyzet és gyors kiszolgálás.|Freundliches Personal und schnelle Bedienung.|Приветливый персонал и быстрое обслуживание.|Milý personál a rýchla obsluha.|Personal amabil și servire rapidă.
+118|Atmosphere|Hangulat|Atmosphäre|Атмосфера|Atmosféra|Atmosferă
+119|Coffee on a wooden tray|Kávé fatálcán|Kaffee auf einem Holztablett|Кофе на деревянном подносе|Káva na drevenej tácke|Cafea pe o tavă de lemn
+120|Cezves on hot sand|Dzsezvák forró homokon|Džezvas auf heißem Sand|Джезвы на горячем песке|Džezvy na horúcom piesku|Ibrice pe nisip fierbinte
+121|Americano on a wooden table|Americano faasztalon|Americano auf einem Holztisch|Американо на деревянном столе|Americano na drevenom stole|Americano pe o masă de lemn
+122|Coffee with thick crema|Kávé sűrű krémmel|Kaffee mit dichter Crema|Кофе с густой пенкой|Káva s hustou penou|Cafea cu cremă densă
+123|Espresso and coffee beans|Eszpresszó és kávébab|Espresso und Kaffeebohnen|Эспрессо и кофейные зёрна|Espresso a kávové zrná|Espresso și boabe de cafea
+124|Illustrative photos.|A fotók illusztrációk.|Symbolfotos.|Фотографии для иллюстрации.|Ilustračné fotografie.|Fotografii ilustrative.
+125|Guest reviews|Vendégvélemények|Gästebewertungen|Отзывы гостей|Recenzie hostí|Recenziile oaspeților
+126|out of 5 · 11 ratings|az 5-ből · 11 értékelés|von 5 · 11 Bewertungen|из 5 · 11 оценок|z 5 · 11 hodnotení|din 5 · 11 evaluări
+127|on Google Maps|a Google Térképen|auf Google Maps|на Google Картах|na Mapách Google|pe Google Maps
+128|Rating breakdown|Értékelések megoszlása|Verteilung der Bewertungen|Распределение оценок|Rozdelenie hodnotení|Distribuția evaluărilor
+129|All reviews|Összes vélemény|Alle Bewertungen|Все отзывы|Všetky recenzie|Toate recenziile
+130|5 out of 5|5 az 5-ből|5 von 5|5 из 5|5 z 5|5 din 5
+131|Peaceful, good coffee, friendly staff!|Nyugalom, jó kávé, kedves személyzet!|Ruhig, guter Kaffee, freundliches Personal!|Спокойно, хороший кофе, приветливый персонал!|Pokoj, dobrá káva, milý personál!|Liniște, cafea bună, personal amabil!
+134|Local Guide · Google|Helyi idegenvezető · Google|Local Guide · Google|Местный эксперт · Google|Miestny sprievodca · Google|Ghid local · Google
+135|Good Serbian coffee!!!|Jó szerb kávé!!!|Guter serbischer Mokka!!!|Отличный сербский кофе!!!|Dobrá srbská káva!!!|Cafea sârbească bună!!!
+138|Drop in|Ugorjon be|Kommen Sie|Заходите|Zastavte sa|Treceți
+139|for a coffee.|egy kávéra.|auf einen Kaffee.|на кофе.|na kávu.|la o cafea.
+140|Open map|Térkép megnyitása|Karte öffnen|Открыть карту|Otvoriť mapu|Deschide harta
+141|Address|Cím|Adresse|Адрес|Adresa|Adresă
+142|Kralja Petra I 2, 25101 Sombor|Kralja Petra I 2, 25101 Zombor|Kralja Petra I 2, 25101 Sombor|Kralja Petra I 2, 25101 Сомбор|Kralja Petra I 2, 25101 Sombor|Kralja Petra I 2, 25101 Sombor
+143|Opening hours|Nyitvatartás|Öffnungszeiten|Часы работы|Otváracie hodiny|Program
+144|Daily, 08:00 – 24:00|Minden nap, 8:00 – 24:00|Täglich, 8:00 – 24:00 Uhr|Ежедневно, 08:00 – 24:00|Denne, 8:00 – 24:00|Zilnic, 08:00 – 24:00
+145|Opening hours by day|Nyitvatartás naponként|Öffnungszeiten nach Tagen|Часы работы по дням|Otváracie hodiny podľa dní|Program pe zile
+153|Phone|Telefon|Telefon|Телефон|Telefón|Telefon
+154|Palma café-bar|Palma kávézó és bár|Café-Bar Palma|Кафе-бар Palma|Kaviareň a bar Palma|Cafenea-bar Palma
+155|Back to top|Az oldal tetejére|Nach oben|Наверх|Hore|Sus
+156|Lipa — home cooking|Lipa — házias konyha|Lipa — Hausmannskost|Lipa — домашняя кухня|Lipa — domáca kuchyňa|Lipa — bucătărie de casă
+157|Demo website: Lipa, a home-cooking restaurant. Dish carousel, menu with a cart and table booking on a floor plan.|Bemutató weboldal: Lipa, házias ételek étterme. Ételkörhinta, étlap kosárral és asztalfoglalás a terem alaprajzán.|Demo-Website: Restaurant Lipa mit Hausmannskost. Gerichte-Karussell, Speisekarte mit Warenkorb und Tischreservierung im Saalplan.|Демосайт: ресторан домашней кухни Lipa. Карусель блюд, меню с корзиной и бронирование столика на плане зала.|Ukážkový web: reštaurácia domácej kuchyne Lipa. Karusel jedál, menu s košíkom a rezervácia stola na pláne sály.|Site demonstrativ: restaurantul cu bucătărie de casă Lipa. Carusel de preparate, meniu cu coș și rezervarea mesei pe planul sălii.
+159|Sections|Szakaszok|Abschnitte|Разделы|Sekcie|Secțiuni
+160|How we cook|Így főzünk|So kochen wir|Как мы готовим|Ako varíme|Cum gătim
+161|Book a table|Asztalfoglalás|Tischreservierung|Бронь столика|Rezervácia stola|Rezervare masă
+162|Cart|Kosár|Warenkorb|Корзина|Košík|Coș
+163|Home cooking,|Házias konyha,|Hausmannskost|Домашняя кухня,|Domáca kuchyňa|Bucătărie de casă,
+164|just like Grandma’s|akár a nagymamánál|wie bei Oma|как у бабушки|ako u babičky|ca la bunica
+165|Borscht in beef broth, handmade pelmeni and pies from our oven. Scroll down and the dishes will come to you one by one.|Borscs marhahúslevesen, kézzel készített pelmenyi és piték a saját kemencénkből. Görgessen lefelé, az ételek egymás után érkeznek.|Borschtsch auf Rinderbrühe, handgemachte Pelmeni und Kuchen aus unserem Ofen. Scrollen Sie nach unten, die Gerichte kommen eins nach dem anderen.|Борщ на говяжьем бульоне, пельмени ручной лепки и пироги из нашей печи. Листайте вниз: блюда будут появляться одно за другим.|Boršč na hovädzom vývare, ručne robené pelmene a koláče z našej pece. Rolujte dolu a jedlá prídu jedno po druhom.|Borș pe supă de vită, pelmeni făcuți manual și plăcinte din cuptorul nostru. Derulați în jos: preparatele vin unul după altul.
+166|Book a table|Asztalt foglalok|Tisch reservieren|Забронировать столик|Rezervovať stôl|Rezervă o masă
+167|Order delivery|Házhozszállítás|Lieferung bestellen|Заказать доставку|Objednať donášku|Comandă livrare
+=Sada je otvoreno, do #|Open now, until #|Most nyitva, #-ig|Jetzt geöffnet, bis # Uhr|Сейчас открыто, до #|Teraz otvorené, do #|Deschis acum, până la #
+169|Guests’ favourite dishes|Vendégeink kedvenc ételei|Lieblingsgerichte unserer Gäste|Любимые блюда гостей|Obľúbené jedlá hostí|Preparatele preferate ale oaspeților
+170|Borscht with garlic buns|Borscs fokhagymás zsemlével|Borschtsch mit Knoblauchbrötchen|Борщ с пампушками|Boršč s cesnakovými pagáčikmi|Borș cu chifle cu usturoi
+171|Handmade pelmeni|Kézzel készített pelmenyi|Handgemachte Pelmeni|Пельмени ручной лепки|Ručne robené pelmene|Pelmeni făcuți manual
+172|Sour cherry pie|Meggyes pite|Sauerkirschkuchen|Пирог с вишней|Višňový koláč|Plăcintă cu vișine
+173|Medovik from a family recipe|Medovik családi recept szerint|Medowik nach Familienrezept|Медовик по семейному рецепту|Medovník podľa rodinného receptu|Medovik după rețetă de familie
+174|Cranberry drink|Áfonyaital|Cranberrygetränk|Клюквенный морс|Brusnicový nápoj|Băutură de merișoare
+=Jelo # od #|Dish # of #|#. étel, összesen #|Gericht # von #|Блюдо # из #|Jedlo # z #|Preparatul # din #
+176|Borscht|Borscs|Borschtsch|Борщ|Boršč|Borș
+177|with garlic buns|fokhagymás zsemlével|mit Knoblauchbrötchen|с пампушками|s cesnakovými pagáčikmi|cu chifle cu usturoi
+178|Cooked by Nina Petrovna|Nina Petrovna főzi|Kocht Nina Petrowna|Готовит Нина Петровна|Varí Nina Petrovna|Gătește Nina Petrovna
+179|Lipa guest rating|a Lipa vendégeinek értékelése|Gästebewertung im „Lipa“|оценка гостей «Lipa»|hodnotenie hostí reštaurácie „Lipa“|nota oaspeților „Lipa”
+180|In beef broth, with sour cream and garlic buns. Cooked fresh every morning.|Marhahúslevesen, tejföllel és fokhagymás zsemlével. Minden reggel frissen főzzük.|Auf Rinderbrühe, mit saurer Sahne und Knoblauchbrötchen. Jeden Morgen frisch gekocht.|На говяжьем бульоне, со сметаной и чесночными пампушками. Варим каждое утро.|Na hovädzom vývare, s kyslou smotanou a cesnakovými pagáčikmi. Varíme každé ráno.|Pe supă de vită, cu smântână și chifle cu usturoi. Îl gătim în fiecare dimineață.
+181|Beef|Marhahús|Rindfleisch|Говядина|Hovädzie|Vită
+182|Beetroot|Cékla|Rote Bete|Свёкла|Cvikla|Sfeclă
+183|Cabbage|Káposzta|Kohl|Капуста|Kapusta|Varză
+184|Sour cream|Tejföl|Saure Sahne|Сметана|Kyslá smotana|Smântână
+185|Buns|Zsemle|Brötchen|Пампушки|Pagáčiky|Chifle
+186|Add to cart|Kosárba|In den Warenkorb|В корзину|Do košíka|În coș
+188|Pelmeni|Pelmenyi|Pelmeni|Пельмени|Pelmene|Pelmeni
+189|made by hand|kézzel készítve|von Hand gemacht|ручной лепки|ručne robené|făcuți manual
+190|Made by the whole kitchen|Az egész konyha készíti|Von der ganzen Küche gemacht|Лепит вся кухня|Robí celá kuchyňa|Făcuți de toată bucătăria
+191|Beef and pork in thin dough. We make them in the morning and serve them in broth.|Marha- és sertéshús vékony tésztában. Reggel készítjük, levesben tálaljuk.|Rind und Schwein in dünnem Teig. Morgens gemacht, in Brühe serviert.|Говядина и свинина в тонком тесте. Лепим утром, подаём в бульоне.|Hovädzie a bravčové v tenkom ceste. Robíme ich ráno, podávame vo vývare.|Vită și porc în aluat subțire. Le facem dimineața și le servim în supă.
+192|Pork|Sertéshús|Schweinefleisch|Свинина|Bravčové|Porc
+193|Thin dough|Vékony tészta|Dünner Teig|Тонкое тесто|Tenké cesto|Aluat subțire
+194|Broth|Húsleves|Brühe|Бульон|Vývar|Supă
+195|Herbs|Fűszernövények|Kräuter|Зелень|Bylinky|Verdeață
+197|Pie|Pite|Kuchen|Пирог|Koláč|Plăcintă
+198|with sour cherries|meggyel|mit Sauerkirschen|с вишней|s višňami|cu vișine
+199|Baked by Nina Petrovna|Nina Petrovna süti|Backt Nina Petrowna|Печёт Нина Петровна|Pečie Nina Petrovna|Coace Nina Petrovna
+200|From our oven, with a golden crust. We serve it still warm.|A kemencénkből, pirosra sült kéreggel. Még melegen tálaljuk.|Aus unserem Ofen, mit goldbrauner Kruste. Wir servieren ihn noch warm.|Из нашей печи, с румяной корочкой. Подаём ещё тёплым.|Z našej pece, so zlatistou kôrkou. Podávame ho ešte teplý.|Din cuptorul nostru, cu crustă rumenă. O servim încă ușor caldă.
+201|Sour cherry|Meggy|Sauerkirsche|Вишня|Višňa|Vișine
+202|Milk dough|Tejes tészta|Milchteig|Тесто на молоке|Mliečne cesto|Aluat cu lapte
+203|Butter|Vaj|Butter|Масло|Maslo|Unt
+205|Medovik|Medovik|Medowik|Медовик|Medovník|Medovik
+206|from a family recipe|családi recept szerint|nach Familienrezept|по семейному рецепту|podľa rodinného receptu|după rețetă de familie
+207|Layered by our pastry chef Ana|Ana cukrász rétegezi|Geschichtet von Konditorin Ana|Собирает кондитер Ана|Vrství cukrárka Ana|Asamblat de cofetara Ana
+208|Thin honey layers and sour cream filling, from a family recipe.|Vékony mézes lapok tejfölös krémmel, családi recept szerint.|Dünne Honigböden und Sauerrahmcreme nach Familienrezept.|Тонкие медовые коржи и сметанный крем по семейному рецепту.|Tenké medové pláty a krém z kyslej smotany podľa rodinného receptu.|Foi subțiri cu miere și cremă de smântână, după rețetă de familie.
+209|Honey|Méz|Honig|Мёд|Med|Miere
+210|Sour cream filling|Tejfölös krém|Sauerrahmcreme|Сметанный крем|Smotanový krém|Cremă de smântână
+211|Layers|Tésztalapok|Böden|Коржи|Pláty|Foi
+213|from cranberries|áfonyából|aus Cranberrys|из клюквы|z brusníc|din merișoare
+=Sok|Juice|Ital|Getränk|Морс|Nápoj|Suc
+214|We make it ourselves|Magunk főzzük|Selbst gekocht|Варим сами|Varíme sami|Îl facem noi
+215|Homemade, from cranberries, not too sweet. Half a litre in a bottle.|Házi, áfonyából, nem túl édes. Fél liter, üvegben.|Hausgemacht aus Cranberrys, nicht zu süß. Ein halber Liter in der Flasche.|Домашний, из клюквы, не слишком сладкий. Пол-литра в бутылке.|Domáci, z brusníc, nie príliš sladký. Pol litra vo fľaši.|De casă, din merișoare, nu prea dulce. O jumătate de litru la sticlă.
+216|Cranberry|Áfonya|Cranberry|Клюква|Brusnica|Merișoare
+217|Water|Víz|Wasser|Вода|Voda|Apă
+218|Scroll down or click the dishes|Görgessen lefelé, vagy kattintson az ételekre|Nach unten scrollen oder Gerichte anklicken|Листайте вниз или нажимайте на блюда|Rolujte dolu alebo kliknite na jedlá|Derulați în jos sau apăsați pe preparate
+219|Previous dish|Előző étel|Vorheriges Gericht|Предыдущее блюдо|Predchádzajúce jedlo|Preparatul anterior
+220|Next dish|Következő étel|Nächstes Gericht|Следующее блюдо|Ďalšie jedlo|Preparatul următor
+221|In the oven today: sour cherry pie|Ma meggyes pite sül a kemencében|Heute im Ofen: Sauerkirschkuchen|Сегодня в печи пирог с вишней|Dnes je v peci višňový koláč|Azi în cuptor: plăcintă cu vișine
+222|We make pelmeni in the morning|A pelmenyit reggel készítjük|Pelmeni machen wir morgens|Пельмени лепим утром|Pelmene robíme ráno|Pelmeni facem dimineața
+223|Free delivery from 2.000 din|Ingyenes szállítás 2.000 din felett|Kostenlose Lieferung ab 2.000 din|Бесплатная доставка от 2.000 din|Donáška zdarma od 2.000 din|Livrare gratuită de la 2.000 din
+224|What we’re cooking today|Mit főzünk ma|Was wir heute kochen|Что готовим сегодня|Čo dnes varíme|Ce gătim azi
+225|Main dishes|Főételek|Hauptgerichte|Горячее|Hlavné jedlá|Feluri principale
+226|Starters|Előételek|Vorspeisen|Закуски|Predjedlá|Aperitive
+227|Pastries and desserts|Péksütemények és desszertek|Gebäck und Desserts|Выпечка и десерты|Pečivo a dezerty|Patiserie și deserturi
+228|Drinks|Italok|Getränke|Напитки|Nápoje|Băuturi
+229|In beef broth, sour cream|Marhahúslevesen, tejföllel|Auf Rinderbrühe, saure Sahne|На говяжьем бульоне, сметана|Na hovädzom vývare, kyslá smotana|Pe supă de vită, smântână
+231|Beef and pork, broth|Marha- és sertéshús, húsleves|Rind und Schwein, Brühe|Говядина и свинина, бульон|Hovädzie a bravčové, vývar|Vită și porc, supă
+=Dodaj: *|Add: *|Hozzáadás: *|Hinzufügen: *|Добавить: *|Pridať: *|Adaugă: *
+233|Homemade meatballs|Házi fasírt|Hausgemachte Frikadellen|Домашние котлеты|Domáce fašírky|Chiftele de casă
+234|With mashed potatoes|Krumplipürével|Mit Kartoffelpüree|С картофельным пюре|So zemiakovou kašou|Cu piure de cartofi
+236|Pot roast|Cserépben sült hús|Schmortopf|Жаркое в горшочке|Pečené mäso v hrnci|Friptură la oală
+237|Pork, potatoes, mushrooms|Sertéshús, burgonya, gomba|Schwein, Kartoffeln, Pilze|Свинина, картофель, грибы|Bravčové, zemiaky, huby|Porc, cartofi, ciuperci
+239|Your order|Az Ön rendelése|Ihre Bestellung|Ваш заказ|Vaša objednávka|Comanda dumneavoastră
+240|Your cart is empty. Add dishes with the “+” button or from the carousel above.|A kosár üres. Adjon hozzá ételeket a „+” gombbal vagy a fenti körhintából.|Der Warenkorb ist leer. Fügen Sie Gerichte mit „+“ oder aus dem Karussell oben hinzu.|Корзина пуста. Добавьте блюда кнопкой «+» или из карусели наверху.|Košík je prázdny. Pridajte jedlá tlačidlom „+“ alebo z karuselu hore.|Coșul este gol. Adăugați preparate cu butonul „+” sau din caruselul de sus.
+=Do besplatne dostave # din|# din to go for free delivery|Még # din az ingyenes szállításhoz|Noch # din bis zur kostenlosen Lieferung|До бесплатной доставки # din|Do donášky zdarma chýba # din|Încă # din până la livrarea gratuită
+=Do besplatne dostave|Left for free delivery|Az ingyenes szállításhoz még|Bis zur kostenlosen Lieferung|До бесплатной доставки|Do donášky zdarma|Până la livrarea gratuită
+242|Total|Összesen|Gesamt|Итого|Spolu|Total
+243|A day in our kitchen|Egy nap a konyhánkban|Ein Tag in unserer Küche|Один день на нашей кухне|Jeden deň v našej kuchyni|O zi în bucătăria noastră
+244|We defrost nothing: everything on the menu was made today.|Semmit sem olvasztunk ki: az étlapon minden aznap készült.|Wir tauen nichts auf: Alles auf der Karte ist heute zubereitet.|Мы ничего не размораживаем: всё в меню приготовлено сегодня.|Nič nerozmrazujeme: všetko v menu je pripravené dnes.|Nu decongelăm nimic: tot ce este în meniu a fost gătit azi.
+245|Dough|Tészta|Teig|Тесто|Cesto|Aluatul
+246|We knead the dough for pies and buns.|Begyúrjuk a piték és zsemlék tésztáját.|Wir kneten den Teig für Kuchen und Brötchen.|Замешиваем тесто для пирогов и пампушек.|Miesime cesto na koláče a pagáčiky.|Frământăm aluatul pentru plăcinte și chifle.
+247|Beef broth for the borscht simmers for four hours.|A borscs marhahúslevese négy órán át gyöngyözik.|Die Rinderbrühe für den Borschtsch köchelt vier Stunden.|Говяжий бульон для борща томится четыре часа.|Hovädzí vývar na boršč sa varí štyri hodiny.|Supa de vită pentru borș fierbe încet patru ore.
+248|Made by hand, about a thousand pieces a morning.|Kézzel készítjük, reggelente körülbelül ezer darabot.|Von Hand gemacht, rund tausend Stück an einem Morgen.|Лепим вручную, около тысячи штук за утро.|Robíme ich ručne, asi tisíc kusov za ráno.|Le facem manual, cam o mie de bucăți într-o dimineață.
+249|We open|Nyitunk|Wir öffnen|Открываемся|Otvárame|Deschidem
+250|First guests and first delivery orders.|Az első vendégek és az első rendelések.|Erste Gäste und erste Lieferbestellungen.|Первые гости и первые заказы на доставку.|Prví hostia a prvé objednávky na donášku.|Primii oaspeți și primele comenzi de livrare.
+251|Choose your table|Válassza ki az asztalát|Wählen Sie Ihren Tisch|Выберите свой столик|Vyberte si svoj stôl|Alegeți masa
+252|This is our floor plan. Choose the day and time, then a free table.|Ez a termünk alaprajza. Válasszon napot és időpontot, majd egy szabad asztalt.|Das ist unser Saalplan. Wählen Sie Tag und Uhrzeit, dann einen freien Tisch.|Это план нашего зала. Выберите день и время, затем свободный столик.|Toto je plán našej sály. Vyberte deň a čas a potom voľný stôl.|Acesta este planul sălii. Alegeți ziua și ora, apoi o masă liberă.
+253|Floor plan|A terem alaprajza|Saalplan|План зала|Plán sály|Planul sălii
+254|entrance|bejárat|Eingang|вход|vchod|intrare
+255|window|ablak|Fenster|окно|okno|fereastră
+=Sto #, mesta: #, slobodan|Table #, seats: #, free|#. asztal, férőhely: #, szabad|Tisch #, Plätze: #, frei|Столик #, мест: #, свободен|Stôl #, miest: #, voľný|Masa #, locuri: #, liberă
+=Sto #, mesta: #, zauzet|Table #, seats: #, taken|#. asztal, férőhely: #, foglalt|Tisch #, Plätze: #, besetzt|Столик #, мест: #, занят|Stôl #, miest: #, obsadený|Masa #, locuri: #, ocupată
+=Sto #, mesta: #, izabran|Table #, seats: #, selected|#. asztal, férőhely: #, kiválasztva|Tisch #, Plätze: #, ausgewählt|Столик #, мест: #, выбран|Stôl #, miest: #, vybraný|Masa #, locuri: #, aleasă
+265|Free|Szabad|Frei|Свободен|Voľný|Liberă
+266|Selected|Kiválasztva|Ausgewählt|Выбран|Vybraný|Aleasă
+267|Taken|Foglalt|Besetzt|Занят|Obsadený|Ocupată
+268|Day|Nap|Tag|День|Deň|Ziua
+=Danas, #|Today, #|Ma, #.|Heute, #.|Сегодня, #|Dnes, #.|Azi, #
+=Sutra, #|Tomorrow, #|Holnap, #.|Morgen, #.|Завтра, #|Zajtra, #.|Mâine, #
+275|Time|Időpont|Uhrzeit|Время|Čas|Ora
+276|Choose a free table on the plan|Válasszon szabad asztalt az alaprajzon|Wählen Sie einen freien Tisch im Plan|Выберите свободный столик на плане|Vyberte voľný stôl na pláne|Alegeți o masă liberă pe plan
+277|Name|Név|Name|Имя|Meno|Nume
+278|Book|Foglalás|Reservieren|Забронировать|Rezervovať|Rezervă
+279|Russian home cooking in the centre of Sombor|Orosz házias konyha Zombor központjában|Russische Hausmannskost im Zentrum von Sombor|Домашняя русская кухня в центре Сомбора|Domáca ruská kuchyňa v centre Sombora|Bucătărie rusească de casă în centrul Somborului
+281|parking in front of the entrance|parkoló a bejárat előtt|Parkplätze vor dem Eingang|парковка у входа|parkovanie pred vchodom|parcare în fața intrării
+282|Mon–Thu 11–23|H–Cs 11–23|Mo–Do 11–23|Пн–Чт 11–23|Po–Št 11–23|Lun–Joi 11–23
+283|Fri–Sat 11–00, Sun 12–22|P–Szo 11–00, V 12–22|Fr–Sa 11–00, So 12–22|Пт–Сб 11–00, Вс 12–22|Pi–So 11–00, Ne 12–22|Vin–Sâm 11–00, Dum 12–22
+285|Demo project, the business is fictional · photos: Unsplash|Bemutató projekt, a cég kitalált · fotó: Unsplash|Demo-Projekt, die Firma ist erfunden · Fotos: Unsplash|Демопроект, компания вымышлена · фото: Unsplash|Ukážkový projekt, firma je vymyslená · foto: Unsplash|Proiect demonstrativ, firma este fictivă · foto: Unsplash
+286|Design and development:|Tervezés és kivitelezés:|Design und Umsetzung:|Дизайн и разработка:|Dizajn a realizácia:|Design și realizare:
+287|To cart|A kosárhoz|Zum Warenkorb|К корзине|Do košíka|La coș
+288|POLOK — Russian bathhouse and restaurant|POLOK — orosz gőzfürdő és étterem|POLOK — russische Banja und Restaurant|POLOK — русская баня и ресторан|POLOK — ruská baňa a reštaurácia|POLOK — baie rusească și restaurant
+289|Demo website: POLOK, a Russian bathhouse with a restaurant. Group steam sessions, massage, Russian cuisine, booking and parties.|Bemutató weboldal: POLOK orosz gőzfürdő étteremmel. Közös gőzölések, masszázs, orosz konyha, foglalás és rendezvények.|Demo-Website: russische Banja POLOK mit Restaurant. Gemeinsame Dampfgänge, Massagen, russische Küche, Buchung und Feiern.|Демосайт: русская баня с рестораном POLOK. Общие парения, массаж, русская кухня, запись и праздники.|Ukážkový web: ruská baňa s reštauráciou POLOK. Spoločné parenie, masáže, ruská kuchyňa, rezervácie a oslavy.|Site demonstrativ: baia rusească POLOK cu restaurant. Ședințe comune de abur, masaj, bucătărie rusească, rezervări și petreceri.
+291|Home|Kezdőlap|Startseite|Главная|Domov|Acasă
+292|Steam and massage|Gőz és masszázs|Dampf und Massage|Парение и массаж|Para a masáže|Aburi și masaj
+293|Restaurant|Étterem|Restaurant|Ресторан|Reštaurácia|Restaurant
+294|Book a session|Gőzölés foglalása|Dampfgang buchen|Записаться|Rezervovať paru|Rezervă
+295|Russian bathhouse · Sombor|Orosz gőzfürdő · Zombor|Russische Banja · Sombor|Русская баня · Сомбор|Ruská baňa · Sombor|Baie rusească · Sombor
+296|Steam,|Gőz,|Dampf,|Пар,|Para,|Aburi,
+297|soup|leves|Suppe|суп|polievka|supă
+298|and talks into the night|és beszélgetés késő estig|und Gespräche bis spät|и беседы допоздна|a reči do noci|și povești până târziu
+299|Group steam sessions with a steam master, massage and a Russian restaurant in the same courtyard. Come alone or bring the whole crew.|Közös gőzölések gőzmesterrel, masszázs és orosz étterem egy udvarban. Jöjjön egyedül vagy az egész társasággal.|Gemeinsame Dampfgänge mit Bademeister, Massagen und ein russisches Restaurant im selben Hof. Kommen Sie allein oder mit der ganzen Runde.|Общие парения с пармастером, массаж и ресторан русской кухни в одном дворе. Приходите одни или всей компанией.|Spoločné parenie s majstrom pary, masáže a reštaurácia ruskej kuchyne v jednom dvore. Príďte sami alebo s celou partiou.|Ședințe comune cu maestru de abur, masaj și restaurant cu bucătărie rusească în aceeași curte. Veniți singuri sau cu toată gașca.
+300|Choose a session|Válasszon gőzölést|Dampfgang wählen|Выбрать сеанс|Vybrať paru|Alegeți ședința
+301|Restaurant menu|Az étterem étlapja|Speisekarte|Меню ресторана|Menu reštaurácie|Meniul restaurantului
+302|Group sessions every day|Közös gőzölés minden nap|Gemeinsame Dampfgänge täglich|Общие парения каждый день|Spoločné parenie každý deň|Ședințe comune în fiecare zi
+303|Ice-water pool|Jeges vizű medence|Eiswasserbecken|Бассейн с ледяной водой|Bazén s ľadovou vodou|Bazin cu apă rece ca gheața
+304|Experienced steam masters|Tapasztalt gőzmesterek|Erfahrene Bademeister|Опытные пармастера|Skúsení majstri pary|Maeștri de abur cu experiență
+305|Russian oven|Orosz kemence|Russischer Ofen|Русская печь|Ruská pec|Cuptor rusesc
+306|Parties for up to 60 guests|Rendezvények 60 vendégig|Feiern bis 60 Gäste|Праздники до 60 гостей|Oslavy do 60 hostí|Petreceri până la 60 de invitați
+307|What we offer|Mit kínálunk|Was wir haben|Что у нас есть|Čo ponúkame|Ce avem
+308|Three doors of the bathhouse|A fürdő három ajtaja|Drei Türen der Banja|Три двери бани|Troje dverí bane|Cele trei uși ale băii
+309|Group steam sessions|Közös gőzölések|Gemeinsame Dampfgänge|Общие парения|Spoločné parenie|Ședințe comune de abur
+310|3-hour sessions with a steam master, birch whisks and a pool. From 1.500 din.|3 órás alkalmak gőzmesterrel, nyírfavesszővel és medencével. Már 1.500 dintól.|3-Stunden-Termine mit Bademeister, Birkenquasten und Becken. Ab 1.500 din.|Сеансы по 3 часа с пармастером, вениками и бассейном. От 1.500 din.|Trojhodinové termíny s majstrom pary, metličkami a bazénom. Od 1.500 din.|Ședințe de 3 ore cu maestru de abur, mături de mesteacăn și bazin. De la 1.500 din.
+311|Schedule and prices →|Időpontok és árak →|Zeiten und Preise →|Расписание и цены →|Rozvrh a ceny →|Program și prețuri →
+312|Massages and steaming|Masszázs és vesszőzés|Massagen und Quastenanwendung|Массаж и парение|Masáže a parenie|Masaj și aburi
+313|Honey, classic, one-to-one steaming with a birch whisk. From 2.000 din.|Mézes, klasszikus, egyéni nyírfavesszős gőzölés. Már 2.000 dintól.|Honigmassage, klassische Massage, Birkenquaste einzeln. Ab 2.000 din.|Медовый, классический, индивидуальное парение веником. От 2.000 din.|Medová, klasická, parenie metličkou jeden na jedného. Od 2.000 din.|Cu miere, clasic, aburi cu mătura unu la unu. De la 2.000 din.
+314|Massage menu →|Masszázskínálat →|Massagekarte →|Меню массажа →|Ponuka masáží →|Meniul de masaj →
+315|Fish soup, oven soup, pies and juices. You can come in your bath sheet.|Halászlé, kemencés leves, piték és üdítők. Lepedőben is jöhet.|Fischsuppe, Ofensuppe, Kuchen und Säfte. Gern auch im Badetuch.|Уха, щи из печи, пироги и морсы. Можно прямо в простыне.|Rybacia polievka, polievka z pece, koláče a džúsy. Môžete prísť aj v plachte.|Supă de pește, supă la cuptor, plăcinte și sucuri. Puteți veni și în cearșaf.
+316|Menu and parties →|Étlap és rendezvények →|Karte und Feiern →|Меню и праздники →|Menu a oslavy →|Meniu și petreceri →
+317|Today|Ma|Heute|Сегодня|Dnes|Azi
+318|Today’s sessions|Mai gőzölések|Dampfgänge heute|Сеансы на сегодня|Dnešné termíny|Ședințele de azi
+=*. Svaka para traje # sata, u grupi do # ljudi.|*. Each session lasts # hours, in a group of up to #.|*. Egy alkalom # óra, legfeljebb # fős csoportban.|*. Jeder Dampfgang dauert # Stunden, in Gruppen bis # Personen.|*. Каждый сеанс длится # часа, в группе до # человек.|*. Každý termín trvá # hodiny, v skupine do # ľudí.|*. Fiecare ședință durează # ore, în grup de până la # persoane.
+320|Light steam|Enyhe gőz|Leichter Dampf|Лёгкий пар|Ľahká para|Abur ușor
+321|already started|már elkezdődött|hat schon begonnen|уже начался|už sa začala|a început deja
+322|Herbal steam|Gyógynövényes gőz|Kräuterdampf|Травяной пар|Bylinková para|Abur cu plante
+323|Evening steam|Esti gőz|Abenddampf|Вечерний пар|Večerná para|Aburi de seară
+=mesta: #|places: #|szabad hely: #|Plätze: #|мест: #|miest: #|locuri: #
+325|Dish of the week|A hét étele|Gericht der Woche|Блюдо недели|Jedlo týždňa|Preparatul săptămânii
+326|Tsar’s fish soup with a pie|Cári halászlé pitével|Zarenfischsuppe mit Pastete|Царская уха с пирогом|Cárska rybacia polievka s koláčom|Supă de pește „a țarului” cu plăcintă
+327|Three kinds of fish slow-cooked in the oven and a warm salmon pie. The best thing to eat after a steam.|Háromféle hal kemencében párolva és meleg lazacos pite. Gőzölés után ennél jobbat nem ehet.|Drei Fischsorten aus dem Ofen und eine warme Lachspastete. Das Beste, was man nach dem Dampf essen kann.|Три вида рыбы, томлённые в печи, и тёплый пирог с лососем. Лучшее, что можно съесть после парной.|Tri druhy rýb dusené v peci a teplý koláč s lososom. To najlepšie, čo si môžete dať po pare.|Trei feluri de pește gătite lent la cuptor și o plăcintă caldă cu somon. Cel mai bun lucru după aburi.
+328|Full menu|Teljes étlap|Ganze Karte|Всё меню|Celé menu|Tot meniul
+329|Offers|Akciók|Aktionen|Акции|Akcie|Oferte
+330|Reasons to come more often|Okok, hogy gyakrabban jöjjön|Gründe, öfter zu kommen|Причины приходить чаще|Dôvody chodiť častejšie|Motive să veniți mai des
+331|Weekday mornings|Hétköznap reggel|Werktags am Morgen|По будням утром|V pracovné dni ráno|Dimineața în zilele lucrătoare
+332|Discounted morning sessions Monday to Thursday.|Reggeli gőzölések hétfőtől csütörtökig kedvezménnyel.|Morgens von Montag bis Donnerstag mit Rabatt.|Утренние сеансы с понедельника по четверг со скидкой.|Ranné termíny od pondelka do štvrtka so zľavou.|Ședințe de dimineață de luni până joi cu reducere.
+333|Package|Csomag|Paket|Абонемент|Balík|Pachet
+334|Buy five sessions and the sixth is free. Valid for six months.|Öt gőzölés után a hatodik ajándék. Fél évig érvényes.|Fünf Dampfgänge kaufen, der sechste ist gratis. Ein halbes Jahr gültig.|Купите пять сеансов, шестой в подарок. Действует полгода.|Kúpte si päť termínov, šiesty je zadarmo. Platí pol roka.|Cumpărați cinci ședințe, a șasea e cadou. Valabil șase luni.
+335|For your birthday|Születésnapra|Zum Geburtstag|На день рождения|Na narodeniny|De ziua dumneavoastră
+336|The birthday guest steams free when coming with a group of four or more.|Az ünnepelt ingyen gőzölhet, ha legalább négyfős társasággal érkezik.|Das Geburtstagskind hat freien Eintritt, wenn es mit mindestens vier Personen kommt.|Именинник парится бесплатно, если приходит с компанией от четырёх человек.|Oslávenec má paru zadarmo, ak príde s partiou štyroch a viac ľudí.|Sărbătoritul intră gratuit dacă vine cu un grup de cel puțin patru persoane.
+337|POLOK · Russian bathhouse and restaurant · +381 60 000 3344|POLOK · orosz gőzfürdő és étterem · +381 60 000 3344|POLOK · russische Banja und Restaurant · +381 60 000 3344|POLOK · русская баня и ресторан · +381 60 000 3344|POLOK · ruská baňa a reštaurácia · +381 60 000 3344|POLOK · baie rusească și restaurant · +381 60 000 3344
+338|Demo project · the business is fictional · design and development:|Bemutató projekt · a cég kitalált · tervezés és kivitelezés:|Demo-Projekt · die Firma ist erfunden · Design und Umsetzung:|Демопроект · компания вымышлена · дизайн и разработка:|Ukážkový projekt · firma je vymyslená · dizajn a realizácia:|Proiect demonstrativ · firma este fictivă · design și realizare:
+339|Contact — POLOK|Kapcsolat — POLOK|Kontakt — POLOK|Контакты — POLOK|Kontakt — POLOK|Contact — POLOK
+340|Demo website: address, opening hours, bathhouse rules and party enquiries.|Bemutató weboldal: cím, nyitvatartás, a fürdő szabályai és rendezvénykérés.|Demo-Website: Adresse, Öffnungszeiten, Banja-Regeln und Anfrage für Feiern.|Демосайт: адрес, часы работы, правила бани и заявка на праздник.|Ukážkový web: adresa, otváracie hodiny, pravidlá bane a žiadosť o oslavu.|Site demonstrativ: adresă, program, regulile băii și cerere pentru petreceri.
+341|How to find us|Így talál ránk|So finden Sie uns|Как нас найти|Ako nás nájdete|Cum ne găsiți
+342|A courtyard behind a wooden gate, parking for 30 cars. Open every day, at weekends until the last night session.|Udvar a fakapu mögött, parkoló 30 autónak. Minden nap nyitva, hétvégén az utolsó éjszakai gőzölésig.|Ein Hof hinter dem Holztor, Parkplatz für 30 Autos. Täglich geöffnet, am Wochenende bis zum letzten Nachtdampf.|Двор за деревянными воротами, парковка на 30 машин. Работаем каждый день, в выходные до последнего ночного сеанса.|Dvor za drevenou bránou, parkovisko pre 30 áut. Otvorené každý deň, cez víkend do poslednej nočnej pary.|O curte în spatele porții de lemn, parcare pentru 30 de mașini. Deschis zilnic, în weekend până la ultima ședință de noapte.
+344|10 minutes’ walk from the centre|10 perc gyalog a központtól|10 Gehminuten vom Zentrum|10 минут пешком от центра|10 minút pešo z centra|10 minute pe jos din centru
+345|Mon–Thu 10:00–22:00|H–Cs 10:00–22:00|Mo–Do 10:00–22:00|Пн–Чт 10:00–22:00|Po–Št 10:00–22:00|Lun–Joi 10:00–22:00
+346|Fri–Sun 10:00–01:00|P–V 10:00–01:00|Fr–So 10:00–01:00|Пт–Вс 10:00–01:00|Pi–Ne 10:00–01:00|Vin–Dum 10:00–01:00
+347|Restaurant open from 12:00|Az étterem 12:00-tól van nyitva|Restaurant ab 12:00 Uhr|Ресторан работает с 12:00|Reštaurácia otvorená od 12:00|Restaurantul este deschis de la 12:00
+348|Instagram and Facebook: @polok.banja|Instagram és Facebook: @polok.banja|Instagram und Facebook: @polok.banja|Instagram и Facebook: @polok.banja|Instagram a Facebook: @polok.banja|Instagram și Facebook: @polok.banja
+349|What to bring|Mit hozzon magával|Was Sie mitbringen sollten|Что взять с собой|Čo si priniesť|Ce să aduceți
+350|Swimwear: sessions are mixed, for men and women|Fürdőruha: a gőzölések közösek férfiaknak és nőknek|Badekleidung: Die Dampfgänge sind für Männer und Frauen gemeinsam|Купальник или плавки: парения общие для мужчин и женщин|Plavky: para je spoločná pre mužov aj ženy|Costum de baie: ședințele sunt comune pentru bărbați și femei
+351|Sheets, towels, slippers and hats are provided free|Lepedőt, törölközőt, papucsot és sapkát ingyen adunk|Badetücher, Handtücher, Schlappen und Mützen geben wir kostenlos|Простыни, полотенца, тапочки и шапки даём бесплатно|Plachty, uteráky, papuče a čiapky dávame zadarmo|Cearșafuri, prosoape, papuci și căciuli oferim gratuit
+352|You can buy whisks on site or bring your own|Nyírfavesszőt a helyszínen vehet, vagy hozhat sajátot|Quasten können Sie vor Ort kaufen oder selbst mitbringen|Веники можно купить на месте или принести свои|Metličky si môžete kúpiť na mieste alebo priniesť vlastné|Măturile se pot cumpăra la fața locului sau aduceți-le pe ale voastre
+353|Children under 14 may attend daytime sessions with their parents|14 év alatti gyermekek szüleikkel a nappali gőzölésekre jöhetnek|Kinder bis 14 Jahre kommen mit den Eltern zu den Tagesdampfgängen|Дети до 14 лет ходят с родителями на дневные сеансы|Deti do 14 rokov chodia s rodičmi na denné termíny|Copiii sub 14 ani intră cu părinții la ședințele de zi
+354|Party enquiry or question|Rendezvénykérés vagy kérdés|Anfrage für eine Feier oder Frage|Заявка на праздник или вопрос|Žiadosť o oslavu alebo otázka|Cerere pentru petrecere sau întrebare
+355|Sergey|Szergej|Sergej|Сергей|Sergej|Serghei
+356|Occasion|Alkalom|Anlass|Повод|Príležitosť|Ocazia
+357|Party|Rendezvény|Feier|Праздник|Oslava|Petrecere
+358|Birthday|Születésnap|Geburtstag|День рождения|Narodeniny|Zi de naștere
+359|Company party|Céges rendezvény|Firmenfeier|Корпоратив|Firemná oslava|Petrecere de firmă
+360|Gift voucher|Ajándékutalvány|Geschenkgutschein|Подарочный сертификат|Darčekový poukaz|Voucher cadou
+361|Another question|Más kérdés|Andere Frage|Другой вопрос|Iná otázka|Altă întrebare
+362|Send|Küldés|Senden|Отправить|Odoslať|Trimite
+363|Steam and massage — POLOK|Gőz és masszázs — POLOK|Dampf und Massage — POLOK|Парение и массаж — POLOK|Para a masáže — POLOK|Aburi și masaj — POLOK
+364|Demo website: group session schedule, massage menu and online booking.|Bemutató weboldal: közös gőzölések időpontjai, masszázskínálat és online foglalás.|Demo-Website: Zeitplan der gemeinsamen Dampfgänge, Massagekarte und Online-Buchung.|Демосайт: расписание общих парений, меню массажа и онлайн-запись.|Ukážkový web: rozvrh spoločného parenia, ponuka masáží a online rezervácia.|Site demonstrativ: programul ședințelor comune, meniul de masaj și rezervare online.
+365|Heat, whisk and pool|Hőség, nyírfavessző és medence|Hitze, Quaste und Becken|Жар, веник и бассейн|Teplo, metlička a bazén|Căldură, mătură și bazin
+366|A group session lasts 3 hours: several rounds in the steam room with a steam master, an ice-water pool and herbal tea. Sheets and slippers are provided.|A közös gőzölés 3 óra: több kör a gőzkamrában gőzmesterrel, jeges vizű medence és gyógytea. Lepedőt és papucsot adunk.|Ein gemeinsamer Dampfgang dauert 3 Stunden: mehrere Runden im Dampfraum mit Bademeister, Eiswasserbecken und Kräutertee. Badetücher und Schlappen gibt es bei uns.|Общее парение длится 3 часа: несколько заходов в парную с пармастером, бассейн с ледяной водой и травяной чай. Простыни и тапочки даём.|Spoločné parenie trvá 3 hodiny: niekoľko vstupov do parnej miestnosti s majstrom pary, bazén s ľadovou vodou a bylinkový čaj. Plachty a papuče dostanete u nás.|O ședință comună durează 3 ore: mai multe intrări în camera de aburi cu maestrul, bazin cu apă rece și ceai de plante. Cearșafuri și papuci oferim noi.
+367|Weekdays|Hétköznap|Werktags|Будни|Pracovné dni|Zile lucrătoare
+368|Monday — Thursday|Hétfő — csütörtök|Montag — Donnerstag|Понедельник — четверг|Pondelok — štvrtok|Luni — joi
+369|For first-timers: gentle heat and herbal tea|Első alkalomra: enyhe hő és gyógytea|Für das erste Mal: milde Hitze und Kräutertee|Для первого раза: мягкий жар и травяной чай|Na prvý raz: mierne teplo a bylinkový čaj|Pentru prima dată: căldură blândă și ceai de plante
+370|3 hours|3 óra|3 Stunden|3 часа|3 hodiny|3 ore
+371|pool|medence|Becken|бассейн|bazén|bazin
+372|tea|tea|Tee|чай|čaj|ceai
+=# din / os.|# din / person|# din / fő|# din / Pers.|# din / чел.|# din / os.|# din / pers.
+374|The steam master works with mint, thyme and oregano|A gőzmester mentával, kakukkfűvel és oregánóval dolgozik|Der Bademeister arbeitet mit Minze, Thymian und Oregano|Пармастер работает с мятой, чабрецом и душицей|Majster pary pracuje s mätou, materinou dúškou a oreganom|Maestrul lucrează cu mentă, cimbrișor și sovârv
+376|A ritual with the steam master, honey scrub, pool|Szertartás gőzmesterrel, mézes radír, medence|Ritual mit dem Bademeister, Honigpeeling, Becken|Ритуал с пармастером, медовый скраб, бассейн|Rituál s majstrom pary, medový peeling, bazén|Ritual cu maestrul de abur, peeling cu miere, bazin
+378|Weekend|Hétvége|Wochenende|Выходные|Víkend|Weekend
+379|Friday — Sunday|Péntek — vasárnap|Freitag — Sonntag|Пятница — воскресенье|Piatok — nedeľa|Vineri — duminică
+380|Morning steam|Reggeli gőz|Morgendampf|Утренний пар|Ranná para|Aburi de dimineață
+381|Invigorating steam, contrast pool, pancakes afterwards|Frissítő gőz, váltóvizes medence, utána palacsinta|Belebender Dampf, Kontrastbecken, danach Pfannkuchen|Бодрящий пар, контрастный бассейн, блины после|Osviežujúca para, kontrastný bazén, potom palacinky|Aburi înviorători, bazin de contrast, clătite la final
+383|Oak steam|Tölgyfagőz|Eichendampf|Дубовый пар|Dubová para|Aburi cu stejar
+384|Oak whisks and a salt scrub|Tölgyfavessző és sós radír|Eichenquasten und Salzpeeling|Дубовые веники и солевой скраб|Dubové metličky a soľný peeling|Mături de stejar și peeling cu sare
+385|Fire steam|Tüzes gőz|Feuerdampf|Огненный пар|Ohnivá para|Aburi de foc
+386|The hottest ritual of the evening with two steam masters|Az est legforróbb szertartása két gőzmesterrel|Das heißeste Ritual des Abends mit zwei Bademeistern|Самый жаркий ритуал вечера с двумя пармастерами|Najhorúcejší rituál večera s dvoma majstrami pary|Cel mai fierbinte ritual al serii, cu doi maeștri
+388|Night steam|Éjszakai gőz|Nachtdampf|Ночной пар|Nočná para|Aburi de noapte
+389|Under the stars: candles, pool and a warm honey drink|Csillagok alatt: gyertyák, medence és meleg mézes ital|Unter den Sternen: Kerzen, Becken und ein warmes Honiggetränk|Под звёздами: свечи, бассейн и тёплый сбитень|Pod hviezdami: sviečky, bazén a teplý medový nápoj|Sub stele: lumânări, bazin și băutură caldă cu miere
+391|Massage menu|Masszázskínálat|Massagekarte|Меню массажа|Ponuka masáží|Meniul de masaj
+392|Can be added to any session: the masseur picks you up between rounds.|Bármelyik gőzöléshez kérhető: a masszőr a körök között jön Önért.|Zu jedem Dampfgang buchbar: Der Masseur holt Sie zwischen den Runden ab.|Можно добавить к любому сеансу: массажист забирает вас между заходами.|Dá sa pridať ku každej pare: masér si vás vyzdvihne medzi vstupmi.|Se poate adăuga la orice ședință: maseurul vă preia între intrări.
+393|One-to-one steaming with a whisk|Egyéni vesszőzés|Quastenanwendung einzeln|Парение веником 1 на 1|Parenie metličkou 1 na 1|Aburi cu mătura, 1 la 1
+=# minuta|# minutes|# perc|# Minuten|# минут|# minút|# minute
+395|Classic massage|Klasszikus masszázs|Klassische Massage|Классический массаж|Klasická masáž|Masaj clasic
+397|Honey massage|Mézes masszázs|Honigmassage|Медовый массаж|Medová masáž|Masaj cu miere
+399|Back massage|Hátmasszázs|Rückenmassage|Массаж спины|Masáž chrbta|Masaj de spate
+400|Salt scrub|Sós bőrradír|Salzpeeling|Солевой скраб|Soľný peeling|Peeling cu sare
+401|Glove scrub|Bőrradír kesztyűvel|Peeling mit dem Handschuh|Пилинг рукавицей|Peeling rukavicou|Peeling cu mănușa
+402|Online booking|Online foglalás|Online-Buchung|Онлайн-запись|Online rezervácia|Rezervare online
+403|Pay on site. You can cancel free of charge up to 3 hours before.|Fizetés a helyszínen. Az időpont 3 órával előtte ingyen lemondható.|Zahlung vor Ort. Kostenlose Stornierung bis 3 Stunden vorher.|Оплата на месте. Отменить можно бесплатно за 3 часа.|Platba na mieste. Termín môžete bezplatne zrušiť 3 hodiny vopred.|Plata la fața locului. Puteți anula gratuit cu 3 ore înainte.
+405|Tomorrow|Holnap|Morgen|Завтра|Zajtra|Mâine
+417|Session|Gőzölés|Dampfgang|Сеанс|Para|Ședința
+422|Guests|Vendégek|Gäste|Гостей|Hostia|Persoane
+423|Fewer guests|Kevesebb vendég|Weniger Gäste|Меньше гостей|Menej hostí|Mai puține persoane
+424|More guests|Több vendég|Mehr Gäste|Больше гостей|Viac hostí|Mai multe persoane
+425|Add a massage|Masszázs hozzáadása|Massage hinzufügen|Добавить массаж|Pridať masáž|Adaugă masaj
+426|Your session|Az Ön foglalása|Ihr Dampfgang|Ваш сеанс|Vaša para|Ședința dumneavoastră
+427|When|Mikor|Wann|Когда|Kedy|Când
+=* × #|* × #|* × #|* × #|* × #|* × #|* × #
+430|Massages|Masszázs|Massagen|Массаж|Masáže|Masaj
+431|none|nincs|keine|нет|nie|nu
+432|Book|Foglalás|Buchen|Записаться|Rezervovať|Rezervă
+433|Restaurant — POLOK|Étterem — POLOK|Restaurant — POLOK|Ресторан — POLOK|Reštaurácia — POLOK|Restaurant — POLOK
+434|Demo website: the Russian restaurant menu and a party price calculator.|Bemutató weboldal: az orosz étterem étlapja és rendezvénykalkulátor.|Demo-Website: Karte des russischen Restaurants und Preisrechner für Feiern.|Демосайт: меню ресторана русской кухни при бане и расчёт стоимости праздника.|Ukážkový web: menu ruskej reštaurácie pri bani a kalkulačka oslavy.|Site demonstrativ: meniul restaurantului rusesc și calculator pentru petreceri.
+435|Calculate a party|Rendezvény kiszámítása|Feier berechnen|Рассчитать праздник|Vypočítať oslavu|Calculați petrecerea
+436|Oven soup and tea from the samovar|Kemencés leves és tea a szamovárból|Suppe aus dem Ofen und Tee aus dem Samowar|Щи из печи и чай из самовара|Polievka z pece a čaj zo samovaru|Supă la cuptor și ceai din samovar
+437|Russian cooking without the fuss: everything comes from a wood-fired oven. Drop in after your steam straight in a bath sheet, or come just to eat.|Orosz konyha sallang nélkül: mindent fatüzelésű kemencében készítünk. Jöjjön gőzölés után egyenesen lepedőben, vagy csak enni.|Russische Küche ohne Pomp: Alles kommt aus dem Holzofen. Kommen Sie nach dem Dampf direkt im Badetuch oder einfach nur zum Essen.|Русская кухня без пафоса: всё готовим в дровяной печи. Заходите после парной прямо в простыне или приезжайте отдельно.|Ruská kuchyňa bez pompy: všetko pripravujeme v peci na drevo. Príďte po pare rovno v plachte alebo len na jedlo.|Bucătărie rusească fără fast: totul se gătește la cuptorul cu lemne. Veniți după aburi direct în cearșaf sau doar la masă.
+438|Zander, salmon and pike slow-cooked in the oven, plus a warm fish pie. Only until Sunday.|Süllő, lazac és csuka kemencében párolva, hozzá meleg halas pite. Csak vasárnapig.|Zander, Lachs und Hecht aus dem Ofen, dazu eine warme Fischpastete. Nur bis Sonntag.|Судак, лосось и щука, томлённые в печи, плюс тёплый рыбник. Только до воскресенья.|Zubáč, losos a šťuka dusené v peci a k tomu teplý rybí koláč. Len do nedele.|Șalău, somon și știucă gătite lent la cuptor, plus plăcintă caldă cu pește. Doar până duminică.
+439|What’s in the oven|Mi van a kemencében|Was im Ofen ist|Что в печи|Čo je v peci|Ce e în cuptor
+440|From the oven|Kemencéből|Aus dem Ofen|Из печи|Z pece|Din cuptor
+441|Tsar’s fish soup|Cári halászlé|Zarenfischsuppe|Царская уха|Cárska rybacia polievka|Supă de pește „a țarului”
+442|three kinds of fish, pie|háromféle hal, pite|drei Fischsorten, Pastete|три вида рыбы, пирог|tri druhy rýb, koláč|trei feluri de pește, plăcintă
+443|Cabbage soup|Káposztaleves|Kohlsuppe|Щи|Kapustnica|Supă de varză
+444|slow-cooked in the oven|kemencében párolva|im Ofen geschmort|томлёные в печи|dusené v peci|gătite lent la cuptor
+445|beef and pork|marha- és sertéshús|Rind und Schwein|говядина и свинина|hovädzie a bravčové|vită și porc
+446|Pork neck skewers|Sertéstarja-nyárs|Spieße vom Schweinenacken|Шашлык из свиной шеи|Špízy z bravčovej krkovičky|Frigărui din ceafă de porc
+447|with onion and ajvar|hagymával és ajvárral|mit Zwiebeln und Ajvar|с луком и айваром|s cibuľou a ajvarom|cu ceapă și zacuscă
+448|Parties|Rendezvények|Feiern|Праздники|Oslavy|Petreceri
+449|Party calculator|Rendezvénykalkulátor|Preisrechner für Feiern|Расчёт праздника|Kalkulačka oslavy|Calculator pentru petreceri
+450|Birthdays, company parties and stag nights. Work out an estimate; our manager will confirm the exact price.|Születésnapok, céges rendezvények és legénybúcsúk. Számolja ki a hozzávetőleges árat, a pontosat munkatársunk mondja meg.|Geburtstage, Firmenfeiern und Junggesellenabende. Berechnen Sie den ungefähren Preis, den genauen nennt Ihnen unser Team.|Дни рождения, корпоративы и мальчишники. Рассчитайте примерную цену, точную назовёт администратор.|Narodeniny, firemné oslavy a rozlúčky so slobodou. Vypočítajte si orientačnú cenu, presnú vám povie administrátor.|Zile de naștere, petreceri de firmă și burlăcii. Calculați prețul orientativ; cel exact vi-l spune administratorul.
+451|Guests:|Vendégek:|Gäste:|Гостей:|Hostia:|Invitați:
+452|Number of guests|Vendégek száma|Anzahl der Gäste|Количество гостей|Počet hostí|Numărul de invitați
+453|Basic|Alap|Basis|Базовый|Základný|De bază
+454|starters, main course, juice · 1.800 din/person|előételek, főétel, üdítő · 1.800 din/fő|Vorspeisen, Hauptgericht, Saft · 1.800 din/Pers.|закуски, горячее, сок · 1.800 din/чел.|predjedlá, hlavné jedlo, džús · 1.800 din/os.|aperitive, fel principal, suc · 1.800 din/pers.
+455|Bathhouse feast|Fürdős lakoma|Banja-Festmahl|Банный пир|Kúpeľná hostina|Ospățul băii
+456|+ pies, skewers, dessert · 2.600 din/person|+ piték, nyársak, desszert · 2.600 din/fő|+ Pasteten, Spieße, Dessert · 2.600 din/Pers.|+ пироги, шашлык, десерт · 2.600 din/чел.|+ koláče, špízy, dezert · 2.600 din/os.|+ plăcinte, frigărui, desert · 2.600 din/pers.
+457|Tsar’s table|Cári asztal|Zarentafel|Царский стол|Cárska tabuľa|Masa țarului
+458|+ fish soup, caviar, roast piglet · 3.800 din/person|+ halászlé, kaviár, malacsült · 3.800 din/fő|+ Fischsuppe, Kaviar, Spanferkel · 3.800 din/Pers.|+ уха, икра, поросёнок · 3.800 din/чел.|+ rybacia polievka, kaviár, prasiatko · 3.800 din/os.|+ supă de pește, caviar, purcel · 3.800 din/pers.
+459|Room|Terem|Saal|Зал|Sála|Sala
+460|Small room|Kisterem|Kleiner Saal|Малый зал|Malá sála|Sala mică
+461|up to 20 guests · free|20 vendégig · ingyenes|bis 20 Gäste · kostenlos|до 20 гостей · бесплатно|do 20 hostí · zdarma|până la 20 de invitați · gratuit
+462|Large room|Nagyterem|Großer Saal|Большой зал|Veľká sála|Sala mare
+463|up to 60 guests · 10.000 din|60 vendégig · 10.000 din|bis 60 Gäste · 10.000 din|до 60 гостей · 10.000 din|do 60 hostí · 10.000 din|până la 60 de invitați · 10.000 din
+464|Poolside terrace|Medence melletti terasz|Terrasse am Becken|Терраса у бассейна|Terasa pri bazéne|Terasa de lângă bazin
+465|up to 30 guests · 6.000 din|30 vendégig · 6.000 din|bis 30 Gäste · 6.000 din|до 30 гостей · 6.000 din|do 30 hostí · 6.000 din|până la 30 de invitați · 6.000 din
+466|Extras|Kiegészítők|Extras|Дополнительно|Doplnky|Opțional
+467|Steam master for the group|Gőzmester a csoportnak|Bademeister für die Gruppe|Пармастер для группы|Majster pary pre skupinu|Maestru de abur pentru grup
+468|Private steam room, 3 hours|Privát gőzkamra, 3 óra|Privater Dampfraum, 3 Stunden|Отдельная парная, 3 часа|Súkromná parná miestnosť, 3 hodiny|Cameră de aburi privată, 3 ore
+469|Cake to order|Torta rendelésre|Torte auf Bestellung|Торт на заказ|Torta na objednávku|Tort la comandă
+470|Host and music|Műsorvezető és zene|Moderator und Musik|Ведущий и музыка|Moderátor a hudba|Prezentator și muzică
+471|Your party|Az Ön rendezvénye|Ihre Feier|Ваш праздник|Vaša oslava|Petrecerea dumneavoastră
+=Usluga # %|Service # %|Szervizdíj # %|Service # %|Обслуживание # %|Obsluha # %|Serviciu # %
+=≈ # din po gostu|≈ # din per guest|≈ # din vendégenként|≈ # din pro Gast|≈ # din на гостя|≈ # din na hosťa|≈ # din de invitat
+475|Book the party|Rendezvény foglalása|Feier buchen|Забронировать праздник|Rezervovať oslavu|Rezervă petrecerea

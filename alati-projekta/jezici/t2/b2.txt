@@ -1,0 +1,424 @@
+476|Brica — barbershop|Brica — borbélyüzlet|Brica — Barbershop|Brica — барбершоп|Brica — barbershop|Brica — frizerie
+477|Demo website: Brica barbershop. Try on haircuts, book online in 3 steps and collect loyalty stamps.|Bemutató weboldal: Brica borbélyüzlet. Frizurapróba, online foglalás 3 lépésben és hűségkártya.|Demo-Website: Barbershop Brica. Frisuren ausprobieren, in 3 Schritten online buchen und Treuekarte.|Демосайт: барбершоп Brica. Примерка стрижек, онлайн-запись в 3 шага и карта лояльности.|Ukážkový web: barbershop Brica. Skúška účesov, online rezervácia v 3 krokoch a vernostná karta.|Site demonstrativ: frizeria Brica. Probă de tunsori, rezervare online în 3 pași și card de fidelitate.
+479|Try on|Próba|Anprobe|Примерка|Skúška|Probă
+480|Shop|Üzlet|Salon|Салон|Salón|Salon
+481|Barbers|Borbélyok|Barbiere|Мастера|Majstri|Frizeri
+482|Booking|Foglalás|Buchung|Запись|Rezervácia|Rezervare
+483|Prices|Árak|Preise|Цены|Ceny|Prețuri
+484|Clean fade.|Tiszta fade.|Sauberer Fade.|Чистый фейд.|Čistý fade.|Fade curat.
+485|No waiting.|Várakozás nélkül.|Ohne Warten.|Без ожидания.|Bez čakania.|Fără așteptare.
+486|A barbershop in the centre of Sombor. Try a haircut on the website, choose your barber and time in 30 seconds and come straight to the chair.|Borbélyüzlet Zombor központjában. Próbálja ki a frizurát az oldalon, válasszon borbélyt és időpontot 30 másodperc alatt, és üljön egyenesen a székbe.|Barbershop im Zentrum von Sombor. Frisur auf der Website ausprobieren, Barbier und Termin in 30 Sekunden wählen und direkt auf den Stuhl.|Барбершоп в центре Сомбора. Примерьте стрижку на сайте, выберите мастера и время за 30 секунд и садитесь сразу в кресло.|Barbershop v centre Sombora. Vyskúšajte si účes na webe, vyberte majstra a termín za 30 sekúnd a príďte rovno do kresla.|Frizerie în centrul Somborului. Probați tunsoarea pe site, alegeți frizerul și ora în 30 de secunde și veniți direct pe scaun.
+487|Try a haircut|Frizurapróba|Frisur ausprobieren|Примерить стрижку|Vyskúšať účes|Probează tunsoarea
+488|Book online|Online foglalás|Online buchen|Записаться онлайн|Rezervovať online|Rezervă online
+489|free slots today|szabad időpont ma|freie Termine heute|свободных мест сегодня|voľných termínov dnes|ore libere azi
+490|barbers on shift|borbély műszakban|Barbiere im Dienst|мастера на смене|majstri v službe|frizeri în tură
+491|average haircut|átlagos hajvágás|durchschnittlicher Schnitt|средняя стрижка|priemerné strihanie|tuns în medie
+492|open, Mon–Sat|nyitvatartás, H–Szo|geöffnet, Mo–Sa|часы работы, Пн–Сб|otvorené, Po–So|program, Lun–Sâm
+=Proba: *|Try on: *|Próba: *|Anprobe: *|Примерка: *|Skúška: *|Probă: *
+494|Fade|Fade|Fade|Фейд|Fade|Fade
+495|Choose a haircut and beard, see how it looks on a real person and book with one click.|Válasszon frizurát és szakállt, nézze meg élő példán, és foglaljon egy kattintással.|Frisur und Bart wählen, am echten Beispiel ansehen und mit einem Klick buchen.|Выберите стрижку и бороду, посмотрите на живом примере и запишитесь одним кликом.|Vyberte si účes a bradu, pozrite sa na živom príklade, ako vyzerá, a rezervujte jedným klikom.|Alegeți tunsoarea și barba, vedeți cum arată pe un exemplu real și rezervați cu un clic.
+=Postepen prelaz od kože do dužine|A gradual blend from skin to length|Fokozatos átmenet a bőrtől a hosszig|Sanfter Übergang von der Haut zur Länge|Плавный переход от кожи к длине|Postupný prechod od kože k dĺžke|Tranziție treptată de la piele la lungime
+497|Crop|Crop|Crop|Кроп|Crop|Crop
+=Kratka teksturisana sa šiškama|Short and textured with a fringe|Rövid, texturált, frufruval|Kurz und texturiert mit Pony|Короткая текстурная с чёлкой|Krátky textúrovaný s ofinou|Scurtă, texturată, cu breton
+499|Undercut|Undercut|Undercut|Андеркат|Undercut|Undercut
+=Duga kosa gore, obrijane strane|Long on top, shaved sides|Felül hosszú, oldalt borotvált|Oben lang, Seiten rasiert|Длинный верх, выбритые виски|Hore dlhé, boky vyholené|Lung sus, laterale rase
+501|Classic|Klasszikus|Klassisch|Классика|Klasika|Clasic
+=Razdeljak sa strane, makaze|Side parting, scissors|Oldalválaszték, ollóval|Seitenscheitel, Schere|Боковой пробор, ножницы|Cestička na boku, nožnice|Cărare laterală, foarfecă
+503|Buzz cut|Géppel nyírt|Maschinenschnitt|Под машинку|Na strojček|Cu mașina
+=Ista dužina po celoj glavi|One length all over|Mindenhol egyforma hossz|Gleiche Länge am ganzen Kopf|Одна длина по всей голове|Rovnaká dĺžka po celej hlave|Aceeași lungime peste tot
+505|Beard:|Szakáll:|Bart:|Борода:|Brada:|Barbă:
+506|No beard|Szakáll nélkül|Ohne Bart|Без бороды|Bez brady|Fără barbă
+507|Stubble|Borosta|Dreitagebart|Щетина|Strnisko|Barbă de trei zile
+508|Beard|Szakáll|Bart|Борода|Brada|Barbă
+=Zakaži: *|Book: *|Foglalás: *|Buchen: *|Записаться: *|Rezervovať: *|Rezervă: *
+=fade|fade|fade|Fade|фейд|fade|fade
+=crop|crop|crop|Crop|кроп|crop|crop
+=andercat|undercut|undercut|Undercut|андеркат|undercut|undercut
+=klasika|classic|klasszikus|Klassisch|классика|klasika|clasic
+=na mašinicu|buzz cut|géppel nyírt|Maschinenschnitt|под машинку|na strojček|cu mașina
+510|What it’s like here|Milyen nálunk|So ist es bei uns|Как у нас|Ako je u nás|Cum e la noi
+511|Brick, leather chairs, hot towels and no rush.|Tégla, bőrszékek, forró törölközők és semmi sietség.|Backstein, Ledersessel, heiße Handtücher und keine Eile.|Кирпич, кожаные кресла, горячие полотенца и никакой спешки.|Tehla, kožené kreslá, horúce uteráky a žiadny zhon.|Cărămidă, scaune de piele, prosoape calde și fără grabă.
+512|A barber cutting a customer’s hair|A borbély vendéget nyír|Barbier schneidet einem Kunden die Haare|Барбер стрижёт клиента|Barber strihá zákazníka|Un frizer tunde un client
+513|A fade in 45 minutes|Fade 45 perc alatt|Fade in 45 Minuten|Фейд за 45 минут|Fade za 45 minút|Fade în 45 de minute
+514|Clippers, scissors and styling|Hajnyíró, olló és formázás|Maschine, Schere und Styling|Машинка, ножницы и укладка|Strojček, nožnice a styling|Mașină, foarfecă și styling
+515|A barbershop with a brick wall and a chair|Borbélyüzlet téglafallal és székkel|Barbershop mit Backsteinwand und Stuhl|Барбершоп с кирпичной стеной и креслом|Barbershop s tehlovou stenou a kreslom|Frizerie cu perete de cărămidă și scaun
+516|A shop with 4 chairs|4 székes üzlet|Salon mit 4 Stühlen|Салон на 4 кресла|Salón so 4 kreslami|Salon cu 4 scaune
+517|A barber trimming a customer’s beard|A borbély szakállt igazít|Barbier pflegt den Bart eines Kunden|Барбер приводит в порядок бороду клиента|Barber upravuje zákazníkovi bradu|Un frizer aranjează barba unui client
+518|Beard outline|Szakállkontúr|Bartkontur|Контур бороды|Kontúra brady|Conturul bărbii
+519|Barbers with 5+ years of experience|5+ év tapasztalattal rendelkező borbélyok|Barbiere mit über 5 Jahren Erfahrung|Мастера с опытом от 5 лет|Majstri s viac ako 5-ročnou praxou|Frizeri cu peste 5 ani de experiență
+520|They know how hair should fall|Tudják, hogyan áll jól a haj|Sie wissen, wie Haare fallen müssen|Знают, как должны лежать волосы|Vedia, ako majú vlasy sadnúť|Știu cum trebuie să stea părul
+521|Each has a speciality. If you’re not sure whom to choose, book with whoever is free first.|Mindenkinek megvan a maga szakterülete. Ha nem tudja, kit válasszon, foglaljon az első szabadhoz.|Jeder hat sein Spezialgebiet. Wenn Sie unsicher sind, buchen Sie beim ersten freien.|У каждого своя специализация. Если не знаете, кого выбрать, записывайтесь к первому свободному.|Každý má svoju špecialitu. Ak neviete, koho si vybrať, rezervujte prvého voľného.|Fiecare are specialitatea lui. Dacă nu știți pe cine să alegeți, rezervați la primul liber.
+522|Fade and crop|Fade és crop|Fade und Crop|Фейд и кроп|Fade a crop|Fade și crop
+524|7 years behind the chair. The cleanest fades in town.|7 éve a szék mögött. A legtisztább átmenetek a városban.|7 Jahre hinter dem Stuhl. Die saubersten Übergänge der Stadt.|7 лет за креслом. Самые чистые переходы в городе.|7 rokov za kreslom. Najčistejšie prechody v meste.|7 ani în spatele scaunului. Cele mai curate tranziții din oraș.
+525|Classic and beard|Klasszikus és szakáll|Klassik und Bart|Классика и борода|Klasika a brada|Clasic și barbă
+527|5 years. Razor, hot towel and a perfect outline.|5 éve a szakmában. Borotva, forró törölköző és tökéletes kontúr.|5 Jahre. Rasiermesser, heißes Handtuch und perfekte Kontur.|5 лет. Бритва, горячее полотенце и идеальный контур.|5 rokov. Britva, horúci uterák a dokonalá kontúra.|5 ani. Brici, prosop cald și contur perfect.
+528|Long hair|Hosszú haj|Langes Haar|Длинные волосы|Dlhé vlasy|Păr lung
+530|9 years. Undercuts, blow-drying and anything longer than five centimetres.|9 éve a szakmában. Undercut, hajszárítás és minden, ami öt centinél hosszabb.|9 Jahre. Undercut, Föhnen und alles über fünf Zentimeter.|9 лет. Андеркат, укладка феном и всё длиннее пяти сантиметров.|9 rokov. Undercut, fénovanie a všetko dlhšie než päť centimetrov.|9 ani. Undercut, coafat cu uscătorul și tot ce trece de cinci centimetri.
+531|Book in 3 steps|Foglalás 3 lépésben|Buchung in 3 Schritten|Запись в 3 шага|Rezervácia v 3 krokoch|Rezervare în 3 pași
+532|Services|Szolgáltatások|Leistungen|Услуги|Služby|Servicii
+533|Beard and outline|Szakáll és kontúr|Bart und Kontur|Борода и контур|Brada a kontúra|Barbă și contur
+534|Hot towel shave|Borotválás forró törölközővel|Rasur mit heißem Handtuch|Бритьё с горячим полотенцем|Holenie s horúcim uterákom|Bărbierit cu prosop cald
+535|Children’s haircut|Gyermekhajvágás|Kinderhaarschnitt|Детская стрижка|Detské strihanie|Tuns copii
+536|Barber|Borbély|Barbier|Мастер|Majster|Frizer
+537|Anyone|Bárki|Egal wer|Любой|Ktokoľvek|Oricine
+538|Day and time|Nap és időpont|Tag und Uhrzeit|День и время|Deň a čas|Ziua și ora
+=Danas #|Today #|Ma #.|Heute #.|Сегодня #|Dnes #.|Azi #
+=Pon #|Mon #|H #.|Mo #.|Пн #|Po #.|Lun #
+=Uto #|Tue #|K #.|Di #.|Вт #|Ut #.|Mar #
+=Sre #|Wed #|Sze #.|Mi #.|Ср #|St #.|Mie #
+=Čet #|Thu #|Cs #.|Do #.|Чт #|Št #.|Joi #
+=Pet #|Fri #|P #.|Fr #.|Пт #|Pi #.|Vin #
+=Sub #|Sat #|Szo #.|Sa #.|Сб #|So #.|Sâm #
+=Ned #|Sun #|V #.|So #.|Вс #|Ne #.|Dum #
+546|Your appointment|Az Ön időpontja|Ihr Termin|Ваша запись|Váš termín|Programarea dumneavoastră
+547|Duration|Időtartam|Dauer|Длительность|Trvanie|Durata
+548|Confirm booking|Időpont megerősítése|Termin bestätigen|Подтвердить запись|Potvrdiť termín|Confirmă programarea
+549|Sixth haircut free|A hatodik hajvágás ajándék|Der sechste Schnitt ist gratis|Шестая стрижка в подарок|Šieste strihanie zadarmo|A șasea tunsoare cadou
+550|The card fills up by itself, by phone number. After every five visits the sixth is free. Click the button to see how it works.|A kártya magától telik, telefonszám alapján. Minden öt látogatás után a hatodik ingyenes. Kattintson a gombra, és nézze meg, hogyan működik.|Die Karte füllt sich von selbst über die Telefonnummer. Nach je fünf Besuchen ist der sechste gratis. Klicken Sie auf den Button und sehen Sie, wie es funktioniert.|Карта заполняется сама, по номеру телефона. После каждых пяти визитов шестой бесплатный. Нажмите кнопку и посмотрите, как это работает.|Karta sa vypĺňa sama, podľa telefónneho čísla. Po každých piatich návštevách je šiesta zadarmo. Kliknite na tlačidlo a pozrite sa, ako to funguje.|Cardul se completează singur, după numărul de telefon. După fiecare cinci vizite, a șasea e gratuită. Apăsați butonul și vedeți cum funcționează.
+551|Mark a visit|Látogatás jelölése|Besuch eintragen|Отметить визит|Označiť návštevu|Marchează o vizită
+552|Barber’s chair|Borbélyszék|Barbierstuhl|Барберское кресло|Barberské kreslo|Scaun de frizerie
+=Dolazaka: # od #|Visits: # of #|Látogatások: #/#|Besuche: # von #|Визитов: # из #|Návštevy: # z #|Vizite: # din #
+555|Venac Radomira Putnika 8, Sombor, entrance from the courtyard|Venac Radomira Putnika 8, Zombor, bejárat az udvar felől|Venac Radomira Putnika 8, Sombor, Eingang vom Hof|Venac Radomira Putnika 8, Сомбор, вход со двора|Venac Radomira Putnika 8, Sombor, vchod z dvora|Venac Radomira Putnika 8, Sombor, intrare din curte
+556|Mon–Fri 10–20, Sat 9–17|H–P 10–20, Szo 9–17|Mo–Fr 10–20, Sa 9–17|Пн–Пт 10–20, Сб 9–17|Po–Pi 10–20, So 9–17|Lun–Vin 10–20, Sâm 9–17
+558|Demo project|Bemutató projekt|Demo-Projekt|Демопроект|Ukážkový projekt|Proiect demonstrativ
+559|The business is fictional ·|A cég kitalált ·|Die Firma ist erfunden ·|Компания вымышлена ·|Firma je vymyslená ·|Firma este fictivă ·
+560|design: Milan and Archie|dizájn: Milán és Arcsi|Design: Milan und Archie|дизайн: Милан и Арчи|dizajn: Milan a Arči|design: Milan și Arci
+=Foto: Unsplash|Photos: Unsplash|Fotó: Unsplash|Fotos: Unsplash|Фото: Unsplash|Foto: Unsplash|Foto: Unsplash
+562|Etar — perfume boutique|Etar — parfümbutik|Etar — Parfümboutique|Etar — парфюмерный бутик|Etar — parfuméria|Etar — butic de parfumuri
+563|Intro|Bevezető|Einführung|Вступление|Úvod|Introducere
+565|Skip|Átugrás|Überspringen|Пропустить|Preskočiť|Sari peste
+566|Bestsellers|Slágerek|Bestseller|Хиты|Hity|Cele mai căutate
+567|Catalogue|Katalógus|Katalog|Каталог|Katalóg|Catalog
+568|Booking and delivery|Foglalás és szállítás|Reservierung und Lieferung|Бронь и доставка|Rezervácia a doručenie|Rezervare și livrare
+569|Boutiques|Butikok|Boutiquen|Бутики|Butiky|Buticuri
+570|Interactive scent cloud: move the cursor over it, click to spray|Interaktív illatfelhő: vigye rá az egeret, kattintásra permetez|Interaktive Duftwolke: mit dem Cursor darüberfahren, zum Sprühen klicken|Интерактивное облако аромата: проведите курсором, нажмите, чтобы распылить|Interaktívny oblak vône: prejdite kurzorom, kliknutím rozprášite|Nor de parfum interactiv: treceți cu cursorul, apăsați pentru a pulveriza
+572|An open bottle of Tom Ford Black Orchid|Nyitott Tom Ford Black Orchid üveg|Geöffneter Flakon Tom Ford Black Orchid|Открытый флакон Tom Ford Black Orchid|Otvorený flakón Tom Ford Black Orchid|Sticlă deschisă de Tom Ford Black Orchid
+573|Move the cursor over the cloud · click to spray|Vigye az egeret a felhő fölé · kattintásra permetez|Cursor über die Wolke bewegen · zum Sprühen klicken|Проведите курсором по облаку · нажмите, чтобы распылить|Prejdite kurzorom po oblaku · kliknutím rozprášite|Treceți cursorul peste nor · apăsați pentru a pulveriza
+574|Perfume boutique · Belgrade, since 2019|Parfümbutik · Belgrád, 2019 óta|Parfümboutique · Belgrad, seit 2019|Парфюмерный бутик · Белград, с 2019 года|Parfuméria · Belehrad, od roku 2019|Butic de parfumuri · Belgrad, din 2019
+575|A scent that|Illat, amely|Ein Duft, der|Аромат, который|Vôňa, ktorá|Parfumul care
+576|lingers after you.|Ön után is ott marad.|nach Ihnen bleibt.|остаётся после вас.|po vás zostane.|rămâne după dumneavoastră.
+577|Selective and niche perfumery. Reserve a bottle to try in the boutique or order delivery: same-day courier in Belgrade.|Szelektív és niche parfümök. Foglaljon le egy üveget a butikban való kipróbáláshoz, vagy kérjen szállítást: Belgrádban aznapi futárral.|Selektive und Nischenparfümerie. Reservieren Sie einen Flakon zum Testen in der Boutique oder bestellen Sie: in Belgrad per Kurier am selben Tag.|Селективная и нишевая парфюмерия. Забронируйте флакон, чтобы попробовать в бутике, или закажите доставку: по Белграду курьером в тот же день.|Selektívna a niche parfuméria. Rezervujte si flakón na vyskúšanie v butiku alebo si objednajte doručenie: v Belehrade kuriérom v ten istý deň.|Parfumerie selectivă și de nișă. Rezervați o sticlă ca să o probați în butic sau comandați livrare: în Belgrad, prin curier, în aceeași zi.
+578|Choose a scent|Illat kiválasztása|Duft wählen|Выбрать аромат|Vybrať vôňu|Alegeți parfumul
+579|Reserve in the boutique|Foglalás a butikban|In der Boutique reservieren|Бронь в бутике|Rezervácia v butiku|Rezervare în butic
+580|Being chosen|Most ezeket|Jetzt|Сейчас|Teraz si|Acum
+581|right now|választják|gefragt|выбирают|vyberajú|se aleg
+582|The scents people most often come to the boutique for. We’ll hold any of them for you for 48 hours.|Illatok, amelyekért a leggyakrabban jönnek a butikba. Bármelyiket 48 órán át félretesszük Önnek.|Düfte, für die unsere Kunden am häufigsten kommen. Jeden davon legen wir 48 Stunden für Sie zurück.|Ароматы, за которыми чаще всего приходят в бутик. Любой отложим для вас на 48 часов.|Vône, po ktoré sa do butiku chodí najčastejšie. Ktorúkoľvek vám odložíme na 48 hodín.|Parfumurile pentru care se vine cel mai des în butic. Pe oricare îl păstrăm pentru dumneavoastră 48 de ore.
+583|Best-selling scents, browse with the arrows|Legkelendőbb illatok, lapozás a nyilakkal|Meistverkaufte Düfte, mit den Pfeilen blättern|Самые продаваемые ароматы, листайте стрелками|Najpredávanejšie vône, listujte šípkami|Cele mai vândute parfumuri, navigați cu săgețile
+=od # RSD|from # RSD|# dintól|ab # RSD|от # RSD|od # RSD|de la # RSD
+=od # din|from # din|# dintól|ab # din|от # din|od # din|de la # din
+594|Previous|Előző|Zurück|Назад|Predchádzajúci|Înapoi
+595|Next|Következő|Weiter|Вперёд|Ďalší|Înainte
+596|Only originals from official distributors. Demo display: range, prices and addresses are examples.|Csak eredeti termékek hivatalos forgalmazóktól. Bemutató kirakat: a kínálat, az árak és a címek példák.|Nur Originale von offiziellen Händlern. Demo-Auslage: Sortiment, Preise und Adressen sind Beispiele.|Только оригиналы от официальных дистрибьюторов. Демовитрина: ассортимент, цены и адреса приведены для примера.|Len originály od oficiálnych distribútorov. Ukážkový výklad: sortiment, ceny a adresy sú príklad.|Doar produse originale de la distribuitori oficiali. Vitrină demonstrativă: sortimentul, prețurile și adresele sunt exemple.
+597|Filter|Szűrő|Filter|Фильтр|Filter|Filtru
+598|All|Mind|Alle|Все|Všetky|Toate
+599|Women|Női|Damen|Женские|Dámske|Damă
+600|Men|Férfi|Herren|Мужские|Pánske|Bărbați
+601|Unisex|Uniszex|Unisex|Унисекс|Unisex|Unisex
+602|Niche|Niche|Nische|Нишевые|Niche|De nișă
+=nišni|niche|niche|Nische|нишевый|niche|de nișă
+603|Search|Keresés|Suche|Поиск|Hľadať|Căutare
+604|Brand, scent or note|Márka, illat vagy jegy|Marke, Duft oder Note|Бренд, аромат или нота|Značka, vôňa alebo tón|Brand, parfum sau notă
+605|Sort by|Rendezés|Sortierung|Сортировка|Zoradenie|Sortare
+606|Popular|Népszerű|Beliebt|Популярные|Populárne|Populare
+607|Price: low to high|Legolcsóbb elöl|Preis aufsteigend|Сначала дешёвые|Od najlacnejších|Preț crescător
+608|Price: high to low|Legdrágább elöl|Preis absteigend|Сначала дорогие|Od najdrahších|Preț descrescător
+=Rezerviši *|Reserve *|Foglalás: *|* reservieren|Забронировать *|Rezervovať *|Rezervă *
+612|saffron, bitter almond, amber, cedar|sáfrány, keserűmandula, ámbra, cédrus|Safran, Bittermandel, Amber, Zeder|шафран, горький миндаль, амбра, кедр|šafran, horká mandľa, ambra, céder|șofran, migdală amară, ambră, cedru
+=šafran|saffron|sáfrány|Safran|шафран|šafran|șofran
+=gorki badem|bitter almond|keserűmandula|Bittermandel|горький миндаль|horká mandľa|migdală amară
+=ambra|amber|ámbra|Amber|амбра|ambra|ambră
+=kedar|cedar|cédrus|Zeder|кедр|céder|cedru
+613|Volume|Űrtartalom|Inhalt|Объём|Objem|Volum
+617|black truffle, orchid, patchouli|fekete szarvasgomba, orchidea, pacsuli|schwarze Trüffel, Orchidee, Patschuli|чёрный трюфель, орхидея, пачули|čierna hľuzovka, orchidea, pačuli|trufă neagră, orhidee, paciuli
+620|black cherry, liqueur, tonka bean|fekete cseresznye, likőr, tonkabab|schwarze Kirsche, Likör, Tonkabohne|чёрная вишня, ликёр, бобы тонка|čierna čerešňa, likér, tonka|cireașă neagră, lichior, boabe de tonka
+624|bergamot, Sichuan pepper, ambroxan|bergamott, szecsuáni bors, ambroxán|Bergamotte, Szechuanpfeffer, Ambroxan|бергамот, сычуаньский перец, амброксан|bergamot, sečuánske korenie, ambroxan|bergamotă, piper de Sichuan, ambroxan
+628|passion fruit, peach, musk, sandalwood|maracuja, őszibarack, pézsma, szantálfa|Passionsfrucht, Pfirsich, Moschus, Sandelholz|маракуйя, персик, мускус, сандал|marakuja, broskyňa, pižmo, santalové drevo|fructul pasiunii, piersică, mosc, santal
+632|clove, cinnamon, incense, vanilla|szegfűszeg, fahéj, tömjén, vanília|Nelke, Zimt, Weihrauch, Vanille|гвоздика, корица, ладан, ваниль|klinček, škorica, kadidlo, vanilka|cuișoare, scorțișoară, tămâie, vanilie
+636|coffee, rose, vanilla, white musk|kávé, rózsa, vanília, fehér pézsma|Kaffee, Rose, Vanille, weißer Moschus|кофе, роза, ваниль, белый мускус|káva, ruža, vanilka, biele pižmo|cafea, trandafir, vanilie, mosc alb
+640|orange blossom, tuberose, jasmine, vanilla|narancsvirág, tubarózsa, jázmin, vanília|Orangenblüte, Tuberose, Jasmin, Vanille|цветок апельсина, тубероза, жасмин, ваниль|pomarančový kvet, tuberóza, jazmín, vanilka|floare de portocal, tuberoză, iasomie, vanilie
+645|bergamot, marigold, vetiver, musk|bergamott, bársonyvirág, vetiver, pézsma|Bergamotte, Tagetes, Vetiver, Moschus|бергамот, бархатцы, ветивер, мускус|bergamot, aksamietnica, vetiver, pižmo|bergamotă, crăițe, vetiver, mosc
+651|jasmine, tuberose, rose, apricot|jázmin, tubarózsa, rózsa, kajszibarack|Jasmin, Tuberose, Rose, Aprikose|жасмин, тубероза, роза, абрикос|jazmín, tuberóza, ruža, marhuľa|iasomie, tuberoză, trandafir, caisă
+656|ambroxan, vetiver, iris, incense|ambroxán, vetiver, írisz, tömjén|Ambroxan, Vetiver, Iris, Weihrauch|амброксан, ветивер, ирис, ладан|ambroxan, vetiver, kosatec, kadidlo|ambroxan, vetiver, iris, tămâie
+661|musk, cashmere, rose, oud|pézsma, kasmír, rózsa, oud|Moschus, Kaschmir, Rose, Oud|мускус, кашемир, роза, уд|pižmo, kašmír, ruža, oud|mosc, cașmir, trandafir, oud
+665|peony, white lily, patchouli|bazsarózsa, fehér liliom, pacsuli|Pfingstrose, weiße Lilie, Patschuli|пион, белая лилия, пачули|pivonka, biela ľalia, pačuli|bujor, crin alb, paciuli
+670|vanilla, amber, sandalwood|vanília, ámbra, szantálfa|Vanille, Amber, Sandelholz|ваниль, амбра, сандал|vanilka, ambra, santalové drevo|vanilie, ambră, santal
+671|Try before you buy —|Próbálja ki vásárlás előtt —|Testen vor dem Kauf —|Попробуйте до покупки —|Vyskúšajte pred kúpou —|Probați înainte de a cumpăra —
+672|or straight to your door|vagy kérje egyből haza|oder gleich nach Hause|или сразу домой|alebo rovno domov|sau direct acasă
+673|We’ll hold the bottle for 48 hours.|Az üveget 48 órán át félretesszük.|Wir legen den Flakon 48 Stunden zurück.|Отложим флакон на 48 часов.|Flakón vám odložíme na 48 hodín.|Păstrăm sticla 48 de ore.
+674|Choose the scent, boutique and time that suit you.|Válassza ki az illatot, a butikot és az Önnek megfelelő időpontot.|Wählen Sie Duft, Boutique und passende Zeit.|Выберите аромат, бутик и удобное время.|Vyberte si vôňu, butik a čas, ktorý vám vyhovuje.|Alegeți parfumul, buticul și ora potrivită.
+675|Try it on your skin.|Próbálja ki a bőrén.|Auf der Haut testen.|Попробуйте на коже.|Vyskúšajte na pokožke.|Probați pe piele.
+676|Our consultant will suggest a few similar ones to compare.|Tanácsadónk néhány hasonlót is ajánl összehasonlításként.|Unsere Beratung zeigt Ihnen einige ähnliche zum Vergleich.|Консультант предложит несколько похожих для сравнения.|Poradca navrhne niekoľko podobných na porovnanie.|Consultantul vă va propune câteva similare, pentru comparație.
+677|No prepayment.|Előleg nélkül.|Ohne Anzahlung.|Без предоплаты.|Bez zálohy.|Fără avans.
+678|Pay in the boutique, cancel with one call.|Fizetés a butikban, lemondás egyetlen hívással.|Zahlung in der Boutique, Stornierung mit einem Anruf.|Оплата в бутике, отмена одним звонком.|Platba v butiku, zrušenie jedným telefonátom.|Plata în butic, anulare cu un singur apel.
+679|Choose for reservation|Kiválasztás foglaláshoz|Zur Reservierung wählen|Выбрать для брони|Vybrať na rezerváciu|Alege pentru rezervare
+680|Delivery|Szállítás|Lieferung|Доставка|Doručenie|Livrare
+681|Courier in Belgrade — same day|Futár Belgrádban — aznap|Kurier in Belgrad — am selben Tag|Курьер по Белграду — в тот же день|Kuriér v Belehrade — v ten istý deň|Curier în Belgrad — în aceeași zi
+682|for orders placed by 16:00,|16 óráig leadott rendeléseknél,|bei Bestellung bis 16 Uhr,|при заказе до 16:00,|pri objednávke do 16. hodiny,|pentru comenzi până la ora 16,
+683|Courier across Serbia — 1–2 days,|Futárszolgálat Szerbiában — 1–2 nap,|Kurierdienst in Serbien — 1–2 Tage,|Курьерская служба по Сербии — 1–2 дня,|Kuriérska služba po Srbsku — 1–2 dni,|Curierat în Serbia — 1–2 zile,
+684|to your home address,|házhoz szállítva,|an Ihre Adresse,|на домашний адрес,|na domácu adresu,|la adresa de acasă,
+685|Free from|Ingyenes ettől:|Kostenlos ab|Бесплатно от|Zdarma od|Gratuit de la
+686|and a free 2 ml sample with every order.|és minden rendeléshez 2 ml-es ajándékminta.|und eine 2-ml-Probe gratis zu jeder Bestellung.|и пробник 2 мл в подарок к каждому заказу.|a vzorka 2 ml ako darček ku každej objednávke.|și o mostră de 2 ml cadou la fiecare comandă.
+=Svaki dan # h|Daily #|Minden nap # óráig|Täglich # Uhr|Ежедневно #|Denne # h|Zilnic #
+=Svaki dan #–# h|Daily #–#|Minden nap #–# óra|Täglich #–# Uhr|Ежедневно #–#|Denne #–# h|Zilnic #–#
+690|Choose a scent to reserve|Válasszon illatot a foglaláshoz|Duft zur Reservierung wählen|Выбрать аромат для брони|Vybrať vôňu na rezerváciu|Alegeți parfumul pentru rezervare
+694|Bottom menu|Alsó menü|Untere Navigation|Нижнее меню|Dolné menu|Meniu de jos
+695|Delivery and payment|Szállítás és fizetés|Lieferung und Zahlung|Доставка и оплата|Doručenie a platba|Livrare și plată
+697|© 2026 Etar. Demo website: forms work only on this page and nothing is sent anywhere.|© 2026 Etar. Bemutató weboldal: az űrlapok csak az oldalon belül működnek, semmit sem küldenek el.|© 2026 Etar. Demo-Website: Formulare funktionieren nur auf dieser Seite, nichts wird gesendet.|© 2026 Etar. Демосайт: формы работают только на странице и никуда не отправляются.|© 2026 Etar. Ukážkový web: formuláre fungujú len na stránke a nikam sa neodosielajú.|© 2026 Etar. Site demonstrativ: formularele funcționează doar în pagină și nu se trimit nicăieri.
+698|Close|Bezárás|Schließen|Закрыть|Zavrieť|Închide
+699|Your cart is empty|A kosár üres|Der Warenkorb ist leer|Корзина пуста|Košík je prázdny|Coșul este gol
+700|Browse the catalogue, or reserve a bottle to try it first.|Nézze meg a katalógust, vagy foglaljon le egy üveget, hogy előbb kipróbálja.|Stöbern Sie im Katalog oder reservieren Sie einen Flakon, um ihn erst zu testen.|Посмотрите каталог или забронируйте флакон, чтобы сначала попробовать.|Pozrite si katalóg alebo si rezervujte flakón a najprv ho vyskúšajte.|Răsfoiți catalogul sau rezervați o sticlă ca să o probați mai întâi.
+701|Go to the catalogue|A katalógushoz|Zum Katalog|Перейти в каталог|Prejsť do katalógu|Mergi la catalog
+702|GLASNO — clothes you can hear|GLASNO — ruha, amit hallani|GLASNO — Mode, die man hört|GLASNO — одежда, которую слышно|GLASNO — oblečenie, ktoré počuť|GLASNO — haine care se aud
+703|Demo website: GLASNO online streetwear shop. Catalogue, size choice, cart.|Bemutató weboldal: GLASNO utcai divat webáruház. Katalógus, méretválasztás, kosár.|Demo-Website: Online-Shop für Streetwear GLASNO. Katalog, Größenwahl, Warenkorb.|Демосайт: интернет-магазин уличной одежды GLASNO. Каталог, выбор размера, корзина.|Ukážkový web: internetový obchod so streetwearom GLASNO. Katalóg, výber veľkosti, košík.|Site demonstrativ: magazin online de streetwear GLASNO. Catalog, alegerea mărimii, coș.
+704|Free delivery from 7.000 din · Try on before you pay|Ingyenes szállítás 7.000 din felett · Fizetés előtt felpróbálhatod|Kostenlose Lieferung ab 7.000 din · Anprobe vor dem Bezahlen|Бесплатная доставка от 7.000 din · Примерка до оплаты|Doručenie zdarma od 7.000 din · Vyskúšaš pred zaplatením|Livrare gratuită de la 7.000 din · Probezi înainte să plătești
+706|Full catalogue|Teljes katalógus|Ganzer Katalog|Весь каталог|Celý katalóg|Tot catalogul
+707|Tops|Felsők|Oberteile|Верх|Vrchný diel|Partea de sus
+708|Bottoms|Alsók|Unterteile|Низ|Spodný diel|Partea de jos
+709|Accessories|Kiegészítők|Accessoires|Аксессуары|Doplnky|Accesorii
+710|Drop No. 7 · autumn|7. drop · ősz|Drop Nr. 7 · Herbst|Дроп № 7 · осень|Drop č. 7 · jeseň|Drop nr. 7 · toamnă
+711|Clothes|Ruha,|Mode,|Одежда,|Oblečenie,|Haine
+712|you can|amit|die man|которую|ktoré|care se
+713|hear|hallani|hört|слышно|počuť|aud
+714|Bold streetwear from Novi Sad. We sew in small batches, so you won’t see our pieces on everyone else.|Harsány streetwear Újvidékről. Kis szériában varrunk, így a mi darabunkat nem látod minden második emberen.|Knallige Streetwear aus Novi Sad. Wir nähen in kleinen Serien, deshalb trägt nicht jeder Zweite unsere Teile.|Яркий стритвир из Нови-Сада. Шьём малыми партиями, поэтому нашу вещь ты не увидишь на каждом втором.|Výrazný streetwear z Nového Sadu. Šijeme v malých sériách, preto náš kúsok neuvidíš na každom druhom.|Streetwear îndrăzneț din Novi Sad. Coasem în serii mici, așa că nu vei vedea piesa noastră la fiecare al doilea om.
+715|See the drop|Megnézem a dropot|Drop ansehen|Смотреть дроп|Pozrieť drop|Vezi dropul
+=Hit: duks „*“|Bestseller: “*” hoodie|Sláger: „*” kapucnis pulóver|Hit: Hoodie „*“|Хит: худи «*»|Hit: mikina „*“|Hit: hanorac „*”
+=Duks „*“|“*” hoodie|„*” kapucnis pulóver|Hoodie „*“|Худи «*»|Mikina „*“|Hanorac „*”
+=Majica „*“|“*” T-shirt|„*” póló|T-Shirt „*“|Футболка «*»|Tričko „*“|Tricou „*”
+=Kačket „*“|“*” cap|„*” sapka|Cap „*“|Кепка «*»|Šiltovka „*“|Șapcă „*”
+=Kargo „*“|“*” cargo pants|„*” cargo nadrág|Cargohose „*“|Карго «*»|Kargáče „*“|Cargo „*”
+=Bomber „*“|“*” bomber|„*” bomber dzseki|Bomberjacke „*“|Бомбер «*»|Bomber „*“|Bomber „*”
+=Torba „*“|“*” bag|„*” táska|Tasche „*“|Сумка «*»|Taška „*“|Geantă „*”
+=Čarape „*“|“*” socks|„*” zokni|Socken „*“|Носки «*»|Ponožky „*“|Șosete „*”
+723|Sewn|Varrva|Genäht|Сшито|Šité|Cusut
+724|in Novi Sad|Újvidéken|in Novi Sad|в Нови-Саде|v Novom Sade|în Novi Sad
+725|Delivery in Serbia from 1 day|Szállítás Szerbiában 1 naptól|Lieferung in Serbien ab 1 Tag|Доставка по Сербии от 1 дня|Doručenie po Srbsku od 1 dňa|Livrare în Serbia de la 1 zi
+726|Try on before you pay|Fizetés előtt felpróbálhatod|Anprobe vor dem Bezahlen|Примерка до оплаты|Vyskúšaš pred zaplatením|Probezi înainte să plătești
+727|14-day returns|14 napos visszaküldés|14 Tage Rückgabe|Возврат 14 дней|Vrátenie do 14 dní|Retur în 14 zile
+728|Size by height|Méret magasság szerint|Größe nach Körpergröße|Размер по росту|Veľkosť podľa výšky|Mărime după înălțime
+729|New drop|Új drop|Neuer Drop|Новый дроп|Nový drop|Drop nou
+730|First to sell out|Ezek fogynak el először|Zuerst ausverkauft|Разбирают первым|Vypredá sa prvé|Se vând primele
+731|Full catalogue →|Teljes katalógus →|Ganzer Katalog →|Весь каталог →|Celý katalóg →|Tot catalogul →
+732|Hit|Sláger|Hit|Хит|Hit|Hit
+733|Lime|Lime|Limette|Лайм|Limetka|Lime
+734|Pink|Rózsaszín|Rosa|Розовый|Ružová|Roz
+735|Black|Fekete|Schwarz|Чёрный|Čierna|Negru
+736|Lavender|Levendula|Lavendel|Лаванда|Levanduľa|Lavandă
+737|New|Új|Neu|Новинка|Nové|Nou
+738|White|Fehér|Weiß|Белый|Biela|Alb
+739|Cobalt|Kobaltkék|Kobalt|Кобальт|Kobalt|Cobalt
+740|Few left|Kevés maradt|Nur noch wenige|Мало|Málo kusov|Puține
+742|Olive|Olajzöld|Oliv|Оливковый|Olivová|Oliv
+745|Categories|Kategóriák|Kategorien|Категории|Kategórie|Categorii
+746|Build your outfit|Állítsd össze a szetted|Stell dein Outfit zusammen|Собери образ|Zlož si outfit|Alcătuiește-ți ținuta
+=# komada →|# items →|# darab →|# Teile →|# шт. →|# ks →|# piese →
+=# komad →|# item →|# darab →|# Teil →|# шт. →|# ks →|# piesă →
+=# kom.|# pcs|# db|# Stk.|# шт.|# ks|# buc.
+750|Don’t know|Nem tudod|Du kennst|Не знаешь|Nevieš|Nu îți știi
+751|your size?|a méreted?|deine Größe nicht?|свой размер?|svoju veľkosť?|mărimea?
+752|Enter your height and weight on the product page and we’ll suggest a size based on the cut. Doesn’t fit? We’ll exchange it for free.|Add meg a magasságod és a súlyod a termékoldalon, és a szabás alapján méretet ajánlunk. Nem jó? Ingyen kicseréljük.|Gib auf der Produktseite Größe und Gewicht ein, und wir empfehlen dir die passende Größe zum Schnitt. Passt nicht? Wir tauschen kostenlos um.|Укажи рост и вес на странице товара, и мы предложим размер по крою. Не подошло? Обменяем бесплатно.|Zadaj výšku a váhu na stránke produktu a navrhneme ti veľkosť podľa strihu. Nesedí? Vymeníme zadarmo.|Introdu înălțimea și greutatea pe pagina produsului și îți propunem mărimea după croială. Nu se potrivește? Schimbăm gratuit.
+753|Find my size|Méret keresése|Größe finden|Найти размер|Nájsť veľkosť|Găsește mărimea
+754|GLASNO · streetwear|GLASNO · utcai divat|GLASNO · Streetwear|GLASNO · уличная одежда|GLASNO · streetwear|GLASNO · streetwear
+755|Demo project · design and development:|Bemutató projekt · tervezés és kivitelezés:|Demo-Projekt · Design und Umsetzung:|Демопроект · дизайн и разработка:|Ukážkový projekt · dizajn a realizácia:|Proiect demonstrativ · design și realizare:
+756|Catalogue — GLASNO|Katalógus — GLASNO|Katalog — GLASNO|Каталог — GLASNO|Katalóg — GLASNO|Catalog — GLASNO
+757|Demo website: GLASNO streetwear catalogue with filters and sorting.|Bemutató weboldal: a GLASNO utcai divat katalógusa szűrőkkel és rendezéssel.|Demo-Website: Streetwear-Katalog GLASNO mit Filtern und Sortierung.|Демосайт: каталог уличной одежды GLASNO с фильтрами и сортировкой.|Ukážkový web: katalóg streetwearu GLASNO s filtrami a zoradením.|Site demonstrativ: catalogul de streetwear GLASNO cu filtre și sortare.
+758|Drop No. 7|7. drop|Drop Nr. 7|Дроп № 7|Drop č. 7|Drop nr. 7
+759|Sewn in small batches|Kis szériában varrunk|In kleinen Serien genäht|Шьём малыми партиями|Šijeme v malých sériách|Coasem în serii mici
+760|Category|Kategória|Kategorie|Категория|Kategória|Categorie
+761|All|Mind|Alle|Все|Všetko|Toate
+=# proizvoda|# products|# termék|# Produkte|# товаров|# produktov|# produse
+=# proizvod|# product|# termék|# Produkt|# товар|# produkt|# produs
+763|Popular|Népszerű|Beliebt|Популярное|Populárne|Populare
+764|Cheapest first|Legolcsóbb elöl|Günstigste zuerst|Сначала дешёвые|Od najlacnejších|Cele mai ieftine
+765|Most expensive first|Legdrágább elöl|Teuerste zuerst|Сначала дорогие|Od najdrahších|Cele mai scumpe
+767|Orange|Narancssárga|Orange|Оранжевый|Oranžová|Portocaliu
+770|Cart — GLASNO|Kosár — GLASNO|Warenkorb — GLASNO|Корзина — GLASNO|Košík — GLASNO|Coș — GLASNO
+771|Demo website: online shop cart with a promo code and delivery options.|Bemutató weboldal: webáruházi kosár promóciós kóddal és szállítási móddal.|Demo-Website: Warenkorb mit Gutscheincode und Lieferoptionen.|Демосайт: корзина интернет-магазина с промокодом и выбором доставки.|Ukážkový web: košík internetového obchodu s promo kódom a výberom doručenia.|Site demonstrativ: coșul magazinului online cu cod promoțional și opțiuni de livrare.
+772|Almost yours|Majdnem a tiéd|Fast deins|Почти твоё|Už skoro tvoje|Aproape al tău
+773|It’s still quiet here|Itt még csend van|Hier ist es noch still|Здесь пока тихо|Tu je zatiaľ ticho|Aici e încă liniște
+774|Add something loud, and we’ll keep your cart even if you close the tab.|Tegyél bele valami hangosat, a kosarat akkor is megőrizzük, ha bezárod a lapot.|Leg etwas Lautes hinein, wir merken uns den Warenkorb, auch wenn du den Tab schließt.|Добавь что-нибудь громкое, а мы сохраним корзину, даже если закроешь вкладку.|Pridaj niečo hlasné, košík ti odložíme, aj keď zavrieš kartu.|Adaugă ceva zgomotos, iar noi păstrăm coșul chiar dacă închizi fila.
+775|To the catalogue|A katalógushoz|Zum Katalog|В каталог|Do katalógu|La catalog
+777|Demo website: product page with colour and size choice and a size suggestion by height and weight.|Bemutató weboldal: termékoldal szín- és méretválasztással, ajánlással magasság és súly szerint.|Demo-Website: Produktseite mit Farb- und Größenwahl und Empfehlung nach Größe und Gewicht.|Демосайт: страница товара с выбором цвета, размера и подсказкой по росту и весу.|Ukážkový web: stránka produktu s výberom farby, veľkosti a odporúčaním podľa výšky a váhy.|Site demonstrativ: pagina produsului cu alegerea culorii, a mărimii și recomandare după înălțime și greutate.
+778|Colours|Színek|Farben|Цвета|Farby|Culori
+779|Thick 380 g/m² cotton, relaxed fit, double-layer hood and embroidered lettering on the chest.|Vastag, 380 g/m²-es pamut, laza szabás, dupla kapucni és hímzett felirat a mellrészen.|Dicke Baumwolle 380 g/m², lockerer Schnitt, doppelte Kapuze und gestickter Schriftzug auf der Brust.|Плотный хлопок 380 г/м², свободный крой, двойной капюшон и вышитая надпись на груди.|Hrubá bavlna 380 g/m², voľný strih, dvojitá kapucňa a vyšívaný nápis na hrudi.|Bumbac gros de 380 g/m², croială lejeră, glugă dublă și text brodat pe piept.
+780|Colour:|Szín:|Farbe:|Цвет:|Farba:|Culoare:
+781|Size|Méret|Größe|Размер|Veľkosť|Mărime
+788|Find your size by height and weight|Méret keresése magasság és súly szerint|Größe nach Körpergröße und Gewicht finden|Подобрать размер по росту и весу|Nájsť veľkosť podľa výšky a váhy|Găsește mărimea după înălțime și greutate
+789|Height, cm|Magasság, cm|Größe, cm|Рост, см|Výška, cm|Înălțime, cm
+790|Weight, kg|Súly, kg|Gewicht, kg|Вес, кг|Váha, kg|Greutate, kg
+791|How do you like to wear it|Hogy szereted hordani|Wie trägst du es gern|Как любишь носить|Ako rád nosíš|Cum îți place să porți
+792|True to size|Méret szerint|Passend|По размеру|Podľa veľkosti|Pe măsură
+793|Loose|Lazán|Locker|Свободно|Voľne|Larg
+794|Slimmer|Szűkebben|Enger|Поуже|Užšie|Mai strâmt
+=Odgovara ti *.|Your size is *.|A te méreted: *.|Dir passt *.|Тебе подойдёт *.|Sedí ti *.|Ți se potrivește *.
+=Izaberi *|Choose *|Ezt választom: *|* wählen|Выбрать *|Vybrať *|Alege *
+=Na stanju # kom.|# in stock|Készleten # db|# Stück auf Lager|В наличии # шт.|Na sklade # ks|În stoc # buc.
+798|Go to cart|A kosárhoz|Zum Warenkorb|В корзину|Do košíka|Mergi la coș
+799|Goes well with|Ehhez illik|Passt dazu|С этим носят|Hodí sa k tomu|Se poartă cu
+800|Added|Hozzáadva|Hinzugefügt|Добавлено|Pridané|Adăugat
+801|To cart →|A kosárhoz →|Zum Warenkorb →|В корзину →|Do košíka →|La coș →
+802|Giftić – Sombor gift factory|Giftić – ajándékgyár Zomborban|Giftić – Geschenkefabrik Sombor|Giftić – фабрика подарков, Сомбор|Giftić – fabrika darčekov Sombor|Giftić – fabrica de cadouri Sombor
+803|Giftić, home|Giftić, kezdőlap|Giftić, Startseite|Giftić, на главную|Giftić, domov|Giftić, acasă
+805|Gift factory · by Hederica|Ajándékgyár · by Hederica|Geschenkefabrik · by Hederica|Фабрика подарков · by Hederica|Fabrika darčekov · by Hederica|Fabrica de cadouri · by Hederica
+806|What we offer|Kínálat|Angebot|Ассортимент|Ponuka|Ofertă
+807|Gift sets|Szettek|Sets|Наборы|Sety|Seturi
+808|Build a gift|Ajándék összeállítása|Geschenk zusammenstellen|Собери подарок|Zlož darček|Compune cadoul
+809|For companies|Cégeknek|Für Firmen|Компаниям|Pre firmy|Pentru firme
+810|Order a gift|Ajándékrendelés|Geschenk bestellen|Заказать подарок|Objednať darček|Comandă cadoul
+811|Gifts that speak for you|Ajándékok, amelyek helyetted beszélnek|Geschenke, die für dich sprechen|Подарки, которые говорят за тебя|Darčeky, ktoré hovoria za teba|Cadouri care vorbesc în locul tău
+812|Unique gift sets and arrangements for every occasion, from wine, rakija and delicacies to Parker pens and baby packages. We carefully choose, arrange and wrap everything in the heart of Sombor, with Hederica’s floral signature.|Egyedi ajándékszettek és összeállítások minden alkalomra: bor, pálinka, csemegék, Parker tollak és babacsomagok. Mindent gondosan válogatunk, rendezünk és csomagolunk Zombor szívében, a Hederica virágos kézjegyével.|Einzigartige Geschenksets und Arrangements für jeden Anlass: von Wein, Rakija und Delikatessen bis zu Parker-Stiften und Babypaketen. Alles wird im Herzen von Sombor sorgfältig ausgewählt, arrangiert und verpackt, mit der floralen Handschrift von Hederica.|Уникальные подарочные наборы и композиции на любой случай: от вина, ракии и деликатесов до ручек Parker и наборов для малышей. Всё тщательно подбираем, собираем и упаковываем в сердце Сомбора, с цветочным почерком Hederica.|Jedinečné darčekové sety a aranžmány na každú príležitosť: od vína, pálenky a delikates po perá Parker a balíčky pre bábätká. Všetko starostlivo vyberáme, skladáme a balíme v srdci Sombora, s kvetinovým podpisom Hederice.|Seturi cadou unicat și aranjamente pentru orice ocazie: de la vin, țuică și delicatese până la stilouri Parker și pachete pentru bebeluși. Totul este ales, aranjat și ambalat cu grijă în inima Somborului, cu semnătura florală Hederica.
+813|Build your gift|Állítsd össze az ajándékod|Stell dein Geschenk zusammen|Собери свой подарок|Zlož si svoj darček|Compune-ți cadoul
+814|See the sets|Szettek megtekintése|Sets ansehen|Посмотреть наборы|Pozrieť sety|Vezi seturile
+815|Dositejeva Street|Dositejeva utca|Dositejeva-Straße|Улица Dositejeva|Ulica Dositejeva|Strada Dositejeva
+816|opposite the Post Office, centre|a postával szemben, központ|gegenüber der Post, Zentrum|напротив почты, центр|oproti pošte, centrum|vizavi de Poștă, centru
+817|Mon – Sat 09–21|H – Szo 9–21 óra|Mo – Sa 9–21 Uhr|Пн – Сб 09–21|Po – So 9–21 h|Lun – Sâm 09–21
+818|for Sundays check Instagram|vasárnapi nyitvatartás az Instagramon|sonntags bitte auf Instagram nachsehen|по воскресеньям смотрите в Instagram|v nedeľu si overte na Instagrame|duminica verificați pe Instagram
+819|orders and enquiries|rendelések és kérdések|Bestellungen und Anfragen|заказы и вопросы|objednávky a otázky|comenzi și întrebări
+820|A gift box in kraft paper tied with string, with a sprig of greenery and a red wax seal|Ajándékdoboz nátronpapírban, zsineggel átkötve, zöld ágacskával és piros viaszpecséttel|Geschenkbox in Kraftpapier mit Schnur, grünem Zweig und rotem Wachssiegel|Подарочная коробка в крафт-бумаге, перевязанная бечёвкой, с веточкой зелени и красной сургучной печатью|Darčeková krabica v kraftovom papieri previazaná špagátom, s vetvičkou zelene a červenou voskovou pečaťou|Cutie cadou în hârtie kraft legată cu sfoară, cu o crenguță verde și sigiliu roșu de ceară
+821|5.0 ★ on Google|5,0 ★ a Google-on|5,0 ★ auf Google|5,0 ★ в Google|5,0 ★ na Googli|5,0 ★ pe Google
+822|3.6 thousand Instagram followers|3,6 ezer követő az Instagramon|3,6 Tausend Follower auf Instagram|3,6 тысячи подписчиков в Instagram|3,6 tisíca sledovateľov na Instagrame|3,6 mii de urmăritori pe Instagram
+823|What goes into the gift|Mit teszünk az ajándékba|Was in das Geschenk kommt|Что мы кладём в подарок|Čo dávame do darčeka|Ce punem în cadou
+824|We combine carefully chosen products, local and foreign, into a whole that tells a story. Choose a ready-made set or tell us who it’s for, and we’ll put it together.|Gondosan válogatott hazai és külföldi termékeket állítunk össze olyan egésszé, amelynek története van. Válassz kész szettet, vagy mondd el, kinek szánod, és mi összeállítjuk.|Wir kombinieren sorgfältig ausgewählte Produkte aus dem In- und Ausland zu einem Ganzen mit Geschichte. Wähle ein fertiges Set oder sag uns, für wen es ist, und wir stellen es zusammen.|Мы соединяем тщательно подобранные продукты, местные и зарубежные, в единое целое со своей историей. Выбери готовый набор или скажи, кому он, и мы его соберём.|Kombinujeme starostlivo vybrané domáce a zahraničné produkty do celku, ktorý má príbeh. Vyber si hotový set alebo nám povedz, pre koho je, a my ho zložíme.|Combinăm produse alese cu grijă, locale și din import, într-un întreg cu poveste. Alege un set gata făcut sau spune-ne pentru cine este, iar noi îl compunem.
+825|Wine, rakija and sparkling|Bor, pálinka és pezsgő|Wein, Rakija und Schaumwein|Вино, ракия и игристое|Víno, pálenka a šumivé|Vin, țuică și spumant
+826|Local and foreign wines, rakija from Serbian distilleries|Hazai és külföldi borok, pálinkák szerb főzdékből|Weine aus dem In- und Ausland, Rakija aus serbischen Brennereien|Местные и зарубежные вина, ракия сербских винокурен|Domáce a zahraničné vína, pálenky zo srbských páleníc|Vinuri locale și din import, țuici din distilerii sârbești
+827|Whisky, rum and cigars|Whisky, rum és szivar|Whisky, Rum und Zigarren|Виски, ром и сигары|Whisky, rum a cigary|Whisky, rom și trabucuri
+828|For lovers of stronger flavours and slow pleasure|Az erősebb ízek és a lassú élvezet kedvelőinek|Für Freunde kräftiger Aromen und langsamen Genusses|Для любителей крепкого вкуса и неспешного удовольствия|Pre milovníkov silnejšej chuti a pomalého pôžitku|Pentru iubitorii gusturilor tari și ai plăcerii fără grabă
+829|Cheeses and delicacies|Sajtok és csemegék|Käse und Delikatessen|Сыры и деликатесы|Syry a delikatesy|Brânzeturi și delicatese
+830|Cheeses, cured meats, tartufata, honey and spreads|Sajtok, füstölt húsok, tartufata, méz és krémek|Käse, Wurstwaren, Tartufata, Honig und Aufstriche|Сыры, мясные деликатесы, тартуфата, мёд и намазки|Syry, údeniny, tartufata, med a nátierky|Brânzeturi, mezeluri, tartufata, miere și creme tartinabile
+831|Chocolates and sweets|Csokoládék és édességek|Schokolade und Süßes|Шоколад и сладости|Čokolády a sladkosti|Ciocolată și dulciuri
+832|Pralines, sweet spreads, cakes and chocolate boxes|Pralinék, édes krémek, sütemények és bonbonok|Pralinen, süße Aufstriche, Gebäck und Konfekt|Пралине, сладкие пасты, печенье и конфеты|Pralinky, sladké nátierky, koláče a bonboniéry|Praline, creme tartinabile, prăjituri și bomboane
+833|Notebooks and Parker pens|Jegyzetfüzetek és Parker tollak|Notizbücher und Parker-Stifte|Блокноты и ручки Parker|Zápisníky a perá Parker|Carnete și stilouri Parker
+834|Elegant gifts for work, graduation and new beginnings|Elegáns ajándékok munkához, érettségire és új kezdethez|Elegante Geschenke für Beruf, Abschluss und Neuanfang|Элегантные подарки для работы, выпускного и нового начала|Elegantné darčeky do práce, na maturitu a nový začiatok|Cadouri elegante pentru serviciu, absolvire și început de drum
+835|Baby packages|Babacsomagok|Babypakete|Наборы для малышей|Balíčky pre bábätká|Pachete pentru bebeluși
+836|Ready-made and custom packages for a new baby|Kész és egyedi csomagok az új babának|Fertige und individuelle Pakete für ein Neugeborenes|Готовые и индивидуальные наборы для новорождённого|Hotové aj na mieru zložené balíčky pre nové bábätko|Pachete gata făcute sau personalizate pentru nou-născut
+837|What’s the occasion?|Milyen alkalomra keresel ajándékot?|Für welchen Anlass suchst du ein Geschenk?|По какому случаю ищешь подарок?|Na akú príležitosť hľadáš darček?|Pentru ce ocazie cauți cadoul?
+838|Birthday, family patron saint’s day (slava), St George’s Day, graduation, New Year holidays, a baby on the way or meeting the parents: choose the occasion and see our suggestions.|Születésnap, szláva (családi védőszent ünnepe), Szent György-nap, érettségi, újévi ünnepek, úton lévő baba vagy bemutatkozás a párod szüleinek: válassz alkalmat, és nézd meg az ötleteinket.|Geburtstag, Slava (Familienpatronstag), Georgstag, Abitur, Neujahr, ein Baby unterwegs oder das Kennenlernen seiner Eltern: Wähle den Anlass und sieh dir unsere Vorschläge an.|День рождения, слава (праздник святого покровителя семьи), Юрьев день, выпускной, новогодние праздники, скорое рождение малыша или знакомство с его родителями: выбери повод и посмотри идеи.|Narodeniny, slava (sviatok patróna rodiny), Juraj, maturita, novoročné sviatky, bábätko na ceste alebo zoznámenie s jeho rodičmi: vyber príležitosť a pozri si návrhy.|Zi de naștere, slava (hramul familiei), Sfântul Gheorghe, absolvire, sărbători de iarnă, un bebeluș pe drum sau cunoașterea părinților lui: alege ocazia și vezi propunerile.
+839|Choose the occasion|Alkalom kiválasztása|Anlass wählen|Выбор повода|Výber príležitosti|Alegerea ocaziei
+840|Slava|Szláva|Slava|Слава|Slava|Slava
+841|Holidays|Ünnepek|Feiertage|Праздники|Sviatky|Sărbători
+842|Love|Szerelem|Liebe|Любовь|Láska|Dragoste
+843|Baby|Baba|Baby|Малыш|Bábätko|Bebeluș
+844|Graduation|Érettségi|Abitur|Выпускной|Maturita|Absolvire
+845|Featured gift sets|Kiemelt ajándékszettek|Ausgewählte Geschenksets|Избранные наборы|Vybrané darčekové sety|Seturi cadou alese
+846|Sample offer for this website; contents and prices are approximate and change with the season and by agreement.|Mintaajánlat az oldal bemutatásához; az összetétel és az árak tájékoztató jellegűek, évszaktól és megállapodástól függően változnak.|Beispielangebot für diese Website; Inhalt und Preise sind Richtwerte und ändern sich je nach Saison und Absprache.|Пример предложения для показа сайта: состав и цены ориентировочные и меняются по сезону и договорённости.|Príklad ponuky na ukážku webu; zloženie a ceny sú orientačné a menia sa podľa sezóny a dohody.|Exemplu de ofertă pentru prezentarea site-ului; conținutul și prețurile sunt orientative și se schimbă după sezon și înțelegere.
+847|A small token of affection|Kis figyelmesség|Kleine Aufmerksamkeit|Маленький знак внимания|Malá pozornosť|O mică atenție
+848|Chocolate or pralines|Csokoládé vagy praliné|Schokolade oder Pralinen|Шоколад или пралине|Čokoláda alebo pralinky|Ciocolată sau praline
+849|Cocktail candle|Koktélgyertya|Cocktailkerze|Свеча-коктейль|Koktailová sviečka|Lumânare cocktail
+850|Card with a message|Üdvözlőkártya üzenettel|Karte mit Nachricht|Открытка с посланием|Kartička s odkazom|Felicitare cu mesaj
+851|Kraft box|Nátrondoboz|Kraftbox|Крафт-коробка|Kraftová krabica|Cutie kraft
+853|Order|Megrendelem|Bestellen|Заказать|Objednať|Comandă
+854|Sweet and red|Édes és vörös|Süß und Rot|Сладкое и красное|Sladké a červené|Dulce și roșu
+855|Red wine 0.75 l|Vörösbor 0,75 l|Rotwein 0,75 l|Красное вино 0,75 л|Červené víno 0,75 l|Vin roșu 0,75 l
+856|Pralines|Praliné|Pralinen|Пралине|Pralinky|Praline
+857|Chocolate spread|Csokoládékrém|Schokoaufstrich|Шоколадная паста|Čokoládová nátierka|Cremă de ciocolată
+858|Rose petals, wooden box|Rózsaszirmok, fadoboz|Rosenblätter, Holzkiste|Лепестки роз, деревянная коробка|Lupene ruží, drevená krabica|Petale de trandafir, cutie de lemn
+860|For the host|A házigazdának|Für den Gastgeber|Для хозяина дома|Pre hostiteľa|Pentru gazdă
+861|Rakija from a local distillery|Pálinka hazai főzdéből|Rakija aus heimischer Brennerei|Ракия местной винокурни|Pálenka z domácej pálenice|Țuică dintr-o distilerie locală
+862|Cheese and cured meats|Sajt és füstölt húsok|Käse und Wurstwaren|Сыр и мясные деликатесы|Syr a údeniny|Brânză și mezeluri
+863|Honey or jam|Méz vagy lekvár|Honig oder Marmelade|Мёд или джем|Med alebo džem|Miere sau gem
+864|Wicker basket|Fonott kosár|Geflochtener Korb|Плетёная корзина|Prútený kôš|Coș împletit
+866|Gentleman’s set|Úri szett|Gentleman-Set|Джентльменский набор|Pánsky set|Set pentru domni
+867|Whisky|Whisky|Whisky|Виски|Whisky|Whisky
+868|Cigar|Szivar|Zigarre|Сигара|Cigara|Trabuc
+869|Parker pen|Parker toll|Parker-Stift|Ручка Parker|Pero Parker|Stilou Parker
+870|Notebook in a gift box|Jegyzetfüzet ajándékdobozban|Notizbuch in Geschenkbox|Блокнот в подарочной коробке|Zápisník v darčekovej krabici|Carnet în cutie cadou
+872|Welcome, baby|Isten hozott, baba|Willkommen, Baby|Добро пожаловать, малыш|Vitaj, bábätko|Bun venit, bebe
+873|Cotton baby set|Pamut babaszett|Babyset aus Baumwolle|Хлопковый комплект для малыша|Bavlnený set pre bábätko|Set din bumbac pentru bebeluș
+874|Toy|Játék|Spielzeug|Игрушка|Hračka|Jucărie
+875|Baby care|Babaápolás|Babypflege|Уход за малышом|Starostlivosť o bábätko|Îngrijire pentru bebeluș
+876|Card for the parents|Kártya a szülőknek|Karte für die Eltern|Открытка для родителей|Kartička pre rodičov|Felicitare pentru părinți
+878|Leather notebook|Bőrkötésű jegyzetfüzet|Notizbuch aus Leder|Кожаный блокнот|Kožený zápisník|Carnet din piele
+879|Chocolates|Csokoládék|Schokolade|Шоколад|Čokolády|Ciocolată
+880|Personalised card|Személyre szóló kártya|Personalisierte Karte|Персональная открытка|Personalizovaná kartička|Felicitare personalizată
+882|Holiday basket|Ünnepi kosár|Festtagskorb|Праздничная корзина|Sviatočný kôš|Coș de sărbători
+883|Wine or sparkling|Bor vagy pezsgő|Wein oder Schaumwein|Вино или игристое|Víno alebo šumivé|Vin sau spumant
+884|Chocolates and cakes|Csokoládék és sütemények|Schokolade und Gebäck|Шоколад и печенье|Čokolády a koláče|Ciocolată și prăjituri
+885|Festive decoration|Ünnepi dekoráció|Festliche Dekoration|Праздничный декор|Sviatočná dekorácia|Decor festiv
+887|Gift by the metre|Méteres ajándék|Geschenk am Meter|Подарок на метр|Darček na meter|Cadou la metru
+888|Plenty of everything, tasty and fine|Mindenből bőven, ízlésesen és finoman|Von allem reichlich, lecker und fein|Всего вдоволь, вкусно и изысканно|Zo všetkého dosť, chutne a vyberane|Din toate, gustos și fin
+889|Contents of your choice|Összeállítás a kívánságod szerint|Inhalt nach deinem Wunsch|Состав по вашему желанию|Zloženie podľa vášho želania|Conținut după dorință
+890|Packaging by agreement|Csomagolás megbeszélés szerint|Verpackung nach Absprache|Упаковка по договорённости|Balenie podľa dohody|Ambalare la înțelegere
+891|by agreement|megbeszélés szerint|nach Absprache|по договорённости|podľa dohody|la înțelegere
+892|Choose the occasion, the budget and what you’d like in the box. At the end you get a ready-made order message: just send it by Instagram or SMS, and we’ll let you know when the gift is ready.|Válaszd ki az alkalmat, a keretet és a doboz tartalmát. A végén kész rendelési üzenetet kapsz: csak küldd el Instagramon vagy SMS-ben, mi pedig szólunk, amikor kész az ajándék.|Wähle Anlass, Budget und Inhalt der Box. Am Ende erhältst du eine fertige Bestellnachricht: Schick sie einfach per Instagram oder SMS, und wir melden uns, wenn das Geschenk fertig ist.|Выбери повод, бюджет и содержимое коробки. В конце получишь готовое сообщение для заказа: просто отправь его в Instagram или по SMS, а мы сообщим, когда подарок будет готов.|Vyber príležitosť, rozpočet a čo chceš v krabici. Nakoniec dostaneš hotovú správu na objednávku: stačí ju poslať cez Instagram alebo SMS a my sa ozveme, keď bude darček hotový.|Alege ocazia, bugetul și ce vrei în cutie. La final primești mesajul de comandă gata scris: trimite-l pe Instagram sau prin SMS, iar noi te anunțăm când cadoul e gata.
+893|Occasion|Alkalom|Anlass|Повод|Príležitosť|Ocazia
+894|Meeting the parents|Bemutatkozás a párod szüleinek|Kennenlernen seiner Eltern|Знакомство с его родителями|Zoznámenie s jeho rodičmi|Cunoașterea părinților lui
+895|Thank you / a kind gesture|Köszönet / figyelmesség|Danke / Aufmerksamkeit|Спасибо / внимание|Poďakovanie / pozornosť|Mulțumesc / atenție
+896|Budget:|Keret:|Budget:|Бюджет:|Rozpočet:|Buget:
+897|What goes inside|Mi kerüljön bele|Was hineinkommt|Что кладём внутрь|Čo dáme dovnútra|Ce punem înăuntru
+898|Red or white wine|Vörös- vagy fehérbor|Rot- oder Weißwein|Красное или белое вино|Červené alebo biele víno|Vin roșu sau alb
+899|Rakija|Pálinka|Rakija|Ракия|Pálenka|Țuică
+900|Sparkling wine|Pezsgő|Schaumwein|Игристое вино|Šumivé víno|Vin spumant
+901|Rum|Rum|Rum|Ром|Rum|Rom
+902|Tartufata and delicacies|Tartufata és csemegék|Tartufata und Delikatessen|Тартуфата и деликатесы|Tartufata a delikatesy|Tartufata și delicatese
+903|Honey and jam|Méz és lekvár|Honig und Marmelade|Мёд и джем|Med a džem|Miere și gem
+904|Chocolates and pralines|Csokoládék és pralinék|Schokolade und Pralinen|Шоколад и пралине|Čokolády a pralinky|Ciocolată și praline
+905|Coffee or tea|Kávé vagy tea|Kaffee oder Tee|Кофе или чай|Káva alebo čaj|Cafea sau ceai
+906|Baby set|Babaszett|Babyset|Набор для малыша|Set pre bábätko|Set pentru bebeluș
+907|Bouquet from Hederica|Csokor a Hedericából|Strauß von Hederica|Букет от Hederica|Kytica z Hederice|Buchet de la Hederica
+908|Packaging|Csomagolás|Verpackung|Упаковка|Balenie|Ambalaj
+909|Wooden box|Fadoboz|Holzkiste|Деревянная коробка|Drevená krabica|Cutie de lemn
+910|Who is it for|Kinek szól az ajándék|Für wen ist das Geschenk|Для кого подарок|Pre koho je darček|Pentru cine e cadoul
+911|e.g. for Dad’s birthday|pl. apának születésnapra|z. B. für Papa zum Geburtstag|например, папе на день рождения|napr. ockovi k narodeninám|de ex. pentru tata, de ziua lui
+912|When do you need it|Mikorra kell|Wann brauchst du es|Когда нужно|Kedy ho potrebuješ|Când îți trebuie
+913|e.g. Saturday by 12:00|pl. szombaton 12 óráig|z. B. Samstag bis 12 Uhr|например, суббота до 12:00|napr. sobota do 12. hodiny|de ex. sâmbătă până la 12
+914|Message on the card (free)|Üzenet a kártyán (ingyenes)|Nachricht auf der Karte (kostenlos)|Текст на открытке (бесплатно)|Odkaz na kartičke (zdarma)|Mesaj pe felicitare (gratuit)
+915|Happy birthday! With love, Ana|Boldog születésnapot! Szeretettel, Ana|Alles Gute zum Geburtstag! In Liebe, Ana|С днём рождения! С любовью, Ана|Všetko najlepšie! S láskou, Ana|La mulți ani! Cu drag, Ana
+916|Approximate gift value|Az ajándék hozzávetőleges értéke|Ungefährer Wert des Geschenks|Примерная стоимость подарка|Orientačná hodnota darčeka|Valoarea aproximativă a cadoului
+=U okviru budžeta, ostaje # din|Within budget, # din left|A kereten belül, marad # din|Im Budget, es bleiben # din|В рамках бюджета, остаётся # din|V rámci rozpočtu, zostáva # din|În limita bugetului, mai rămân # din
+919|Copy message|Üzenet másolása|Nachricht kopieren|Скопировать сообщение|Kopírovať správu|Copiază mesajul
+921|Or call / text 069/217-2170. Item prices are approximate; we confirm the final offer when you order.|Vagy hívj / küldj SMS-t: 069/217-2170. A tételek ára tájékoztató jellegű, a végleges ajánlatot rendeléskor erősítjük meg.|Oder ruf an / schick eine SMS an 069/217-2170. Preise sind Richtwerte, das endgültige Angebot bestätigen wir bei der Bestellung.|Или позвони / отправь SMS на 069/217-2170. Цены позиций ориентировочные, окончательное предложение подтверждаем при заказе.|Alebo zavolaj / pošli SMS na 069/217-2170. Ceny položiek sú orientačné, konečnú ponuku potvrdíme pri objednávke.|Sau sună / trimite SMS la 069/217-2170. Prețurile sunt orientative, oferta finală o confirmăm la comandă.
+922|Corporate gifts and teams|Céges ajándékok és kollektívák|Firmengeschenke und Belegschaften|Корпоративные подарки и коллективы|Firemné darčeky a kolektívy|Cadouri corporate și colective
+923|For clients, partners and employees we make sets tailored to your company, from ten to several hundred, wrapped with the same quality as a single gift.|Ügyfeleknek, partnereknek és dolgozóknak a cégre szabott szetteket készítünk, tíztől több száz darabig, ugyanolyan minőségű csomagolással, mint egyetlen ajándéknál.|Für Kunden, Partner und Mitarbeiter fertigen wir Sets nach Maß Ihrer Firma, von zehn bis mehreren hundert Stück, mit derselben Verpackungsqualität wie beim Einzelgeschenk.|Для клиентов, партнёров и сотрудников делаем наборы под вашу компанию: от десяти до нескольких сотен, с тем же качеством упаковки, что и у одного подарка.|Pre klientov, partnerov a zamestnancov robíme sety na mieru vašej firmy, od desať až po niekoľko stoviek kusov, s rovnakou kvalitou balenia ako pri jednom darčeku.|Pentru clienți, parteneri și angajați facem seturi pe măsura firmei, de la zece la câteva sute de bucăți, cu aceeași calitate a ambalării ca la un singur cadou.
+924|Sets by budget per person and number of recipients|Szettek az egy főre jutó keret és a címzettek száma szerint|Sets nach Budget pro Person und Anzahl der Empfänger|Наборы по бюджету на человека и числу получателей|Sety podľa rozpočtu na osobu a počtu príjemcov|Seturi după bugetul pe persoană și numărul de destinatari
+925|Cards with your logo and a personal message for each recipient|Kártyák logóval és személyes üzenettel minden címzettnek|Karten mit Logo und persönlicher Nachricht für jeden Empfänger|Открытки с логотипом и личным посланием каждому|Kartičky s logom a osobným odkazom pre každého príjemcu|Felicitări cu logo și mesaj personal pentru fiecare
+926|New Year, slava and anniversary packages on time|Újévi, szláva- és jubileumi csomagok időben|Neujahrs-, Slava- und Jubiläumspakete pünktlich|Новогодние, праздничные и юбилейные наборы вовремя|Novoročné, slávnostné a jubilejné balíčky načas|Pachete de Anul Nou, de slava și aniversare la timp
+927|Delivery to your company in Sombor, or further by agreement|Szállítás a cég zombori címére, megbeszélés szerint távolabb is|Lieferung an die Firma in Sombor, nach Absprache auch weiter|Доставка на адрес компании в Сомборе, по договорённости и дальше|Doručenie na adresu firmy v Sombore, podľa dohody aj ďalej|Livrare la firmă în Sombor și, la înțelegere, mai departe
+928|Cooperation with unions and staff teams|Együttműködés szakszervezetekkel és kollektívákkal|Zusammenarbeit mit Gewerkschaften und Belegschaften|Сотрудничество с профсоюзами и коллективами|Spolupráca s odbormi a kolektívmi|Colaborare cu sindicate și colective
+929|Example: agreement with the Union of Health and Social Care Employees at the “Dr Radivoj Simonović” General Hospital, Sombor; the terms apply to members only.|Példa: szerződés a zombori „Dr. Radivoj Simonović” Általános Kórház egészségügyi és szociális dolgozóinak szakszervezetével; a feltételek csak a tagokra érvényesek.|Beispiel: Vertrag mit der Gewerkschaft der Beschäftigten im Gesundheits- und Sozialwesen am Krankenhaus „Dr Radivoj Simonović“ Sombor; die Bedingungen gelten nur für Mitglieder.|Пример: договор с профсоюзом работников здравоохранения и соцзащиты больницы «Dr Radivoj Simonović», Сомбор; условия действуют только для членов.|Príklad: zmluva s odbormi zamestnancov v zdravotníctve a sociálnej ochrane nemocnice „Dr Radivoj Simonović“ Sombor; podmienky platia len pre členov.|Exemplu: contract cu sindicatul angajaților din sănătate și protecție socială de la spitalul „Dr Radivoj Simonović” Sombor; condițiile sunt valabile doar pentru membri.
+930|12 instalments|12 részlet|12 Raten|12 платежей|12 splátok|12 rate
+931|up to 6 months, twice a month|legfeljebb 6 hónap, kéthetente|bis 6 Monate, halbmonatlich|до 6 месяцев, дважды в месяц|do 6 mesiacov, dvakrát mesačne|până la 6 luni, de două ori pe lună
+932|over 10.000 RSD, in instalments|10.000 RSD felett, részletre|über 10.000 RSD, auf Raten|свыше 10.000 RSD, в рассрочку|nad 10.000 RSD, na splátky|peste 10.000 RSD, în rate
+933|over 10.000 RSD, cash|10.000 RSD felett, készpénzben|über 10.000 RSD, bar|свыше 10.000 RSD, наличными|nad 10.000 RSD, v hotovosti|peste 10.000 RSD, numerar
+934|Would you like similar terms for your team?|Hasonló feltételeket szeretne a kollektívájának?|Möchten Sie ähnliche Bedingungen für Ihr Team?|Хотите похожие условия для вашего коллектива?|Chcete podobné podmienky pre váš kolektív?|Doriți condiții similare pentru colectivul dumneavoastră?
+935|Get in touch.|Írjon nekünk.|Melden Sie sich.|Напишите нам.|Ozvite sa nám.|Scrieți-ne.
+936|A fountain pen on paper with a handwritten message|Töltőtoll kézzel írt üzenetet tartalmazó papíron|Füllfeder auf Papier mit handgeschriebener Nachricht|Перьевая ручка на бумаге с рукописным посланием|Plniace pero na papieri s rukou písaným odkazom|Stilou pe o hârtie cu mesaj scris de mână
+937|How to get your gift|Így jutsz az ajándékhoz|So kommst du zum Geschenk|Как получить подарок|Ako sa dostať k darčeku|Cum ajungi la cadou
+938|Choose|Válassz|Wählen|Выбери|Vyber si|Alege
+939|A ready-made set or custom contents, in the shop, by phone or via Instagram.|Kész szett vagy egyedi összeállítás, az üzletben, telefonon vagy Instagramon.|Fertiges Set oder individueller Inhalt, im Laden, telefonisch oder über Instagram.|Готовый набор или состав на заказ: в магазине, по телефону или через Instagram.|Hotový set z ponuky alebo zloženie na mieru, v predajni, telefonicky alebo cez Instagram.|Set gata făcut sau conținut personalizat, în magazin, la telefon sau pe Instagram.
+940|We arrange|Összeállítjuk|Wir arrangieren|Собираем|Skladáme|Aranjăm
+941|We pick the products, arrange them and add greenery, petals or a flower from Hederica.|Kiválogatjuk a termékeket, elrendezzük, és zöldet, szirmokat vagy virágot teszünk hozzá a Hedericából.|Wir wählen die Produkte, arrangieren sie und fügen Grün, Blütenblätter oder eine Blume von Hederica hinzu.|Подбираем продукты, составляем композицию и добавляем зелень, лепестки или цветок от Hederica.|Vyberáme produkty, aranžujeme a pridáme zeleň, lupene alebo kvet z Hederice.|Alegem produsele, le aranjăm și adăugăm verdeață, petale sau o floare de la Hederica.
+942|We wrap|Becsomagoljuk|Wir verpacken|Упаковываем|Balíme|Ambalăm
+943|A kraft or wooden box, a wicker basket, a bow and a card with your message.|Nátron- vagy fadoboz, fonott kosár, masni és kártya az üzeneteddel.|Kraft- oder Holzbox, geflochtener Korb, Schleife und Karte mit deiner Nachricht.|Крафтовая или деревянная коробка, плетёная корзина, бант и открытка с твоим посланием.|Kraftová alebo drevená krabica, prútený kôš, mašľa a kartička s tvojím odkazom.|Cutie kraft sau de lemn, coș împletit, fundă și felicitare cu mesajul tău.
+944|Pick up|Vedd át|Abholen|Забери|Prevezmi|Ridică
+945|In person in Dositejeva Street or delivery in Sombor, as agreed.|Személyesen a Dositejeva utcában vagy házhoz szállítva Zomborban, megbeszélés szerint.|Persönlich in der Dositejeva-Straße oder Lieferung in Sombor, nach Absprache.|Лично на улице Dositejeva или с доставкой по Сомбору, по договорённости.|Osobne v ulici Dositejeva alebo doručenie po Sombore, podľa dohody.|Personal, pe strada Dositejeva, sau livrare în Sombor, la înțelegere.
+946|Shelves full of gifts, wine and delicacies beside a festive tree|Ajándékokkal, borokkal és csemegékkel teli polcok az ünnepi fa mellett|Regale voller Geschenke, Wein und Delikatessen neben einem Festbaum|Полки с подарками, вином и деликатесами рядом с праздничной ёлкой|Police plné darčekov, vína a delikates pri sviatočnom stromčeku|Rafturi pline de cadouri, vin și delicatese lângă bradul de sărbători
+947|Kraft gift box with a wax seal|Nátron ajándékdoboz viaszpecséttel|Kraft-Geschenkbox mit Wachssiegel|Крафтовая подарочная коробка с сургучной печатью|Kraftová darčeková krabica s voskovou pečaťou|Cutie cadou kraft cu sigiliu de ceară
+949|Giftić grew out of inspiration and a love of gifts and arranging, from the same workshop that makes the bouquets and decorations of the Sombor florist Hederica.|A Giftić az ajándékozás és a rendezés iránti ihletből és szeretetből született, ugyanabban a műhelyben, ahonnan a zombori Hederica virágüzlet csokrai és dekorációi érkeznek.|Giftić entstand aus Inspiration und Liebe zu Geschenken und Arrangements, in derselben Werkstatt, aus der die Sträuße und Dekorationen des Blumenladens Hederica in Sombor kommen.|Giftić родился из вдохновения и любви к подаркам и аранжировке, в той же мастерской, откуда приходят букеты и декор сомборского цветочного магазина Hederica.|Giftić vznikol z inšpirácie a lásky k darčekom a aranžovaniu, v tej istej dielni, odkiaľ pochádzajú kytice a dekorácie somborského kvetinárstva Hederica.|Giftić s-a născut din inspirație și dragoste pentru cadouri și aranjamente, în același atelier din care vin buchetele și decorațiunile florăriei Hederica din Sombor.
+950|The place for a gift when you have no time to wander around town, and when you want something out of the ordinary.|Ajándék akkor, amikor nincs időd a várost járni, és amikor valami különlegeset szeretnél.|Der Ort für ein Geschenk, wenn du keine Zeit zum Bummeln hast und etwas Ungewöhnliches möchtest.|Место за подарком, когда нет времени бродить по городу и когда хочется чего-то необычного.|Miesto pre darček, keď nemáš čas blúdiť po meste a keď chceš niečo nevšedné.|Locul pentru cadou când nu ai timp să umbli prin oraș și când vrei ceva neobișnuit.
+951|In our shop in Dositejeva Street, opposite the Post Office, you choose from wines, rakija, cheeses, chocolates, notebooks and little things, and we arrange them in a box or basket and add flowers, petals or a card with a message. Along with a Giftić gift you can order a bouquet from Hederica, Arsenija Čarnojevića 19.|A Dositejeva utcai üzletben, a postával szemben, borok, pálinkák, sajtok, csokoládék, füzetek és apróságok közül választ, mi pedig dobozba vagy kosárba rendezzük, és virágot, szirmokat vagy üzenetkártyát teszünk mellé. A Giftić ajándékhoz csokrot is rendelhet a Hedericából, Arsenija Čarnojevića 19.|In unserem Laden in der Dositejeva-Straße, gegenüber der Post, wählen Sie unter Weinen, Rakija, Käse, Schokolade, Heften und Kleinigkeiten, und wir arrangieren alles in einer Box oder einem Korb und legen Blumen, Blütenblätter oder eine Karte dazu. Zum Geschenk können Sie auch einen Strauß von Hederica, Arsenija Čarnojevića 19, bestellen.|В магазине на улице Dositejeva, напротив почты, вы выбираете вина, ракию, сыры, шоколад, тетради и мелочи, а мы складываем их в коробку или корзину и добавляем цветы, лепестки или открытку. К подарку можно заказать букет в Hederica, Arsenija Čarnojevića 19.|V predajni v ulici Dositejeva, oproti pošte, si vyberáte z vín, páleniek, syrov, čokolád, zošitov a drobností a my ich poskladáme do krabice alebo koša a pridáme kvety, lupene alebo kartičku s odkazom. K darčeku z Giftića si môžete objednať aj kyticu z Hederice, Arsenija Čarnojevića 19.|În magazinul de pe strada Dositejeva, vizavi de Poștă, alegeți dintre vinuri, țuici, brânzeturi, ciocolată, caiete și mărunțișuri, iar noi le aranjăm într-o cutie sau un coș și adăugăm flori, petale sau o felicitare cu mesaj. Pe lângă cadou puteți comanda și un buchet de la Hederica, Arsenija Čarnojevića 19.
+952|Hederica on Instagram|Hederica az Instagramon|Hederica auf Instagram|Hederica в Instagram|Hederica na Instagrame|Hederica pe Instagram
+953|Previous photo|Előző fénykép|Vorheriges Foto|Предыдущее фото|Predchádzajúca fotografia|Fotografia anterioară
+954|Next photo|Következő fénykép|Nächstes Foto|Следующее фото|Ďalšia fotografia|Fotografia următoare
+955|Gift gallery|Ajándékgaléria|Geschenkgalerie|Галерея подарков|Galéria darčekov|Galeria de cadouri
+956|Photos: Unsplash, for illustration.|Fotók: Unsplash, illusztráció.|Fotos: Unsplash, Symbolbilder.|Фотографии: Unsplash, для иллюстрации.|Fotografie: Unsplash, ilustračné.|Fotografii: Unsplash, ilustrative.
+957|Frequently asked questions|Gyakori kérdések|Häufige Fragen|Частые вопросы|Časté otázky|Întrebări frecvente
+958|Can I order a gift for the same day?|Rendelhetek ajándékot aznapra?|Kann ich ein Geschenk für denselben Tag bestellen?|Можно ли заказать подарок в тот же день?|Môžem si objednať darček na ten istý deň?|Pot comanda un cadou pentru aceeași zi?
+959|Ready-made sets can be taken home right away. A custom gift usually takes a few hours; call us to check.|A kész szetteket azonnal elviheti. Az egyedi ajándékot általában néhány óra alatt állítjuk össze; hívjon, és megnézzük.|Fertige Sets können Sie sofort mitnehmen. Ein individuelles Geschenk dauert meist einige Stunden; rufen Sie an, wir prüfen es.|Готовые наборы можно забрать сразу. Подарок на заказ обычно собираем за несколько часов: позвоните, и мы уточним.|Hotové sety si môžete vziať hneď. Darček na mieru zvyčajne skladáme niekoľko hodín; zavolajte, overíme to.|Seturile gata făcute se pot lua imediat. Un cadou personalizat îl facem de obicei în câteva ore; sunați-ne ca să verificăm.
+960|Do you deliver?|Házhoz is szállítanak?|Liefern Sie?|Есть ли доставка?|Doručujete?|Faceți livrări?
+961|Yes, we can deliver the gift straight to the person it’s for, once the time and address are agreed.|Igen, az ajándékot közvetlenül a megajándékozotthoz is elvisszük, az időpont és a cím egyeztetése után.|Ja, wir bringen das Geschenk direkt zur beschenkten Person, Zeit und Adresse nach Absprache.|Да, можем доставить подарок прямо тому, кому он предназначен, согласовав время и адрес.|Áno, darček doručíme priamo osobe, ktorej je určený, po dohode termínu a adresy.|Da, putem livra cadoul direct persoanei căreia îi este destinat, după stabilirea orei și adresei.
+962|Can I add flowers?|Kérhetek hozzá virágot?|Kann ich Blumen hinzufügen?|Можно ли добавить цветы?|Môžem pridať kvety?|Pot adăuga flori?
+963|You can: Giftić works alongside the Hederica florist, so a gift can come with a bouquet, a box arrangement or a floral detail.|Igen: a Giftić a Hederica virágüzlettel együtt működik, így az ajándék mellé csokor, dobozos kompozíció vagy virágdísz is kérhető.|Ja: Giftić arbeitet mit dem Blumenladen Hederica zusammen, also gibt es zum Geschenk auch einen Strauß, eine Blumenbox oder ein Blütendetail.|Можно: Giftić работает вместе с цветочным магазином Hederica, поэтому к подарку можно добавить букет, композицию в коробке или цветочную деталь.|Môžete: Giftić funguje spolu s kvetinárstvom Hederica, takže k darčeku môže ísť aj kytica, box aranžmán alebo kvetinový detail.|Puteți: Giftić lucrează alături de florăria Hederica, așa că la cadou se poate adăuga un buchet, un aranjament în cutie sau un detaliu floral.
+964|Do you make corporate gifts with a logo?|Készítenek céges ajándékot logóval?|Machen Sie Firmengeschenke mit Logo?|Делаете ли вы корпоративные подарки с логотипом?|Robíte firemné darčeky s logom?|Faceți cadouri corporate cu logo?
+965|Yes. For companies we make sets to budget, with logo cards and messages, in larger quantities. Get in touch early before the holidays.|Igen. Cégeknek keret szerint készítünk szetteket, logós és üzenetes kártyákkal, nagyobb mennyiségben is. Ünnepek előtt jelentkezzen korábban.|Ja. Für Firmen stellen wir Sets nach Budget zusammen, mit Karten samt Logo und Nachricht, auch in größeren Mengen. Melden Sie sich vor Feiertagen frühzeitig.|Да. Для компаний делаем наборы по бюджету, с открытками с логотипом и посланием, в больших количествах. Перед праздниками обращайтесь заранее.|Áno. Pre firmy robíme sety podľa rozpočtu, s kartičkami s logom a odkazom, aj vo väčších množstvách. Pred sviatkami sa ozvite skôr.|Da. Pentru firme facem seturi după buget, cu felicitări cu logo și mesaj, în cantități mai mari. Înainte de sărbători, anunțați-ne din timp.
+966|How can I pay?|Hogyan lehet fizetni?|Wie wird bezahlt?|Как оплатить?|Ako sa platí?|Cum se plătește?
+967|In the shop by cash or card; for companies and teams by agreement, including instalments for members of unions we have a contract with.|Az üzletben készpénzzel vagy kártyával; cégeknek és kollektíváknak megállapodás szerint, beleértve a részletfizetést a velünk szerződött szakszervezetek tagjainak.|Im Laden bar oder mit Karte; für Firmen und Belegschaften nach Absprache, auch auf Raten für Mitglieder von Gewerkschaften mit Vertrag.|В магазине наличными или картой; для компаний и коллективов по договорённости, включая рассрочку для членов профсоюзов, с которыми у нас договор.|V predajni v hotovosti alebo kartou; pre firmy a kolektívy podľa dohody, vrátane splátok pre členov odborov, s ktorými máme zmluvu.|În magazin, numerar sau cu cardul; pentru firme și colective la înțelegere, inclusiv în rate pentru membrii sindicatelor cu care avem contract.
+968|Drop in or order|Ugorjon be vagy rendeljen|Vorbeikommen oder bestellen|Заходите или заказывайте|Zastavte sa alebo objednajte|Treceți pe la noi sau comandați
+969|The quickest way is an Instagram message or a phone call. For larger and corporate orders, contact us a few days ahead.|A leggyorsabb Instagram-üzenetben vagy telefonon. Nagyobb és céges rendeléseknél jelentkezzen néhány nappal előbb.|Am schnellsten geht es per Instagram-Nachricht oder Telefon. Bei größeren und Firmenbestellungen melden Sie sich einige Tage vorher.|Быстрее всего через сообщение в Instagram или по телефону. По крупным и корпоративным заказам обращайтесь за несколько дней.|Najrýchlejšie je to cez správu na Instagrame alebo telefonicky. Pri väčších a firemných objednávkach sa ozvite niekoľko dní vopred.|Cel mai rapid este prin mesaj pe Instagram sau la telefon. Pentru comenzi mari și corporate, anunțați-ne cu câteva zile înainte.
+=* (danas)|* (today)|* (ma)|* (heute)|* (сегодня)|* (dnes)|* (azi)
+977|check on Instagram|nézze meg az Instagramon|auf Instagram nachsehen|уточняйте в Instagram|overte na Instagrame|verificați pe Instagram
+978|Please check Sunday hours on Instagram, as online listings differ.|A vasárnapi nyitvatartást az Instagramon ellenőrizze, mert az online adatok eltérnek.|Sonntagszeiten bitte auf Instagram prüfen, die Angaben im Netz weichen ab.|Часы работы в воскресенье уточняйте в Instagram: данные в сети расходятся.|Nedeľné otváracie hodiny si overte na Instagrame, údaje na sieťach sa líšia.|Programul de duminică verificați-l pe Instagram; datele de pe rețele diferă.
+979|Giftić – gift factory|Giftić – ajándékgyár|Giftić – Geschenkefabrik|Giftić – фабрика подарков|Giftić – fabrika darčekov|Giftić – fabrica de cadouri
+980|Dositejeva Street, opposite the Post Office · 25101 Sombor|Dositejeva utca, a postával szemben · 25101 Zombor|Dositejeva-Straße, gegenüber der Post · 25101 Sombor|Улица Dositejeva, напротив почты · 25101 Сомбор|Ulica Dositejeva, oproti pošte · 25101 Sombor|Strada Dositejeva, vizavi de Poștă · 25101 Sombor
+982|Florist|Virágüzlet|Blumenladen|Цветочный магазин|Kvetinárstvo|Florărie
+984|Open in Google Maps|Megnyitás a Google Térképen|In Google Maps öffnen|Открыть в Google Картах|Otvoriť v Mapách Google|Deschide în Google Maps
+986|Gift factory · by Hederica · Sombor|Ajándékgyár · by Hederica · Zombor|Geschenkefabrik · by Hederica · Sombor|Фабрика подарков · by Hederica · Сомбор|Fabrika darčekov · by Hederica · Sombor|Fabrica de cadouri · by Hederica · Sombor
+987|Gifts that speak for you.|Ajándékok, amelyek helyetted beszélnek.|Geschenke, die für dich sprechen.|Подарки, которые говорят за тебя.|Darčeky, ktoré hovoria za teba.|Cadouri care vorbesc în locul tău.
