@@ -88,7 +88,7 @@ html{--iskra:#ffe6ae}html.zatvoreno{--iskra:#a9cfb6}
 .naslov:not(.tu)~.pauza{opacity:0;visibility:hidden}
 
 /* Tekst na sceni: ulazi oštro iz reza, izlazi brže nego što je ušao */
-html.js:not(.mirno) .ulaz{height:560vh}
+html.js:not(.mirno) .ulaz{height:480vh}
 html.js:not(.mirno) .scena{position:sticky;top:0}
 html.js:not(.mirno) #meni{margin-top:-100vh;margin-top:-100svh}
 :is(.koraci,.doba) h2{overflow:hidden;overflow:clip;padding:.1em .06em .2em;margin:-.1em -.06em -.2em}
@@ -282,7 +282,7 @@ html.zakljucan{overflow:hidden}
 .obavest{position:fixed;left:50%;bottom:28px;z-index:12;transform:translate(-50%,20px);max-width:calc(100vw - 32px);padding:13px 24px;border-radius:26px;background:var(--krem);color:var(--mastilo);font-weight:500;box-shadow:0 14px 34px -12px rgba(0,0,0,.7);opacity:0;visibility:hidden;transition:opacity .25s,transform .35s var(--izlaz),visibility .25s}
 .obavest.tu{opacity:1;visibility:visible;transform:translate(-50%,0)}
 
-@media(max-width:1100px){.vrh nav{display:none}}
+@media(max-width:1360px){.vrh nav{display:none}}
 @media(max-width:820px),(max-aspect-ratio:9/10){
   .vrh{padding:5px 6px 5px 16px;gap:8px}
   .vrh .logo span{display:none}.vrh .radi{margin-right:auto;font-size:16px}.vrh .logo{margin-right:0}
@@ -344,3 +344,29 @@ html:is(.mirno,:not(.js)) .senka-d{background:linear-gradient(0deg,var(--zelena)
 .karta ul:has(>[data-sl])>li:not([data-sl])::before{content:"";width:64px;height:64px;border-radius:50%;background:#dccfae url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 34' fill='none' stroke='%23245140' stroke-width='1.6'%3E%3Cpath d='M12 21a12 12 0 0 1 24 0zM12.600 17.500A9 9 0 0 0 3 21h9M35.400 17.500A9 9 0 0 1 45 21h-9M9 21v10M24 21v10M39 21v10'/%3E%3C/svg%3E") center/56% no-repeat}
 @media(max-width:400px){.karta ul:has(>[data-sl])>li{grid-template-columns:52px minmax(0,1fr) 46px;gap:0 12px}.karta ul:has(>[data-sl])>li:not([data-sl])::before{width:52px;height:52px}}
 @media(max-width:820px),(max-aspect-ratio:9/10){.sat{justify-content:center}.traka{transition:transform .5s var(--izlaz),visibility 0s}html.js:not(.mirno) body.na-vrhu .traka:not(:focus-within):not(:has(.t-korpa:not([hidden]))){transform:translateY(160%);visibility:hidden;transition:transform .24s cubic-bezier(.5,0,.9,.4),visibility 0s .24s}}
+
+/* Politika privatnosti: u meniju na širokom ekranu, znak štita na užem */
+.priv{display:none;align-items:center;justify-content:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--zelena);color:var(--mesing)}
+.priv:hover{background:#1c4534}
+@media(max-width:1360px){.priv{display:flex}}
+@media(max-width:400px){.vrh{gap:6px;padding-left:12px}.vrh .jez summary svg{display:none}}
+.podaci{font-size:15px;line-height:1.5}.podaci a{display:inline-block;padding:11px 0;margin:-11px 0}
+.strana .vrh .logo{margin-right:auto}
+.nazad{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border-radius:22px;text-decoration:none;white-space:nowrap}.nazad:hover{background:#1c4534}
+.strana{background:var(--krem)}
+.pravila{min-height:100vh;border-radius:0;margin:0;padding:clamp(128px,18vh,190px) var(--rub) 96px}
+.pravila h1{font-size:clamp(44px,7.4vw,104px)}
+.pravila .od{margin-top:18px;color:var(--mastilo-2)}
+.pravila .demo{max-width:62ch;margin:26px 0 clamp(28px,5vw,56px);padding:18px 24px;border-radius:26px;background:var(--krem-2)}
+.pravila section{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:10px clamp(24px,5vw,80px);padding:26px 0;border-top:1px solid #1b2a2226}
+.pravila h2{font-size:clamp(25px,2.4vw,34px);line-height:1.15;letter-spacing:0}
+.pravila section>div{max-width:66ch}.pravila :is(p,ul)+:is(p,ul){margin-top:12px}
+.pravila li a,.pravila section p a{display:inline-block;padding:10px 0;margin:-6px 0}
+@media(max-width:820px),(max-aspect-ratio:9/10){.pravila section{grid-template-columns:minmax(0,1fr)}.strana .vrh .logo{margin-right:auto}}
+@media(max-width:340px){.vrh .radi{font-size:14px;gap:7px;margin-right:2px}}
+@media(max-width:1000px){.vrh .logo span{display:none}.vrh{gap:8px;padding-left:16px}.vrh .radi{margin-right:2px}}
+@media(max-width:340px){html[lang=sr-Cyrl] .vrh .radi{font-size:13.500px}}
+@media(max-width:340px){.vrh .logo{display:none}.vrh .radi{font-size:13.500px}html[lang=sr-Cyrl] .vrh .radi{font-size:14px}.vrh>.radi{padding-left:4px}.strana .vrh .logo{display:flex}}
+.mapa .dugmad .dugme{padding:0 19px}
+.uz{white-space:nowrap}
+.polje select{appearance:none;-webkit-appearance:none;padding-right:48px;background:#f8f2e3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b2a22' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9.500l6 6 6-6'/%3E%3C/svg%3E") right 18px center/20px no-repeat}

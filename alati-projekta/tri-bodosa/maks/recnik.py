@@ -55,12 +55,36 @@ T.update({
 'kad2':('Kada','When','Mikorra'),'stopre':('Što pre','As soon as possible','Minél előbb'),
 'porn':('Vreme i cenu dostave javljamo u odgovoru. Plaća se pri preuzimanju.','We will tell you the time and delivery cost in our reply. You pay when you receive the food.','Az időpontot és a szállítási díjat a válaszunkban közöljük. Fizetés átvételkor.'),
 'mapah':('Prikažite mapu','Show the map','Térkép megjelenítése'),'putanja':('Putanja','Directions','Útvonal'),
-'demo':('Demo projekat, restoran je izmišljen. Fotografije i snimak: Pexels.','Demo project, the restaurant is fictional. Photos and video: Pexels.','Bemutató projekt, az étterem kitalált. Fotók és videó: Pexels.'),
+'demo':('Demo projekat, restoran je izmišljen. Fotografije i snimak: Pexels i Wikimedia Commons.','Demo project, the restaurant is fictional. Photos and video: Pexels and Wikimedia Commons.','Bemutató projekt, az étterem kitalált. Fotók és videó: Pexels és Wikimedia Commons.'),
 'altbas':('Bašta uveče, sijalice razapete između krošnji','The garden in the evening, lights strung between the trees','A kert este, fényfüzérek a lombok között'),
 'pogled0':('Sala oko 13:00','The room around 13:00','A terem 13:00 körül'),
 'pauza':('Zaustavi snimak','Pause the video','Videó megállítása'),
+'priv':('Politika privatnosti','Privacy policy','Adatvédelmi tájékoztató'),'privk':('Privatnost','Privacy','Adatvédelem'),
+'podaci':('Podatke koristimo samo za ovaj zahtev.','We use your details only for this request.','Adatait csak ehhez a kéréshez használjuk fel.'),
 'brzi':('Brzi izbor','Quick actions','Gyors műveletek'),
 })
+# Pregled prirodnosti jezika, 24.12.
+T.update({
+'menit':('Glavna jela su od 990 do 2.790 dinara. Ponuda dana zavisi od pijace, pa pitajte konobara.','Mains cost between 990 and 2,790 Serbian dinars (RSD). Daily specials depend on the market, so ask your waiter.','A főételek ára 990 és 2 790 dinár között van. A napi ajánlat a piaci kínálattól függ, érdeklődjön a pincérnél.'),
+'zn1':('Ako ste alergični na nešto ili postite, recite konobaru, pa ćemo prilagoditi jelo.','Tell your waiter about any allergies and we will adapt the dish.','Ha ételallergiája van, szóljon a pincérnek, és ahhoz igazítjuk az ételt.'),
+'gotovot':('Otvorili smo je u aplikaciji koju ste izabrali. Ostaje još samo da je pošaljete. Ako se ništa nije otvorilo, kopirajte tekst ili nas pozovite.',T['gotovot'][1],T['gotovot'][2]),
+'opis':(T['opis'][0],T['opis'][1],'Házias konyha Zombor központjában. Nézze meg az étlapot, rendeljen elvitelre, vagy foglaljon asztalt.'),
+'j1o':('Gusta, sa svežim začinskim biljem.','Thick and creamy, with fresh herbs.','Sűrű, friss fűszernövényekkel.'),
+'j3o':('Pečemo je svakog jutra i služimo dok je ima.','Baked every morning and served until it runs out.','Minden reggel frissen sütjük, amíg el nem fogy.'),
+'poneti':('Hranu možete da poručite ovde, pa da je preuzmete sami ili da vam je donesemo. Vino, rakiju i pivo služimo samo u restoranu.','You can order food here, then pick it up yourself or have it delivered. Wine, brandy and beer are served in the restaurant only.','Itt ételt is rendelhet, amelyet személyesen vehet át, vagy mi visszük ki. Bort, pálinkát és sört csak az étteremben szolgálunk fel.'),
+'d1':('Otvaramo vrata i kuvamo prvu kafu. Supa je već na šporetu i biće gotova do ručka.','We open the doors and make the first coffee. The soup is already on the stove and will be ready by lunch.','Kinyitunk, és lefőzzük az első kávét. A leves már a tűzhelyen van, ebédre elkészül.'),
+'d2':('Najviše gostiju dolazi zbog paprikaša i perkelta. Stolovi uz staklo se prvi popune.','Most guests come for the paprikash and the veal stew. The tables by the glass fill up first.','A legtöbben a halpaprikásért és a pörköltért jönnek. Az üvegfal melletti asztalok telnek meg a leghamarabb.'),
+'d3h':('Uveče zasvetle krošnje','In the evening the trees light up','Este kigyúlnak a fények a lombok között'),
+'d3':('Svetla u sali se priguše, a među lišćem zasija stotine malih sijalica.','The lights are dimmed, and hundreds of small bulbs start to glow among the leaves.','A teremben tompul a fény, és apró égők százai ragyognak fel a levelek között.'),
+'zt':(T['zt'][0],T['zt'][1],'Telefonon vagy üzenetben igazoljuk vissza. A foglalás akkor érvényes, ha válaszoltunk.'),
+'zoveteh':('Lakše vam je da pozovete?','Prefer to call?','Inkább telefonálna?'),
+'osoba':('Koliko vas dolazi?','How many of you are coming?','Hányan jönnek?'),
+'gde2':('Gde želite da sedite?','Where would you like to sit?','Hol ülne szívesen?'),
+'veliko':(T['veliko'][0],'For groups of more than eight, we plan the menu with you in advance. We host parties of up to 40.',T['veliko'][2]),
+'kako':('Preuzimanje ili dostava','Pickup or delivery','Átvétel vagy kiszállítás'),
+'preuz':('Dolazim po hranu','I’ll pick it up','Érte megyek'),
+})
+
 DANI=[('ponedeljak','Ponedeljak','Monday','Hétfő'),('utorak','Utorak','Tuesday','Kedd'),('sreda','Sreda','Wednesday','Szerda'),('cetvrtak','Četvrtak','Thursday','Csütörtök'),('petak','Petak','Friday','Péntek'),('subota','Subota','Saturday','Szombat'),('nedelja','Nedelja','Sunday','Vasárnap')]
 MESTA=[('Svejedno mi je','No preference','Mindegy'),('Separe','A booth','Boxban'),('Uz staklo','By the glass','Az üvegfalnál'),('Šank','At the bar','A pultnál'),('Bašta','In the garden','A kertben')]
 POVOD=[('Bez posebnog povoda','No special occasion','Nincs különös alkalom'),('Rođendan','Birthday','Születésnap'),('Krštenje','Christening','Keresztelő'),('Ručak za firmu','Company lunch','Céges ebéd')]
@@ -82,7 +106,7 @@ JS={
 'gAdr':('Upišite ulicu i broj.','Please enter the street and number.','Írja be az utcát és a házszámot.'),
 'kop':('Kopirano','Copied','Kimásolva'),
 'dodato':('Dodato','Added','Hozzáadva'),
-'zaj':('Sada ne radimo. Poruku vidimo kad otvorimo.','We are closed now. We will see your message when we open.','Most zárva vagyunk. Üzenetét nyitáskor látjuk.'),
+'zaj':('Sada ne radimo. Poruku ćemo videti kad otvorimo.','We are closed now. We will see your message when we open.','Most zárva vagyunk. Az üzenetét nyitás után olvassuk el.'),
 'osobe':('{n} osoba|{n} osobe|{n} osoba','{n} guest|{n} guests|{n} guests','{n} fő|{n} fő|{n} fő'),
 'u':('u','at','·'),'h':(' h','',' óra'),
 'deo':(['Pre podne','Popodne','Uveče'],['Morning','Afternoon','Evening'],['Délelőtt','Délután','Este']),

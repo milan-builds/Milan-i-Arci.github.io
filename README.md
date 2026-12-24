@@ -10,6 +10,6 @@ Ova grana je samo ostava za alate. **Nikad je ne spajati u main.**
   - `slicice.js <sajt|sve> <jezici>`, pa `webp.py`: sličice kartica
   - `full.js`: snimak cele strane; `ziv.js`: provera živog sajta i kursa
 - `alati-projekta/aeroklub/`: `sastavi.py` (slaže preuzete fajlove po sha256) i `proba.js` (provera sajta kluba). Skripta za zamenu je u main: `alati/aeroklub.py`.
-- `alati-projekta/tri-bodosa/`: promptovi i izvor HTML-a za Osnovni (`osnovni/build.py`), Pro (`pro/tekst.py`, `pro/build_pro.py`) i Maks (`maks/`, stanje od 24.12.2026. u 17:34, rad se posle toga nastavio).
+- `alati-projekta/tri-bodosa/`: promptovi i izvor HTML-a za Osnovni (`osnovni/build.py`), Pro (`pro/tekst.py`, `pro/build_pro.py`) i Maks (`maks/`, završno stanje od 24.12.2026. u 18:15; HTML prave `pravi.py` i `privatnost.py`, a originalne fotografije nisu ovde zbog veličine).
 
 Putanje u skriptama su upisane ručno (`/home/user/Milan-i-Arci.github.io`, `/tmp/w`, `/home/user/prevod`, `/home/user/maks`): pre pokretanja ih prilagoditi. Pre izgradnje iz izvora uporediti rezultat sa HTML-om na main: ako se razlikuju, važi main.
