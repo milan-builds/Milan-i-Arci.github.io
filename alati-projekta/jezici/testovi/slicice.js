@@ -1,6 +1,6 @@
 // snima sličice sajtova za glavne strane: node slicice.js [slug,slug|sve] [en,hu,...]  (server na localhost:8123) -> img/<jezik>/<ime>.webp (preko PNG u /tmp/w/sl)
 const {chromium}=require('playwright'),fs=require('fs');
-const IME={gromko:'glasno',tropa:'staza',zaryad:'naboj'},LOK='palma,lipa,polok,brica,etar,gromko,giftic,hederica,ruza,juca,tropa,zaryad,nebo,kvadrat'.split(','),ADV='miskov,budovalcev,mitrovic,joza,jacimovic,petricevic,stambolic,vasojevic,stanic,bukonja'.split(',');
+const IME={gromko:'glasno',tropa:'staza',zaryad:'legacy'},LOK='palma,lipa,polok,brica,etar,gromko,giftic,hederica,ruza,juca,tropa,zaryad,nebo,kvadrat'.split(','),ADV='miskov,budovalcev,mitrovic,joza,jacimovic,petricevic,stambolic,vasojevic,stanic,bukonja'.split(',');
 (async()=>{const b=await chromium.launch();const a=process.argv[2]||'sve',S=a==='sve'?[...LOK,...ADV]:a.split(','),L=(process.argv[3]||'en,hu,de,ru,sk,ro').split(',');
 for(const s of S){const adv=ADV.includes(s),w=adv?450:600;const c=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:w/390,isMobile:true,hasTouch:true,timezoneId:'Europe/Belgrade',reducedMotion:s==='etar'?'no-preference':'reduce'});
 for(const l of L){const p=await c.newPage();await p.clock.setFixedTime(new Date('2026-12-23T12:00:00+01:00'));await p.goto('http://localhost:8123/radovi/'+s+'/?lang='+l,{waitUntil:'load'});
