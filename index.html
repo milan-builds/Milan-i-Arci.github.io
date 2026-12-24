@@ -195,28 +195,55 @@ body{overflow-x:clip}
 /* mape i stalci */
 .ba{display:grid;gap:14px}
 @media(min-width:860px){.ba{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.ba figure{margin:0;background:var(--paper);border-radius:24px;overflow:hidden;display:grid;align-content:start}
-.ba__scene svg{display:block;width:100%;height:auto}
-.ba__cap{display:flex;gap:10px;align-items:center;padding:18px 22px 0;font:500 18px/1.2 Unbounded,sans-serif;letter-spacing:-.01em}
+.ba figure{margin:0;background:var(--paper);border-radius:24px;overflow:hidden;display:grid;grid-template-rows:auto auto 1fr}
+.ba__cap{display:flex;gap:10px;align-items:center;padding:20px 22px 0;font:500 18px/1.2 Unbounded,sans-serif;letter-spacing:-.01em}
 .ba__cap .tag{flex:none;font-family:Onest,sans-serif}
-.lst{margin:16px 22px 24px;background:#fff;border-radius:18px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 30px -24px rgba(0,0,0,.5);overflow:hidden;font-size:15px;line-height:1.35}
-.lst__map svg{display:block;width:100%;height:auto}
-.lst__body{padding:14px 16px 16px;display:grid;gap:10px}
-.lst__name{font:600 18px/1.2 Onest,sans-serif}
-.lst__cat{color:#5F5D58;font-size:14px}
-.lst__rate{display:flex;gap:6px;align-items:center;font-weight:600}
-.lst__rate i{font-style:normal;color:#F2A900;letter-spacing:1px}
-.lst__rate small{color:#5F5D58;font-weight:400;font-size:14px}
-.lst__ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-.lst__ph span{aspect-ratio:4/3;border-radius:10px;overflow:hidden;display:grid;place-items:center;background:#EEEDEA;color:#8B8983;font-size:12px;text-align:center}
-.lst__ph svg{width:100%;height:100%;display:block}
-.lst__row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #EEEDEA;padding-top:9px}
-.lst__row span:first-child{color:#5F5D58}
-.lst__btns{display:flex;gap:8px;flex-wrap:wrap}
-.lst__btns span{padding:8px 14px;border-radius:999px;border:1px solid #D3D1CB;font-weight:600;font-size:14px}
-.lst__btns span.on{background:#1A73E8;border-color:#1A73E8;color:#fff}
-.lst--pre{color:#8B8983}.lst--pre .lst__name{color:#5F5D58}.lst--pre .lst__btns span{color:#A9A7A2;border-color:#E2E0DB}
+.ba__scene{align-self:end;overflow:hidden}
+.ba__scene img{width:100%;height:auto;aspect-ratio:20/11;object-fit:cover}
+.lst{margin:18px 22px 26px;background:#fff;border-radius:20px;box-shadow:0 1px 2px rgba(20,20,20,.05),0 22px 36px -26px rgba(20,20,20,.45);overflow:hidden;font-size:15px;line-height:1.35}
+.lst svg{flex:none;width:18px;height:18px}
+.lst__map{position:relative;height:clamp(150px,17vw,190px);overflow:hidden;background:#F3F3F1}
+.lst__map img{width:100%;height:100%;object-fit:cover}
+.lst__map small{position:absolute;right:0;bottom:0;padding:3px 7px;border-radius:8px 0 0 0;background:rgba(255,255,255,.82);color:#4F4D48;font-size:11px;line-height:1.2}
+.pin{position:absolute;left:50%;top:50%;width:38px;margin:-48px 0 0 -19px;filter:drop-shadow(0 4px 4px rgba(20,20,20,.28))}
+.pin svg{display:block;width:100%;height:auto}
+.lst__body{padding:18px 18px 8px;display:grid;gap:14px}
+.lst__name{font:600 21px/1.2 Onest,sans-serif;letter-spacing:-.01em}
+.lst__cat{color:#5F5D58;margin-top:3px}
+.lst__rate{display:flex;gap:7px;align-items:center;font-weight:600;margin-top:-8px}
+.lst__rate small{color:#5F5D58;font-weight:400;font-size:15px}
+.zv{flex:none;width:85px;height:15px;background:linear-gradient(90deg,#F2A900 95.5%,#DEDBD4 95.5%);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 16'%3E%3Cpath d='M8.5 .8l2.3 4.7 5.2.8-3.8 3.6.9 5.2-4.6-2.5-4.6 2.5.9-5.2L1 6.3l5.2-.8z'/%3E%3C/svg%3E") 0 50%/17px 15px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 16'%3E%3Cpath d='M8.5 .8l2.3 4.7 5.2.8-3.8 3.6.9 5.2-4.6-2.5-4.6 2.5.9-5.2L1 6.3l5.2-.8z'/%3E%3C/svg%3E") 0 50%/17px 15px repeat-x}
+.lst__btns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.lst__btns span{min-width:0;display:grid;justify-items:center;gap:5px;padding:10px 4px 9px;border-radius:14px;background:#EEF3FB;color:#174EA6}
+.lst__btns b{max-width:100%;font-weight:600;font-size:14px;line-height:1.2;text-align:center}
+.lst__btns span.on{background:#1A66D2;color:#fff}
+.lst__ph{display:grid;grid-template-columns:1.55fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:6px;aspect-ratio:2/1;border-radius:14px;overflow:hidden}
+.lst__ph span{min-width:0;min-height:0;overflow:hidden;background:#EEEDEA}
+.lst__ph span:first-child{grid-row:1/-1}
+.lst__ph img{width:100%;height:100%;object-fit:cover}
+.lst__row{display:flex;align-items:center;gap:10px;border-top:1px solid #EAE8E4;padding:11px 0 0}
+.lst__row:last-child{padding-bottom:10px}
+.lst__row svg,.lst__row span:nth-of-type(1){color:#5F5D58}
+.lst__row span:last-child{margin-left:auto;text-align:right;text-wrap:balance}
+.lst--pre,.lst--pre .lst__cat,.lst--pre .lst__name{color:#6B6963}
+.lst--pre .lst__rate{font-weight:400}
+.lst--pre .zv{background:#DEDBD4}
+.lst--pre .lst__map img{filter:grayscale(1)}
+.lst--pre .lst__btns span{background:#F2F1EE;color:#6B6963}
+.lst--pre .lst__ph span:first-child{display:grid;place-content:center;justify-items:center;gap:8px;padding:8px;color:#6B6963;font-size:14px;text-align:center}
+.lst--pre .lst__ph svg{width:26px;height:26px}
+.lst--pre .lst__ph em{font-style:normal}
 .open{color:#1E7E34;font-weight:600}
+@media(max-width:480px){.lst{margin:16px 14px 20px}.ba__cap{padding:18px 16px 0;font-size:17px}.lst__body{padding:16px 14px 6px}.lst__btns{gap:6px}.lst__btns span{padding-inline:2px}.lst__btns b{font-size:12.5px;letter-spacing:-.01em}}
+@media(max-width:374px){.lst__btns{grid-template-columns:repeat(2,minmax(0,1fr))}.lst__btns span{display:flex;justify-content:center;gap:7px}.lst__btns b{font-size:14px}}
+/* jedan pokret kad se par „pre / posle“ pojavi: igla sleti, fotografije se smire */
+@media(prefers-reduced-motion:no-preference){
+.ba.ide .lst--posle .pin{animation:pin .9s cubic-bezier(.16,1,.3,1) both}
+.ba.ide .lst--posle .lst__ph img{animation:smiri 1.4s cubic-bezier(.16,1,.3,1) both}
+.ba.ide .lst--posle .lst__ph span:nth-child(2) img{animation-delay:.12s}.ba.ide .lst--posle .lst__ph span:nth-child(3) img{animation-delay:.24s}
+}
+@keyframes pin{0%{transform:none}35%{transform:translateY(-16px)}100%{transform:none}}
+@keyframes smiri{from{transform:scale(1.14)}to{transform:none}}
 .mlist{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
 @media(min-width:760px){.mlist{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}}
 @media(min-width:1100px){.mlist{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -260,7 +287,13 @@ body{overflow-x:clip}
 .pkc__r{font-size:14px;color:var(--muted)}
 .pkc .btn{justify-content:center}
 .pk__n{margin-top:18px}
-@media(min-width:900px){.pk--2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:920px}}
+@media(min-width:900px){.pk--2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.pk--2{align-items:stretch}.pk--2 .pkc{grid-template-rows:auto auto auto auto 1fr}.pk--2 .pkc ul{align-content:start}}
+.pkc__ph{margin:-26px -24px 6px;border-radius:22px 22px 0 0;overflow:hidden}
+.pkc__ph img{width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
+.notes{display:grid;gap:14px;margin-top:22px}
+.notes .note{margin:0;max-width:none}
+@media(min-width:860px){.notes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .stbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px;margin:0 0 16px}
 .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .price b{font:500 clamp(24px,3vw,30px)/1 Unbounded,sans-serif;letter-spacing:-.02em}
@@ -732,41 +765,42 @@ body{overflow-x:clip}
       <h2>Gost vas nađe na mapi pre nego što prođe pored</h2>
       <p>Sređujemo karticu vašeg lokala na Google mapama i Apple mapama: prave fotografije, meni, radno vreme i odgovori na recenzije. Kad neko u blizini traži „kafić“ ili „doručak“, vaš lokal izgleda kao mesto u koje vredi ući.</p>
     </div>
-    <div class="ba">
+    <div class="ba" id="prePosle">
       <figure>
         <div class="ba__cap"><span class="tag">Pre</span>Kartica koju niko ne sređuje</div>
-        <div class="lst lst--pre" aria-label="Primer kartice pre sređivanja">
-          <div class="lst__map"><svg viewBox="0 0 400 110" aria-hidden="true"><rect width="400" height="110" fill="#ECEEF0"></rect><path d="M-10 92 C 90 70 170 112 260 84 S 360 58 410 66" fill="none" stroke="#B9D3F5" stroke-width="16"></path><rect x="22" y="14" width="70" height="40" rx="6" fill="#CFE8D2"></rect><rect x="300" y="12" width="60" height="30" rx="6" fill="#CFE8D2"></rect><g stroke="#FFFFFF" stroke-width="6" fill="none"><path d="M0 62 H400"></path><path d="M130 0 V110"></path><path d="M250 0 L 230 110"></path><path d="M0 26 H400"></path><path d="M330 0 V110"></path><path d="M60 0 L 80 110"></path></g><path d="M-10 46 C 120 40 260 52 410 38" stroke="#FCE29A" stroke-width="7" fill="none"></path><path d="M200 66 c-6-8-15-13-15-23a15 15 0 0 1 30 0c0 10-9 15-15 23z" fill="#EA4335" stroke="#fff" stroke-width="2.5"></path><circle cx="200" cy="43" r="5" fill="#fff"></circle></svg></div>
+        <div class="lst lst--pre" role="group" aria-label="Primer kartice pre sređivanja">
+          <div class="lst__map"><img src="img/mape/mapa.webp" alt="" width="1200" height="440" loading="lazy" decoding="async"><span class="pin"><svg viewBox="0 0 34 44" aria-hidden="true"><path d="M17 42.5C13.4 33.8 2 28.6 2 16.8a15 15 0 0 1 30 0c0 11.8-11.4 17-15 25.7z" fill="#9A9892" stroke="#fff" stroke-width="2.5"/><circle cx="17" cy="16.8" r="5.4" fill="#fff"/></svg></span><small>© OpenStreetMap</small></div>
           <div class="lst__body">
             <div><div class="lst__name">Kafić Ugao</div><div class="lst__cat">Kafić · Sombor</div></div>
-            <div class="lst__rate">Nema recenzija</div>
-            <div class="lst__ph"><span>Nema fotografija</span><span></span><span></span></div>
-            <div class="lst__row"><span>Radno vreme</span><span>nije uneto</span></div>
-            <div class="lst__row"><span>Meni</span><span>nema</span></div>
-            <div class="lst__btns"><span>Ruta</span><span>Pozovi</span></div>
+            <div class="lst__rate"><i class="zv" aria-hidden="true"></i><span>Nema recenzija</span></div>
+            <div class="lst__btns"><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.2l7.8 7.8-7.8 7.8L2.2 10z"/><path d="M7.6 12V9.6h4.6M10.6 7.7l1.8 1.9-1.8 1.9"/></svg><b>Ruta</b></span><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.8 3.2l1.5 3.4-1.7 1.5a9.6 9.6 0 0 0 5.3 5.3l1.5-1.7 3.4 1.5v2.6c0 .7-.6 1.2-1.3 1.2A12.6 12.6 0 0 1 3 4.5c0-.7.5-1.3 1.2-1.3z"/></svg><b>Pozovi</b></span></div>
+            <div class="lst__ph"><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5"/><circle cx="7" cy="8" r="1.5"/><path d="M3 14.5l4-3.5 3 2.5 3.5-3.5 4 4"/></svg><em>Nema fotografija</em></span><span></span><span></span></div>
+            <div class="lst__row"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.8V10l2.8 1.8"/></svg><span>Radno vreme</span><span>nije uneto</span></div>
+            <div class="lst__row"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5v5M3.8 2.5v3.3a2.2 2.2 0 0 0 4.4 0V2.5M6 8v9.5M14.2 17.5v-6M14.2 11.5c-1.5 0-2.4-1.8-2.4-4.5s.9-4.5 2.4-4.5z"/></svg><span>Meni</span><span>nema</span></div>
           </div>
         </div>
-        <div class="ba__scene"><svg viewBox="0 0 600 330" role="img" aria-label="Prazan kafić bez gostiju"><rect width="600" height="330" fill="#E4E1DB"></rect><rect y="238" width="600" height="92" fill="#CFCBC3"></rect><rect x="60" y="48" width="170" height="130" rx="6" fill="#D5DBE0" stroke="#FFFFFF" stroke-width="8"></rect><path d="M145 48 V178 M60 113 H230" stroke="#FFFFFF" stroke-width="6"></path><rect x="300" y="58" width="230" height="16" rx="4" fill="#A9A59D"></rect><rect x="330" y="74" width="34" height="46" rx="4" fill="#C4C0B8"></rect><rect x="400" y="74" width="34" height="46" rx="4" fill="#C4C0B8"></rect><rect x="470" y="74" width="34" height="46" rx="4" fill="#C4C0B8"></rect><path d="M150 0 V22" stroke="#6B6660" stroke-width="2"></path><path d="M134 34 a16 12 0 0 1 32 0z" fill="#8E8A84"></path><path d="M450 0 V22" stroke="#6B6660" stroke-width="2"></path><path d="M434 34 a16 12 0 0 1 32 0z" fill="#8E8A84"></path><rect x="60" y="256" width="28" height="6" rx="2" fill="#9C978F"></rect><rect x="62" y="262" width="4" height="30" fill="#9C978F"></rect><rect x="82" y="262" width="4" height="30" fill="#9C978F"></rect><rect x="152" y="256" width="28" height="6" rx="2" fill="#9C978F"></rect><rect x="154" y="262" width="4" height="30" fill="#9C978F"></rect><rect x="174" y="262" width="4" height="30" fill="#9C978F"></rect><rect x="86" y="244" width="68" height="8" rx="3" fill="#A9A49B"></rect><rect x="117" y="252" width="6" height="48" fill="#A9A49B"></rect><rect x="240" y="268" width="28" height="6" rx="2" fill="#9C978F"></rect><rect x="242" y="274" width="4" height="30" fill="#9C978F"></rect><rect x="262" y="274" width="4" height="30" fill="#9C978F"></rect><rect x="332" y="268" width="28" height="6" rx="2" fill="#9C978F"></rect><rect x="334" y="274" width="4" height="30" fill="#9C978F"></rect><rect x="354" y="274" width="4" height="30" fill="#9C978F"></rect><rect x="266" y="256" width="68" height="8" rx="3" fill="#A9A49B"></rect><rect x="297" y="264" width="6" height="48" fill="#A9A49B"></rect><rect x="420" y="256" width="28" height="6" rx="2" fill="#9C978F"></rect><rect x="422" y="262" width="4" height="30" fill="#9C978F"></rect><rect x="442" y="262" width="4" height="30" fill="#9C978F"></rect><rect x="512" y="256" width="28" height="6" rx="2" fill="#9C978F"></rect><rect x="514" y="262" width="4" height="30" fill="#9C978F"></rect><rect x="534" y="262" width="4" height="30" fill="#9C978F"></rect><rect x="446" y="244" width="68" height="8" rx="3" fill="#A9A49B"></rect><rect x="477" y="252" width="6" height="48" fill="#A9A49B"></rect></svg></div>
+        <div class="ba__scene"><img src="img/mape/prazan.webp" alt="Prazan kafić bez gostiju" width="1200" height="660" loading="lazy" decoding="async"></div>
       </figure>
       <figure>
         <div class="ba__cap"><span class="tag tag--k">Posle</span>Kartica koja dovodi goste</div>
-        <div class="lst" aria-label="Primer kartice posle sređivanja">
-          <div class="lst__map"><svg viewBox="0 0 400 110" aria-hidden="true"><rect width="400" height="110" fill="#ECEEF0"></rect><path d="M-10 92 C 90 70 170 112 260 84 S 360 58 410 66" fill="none" stroke="#B9D3F5" stroke-width="16"></path><rect x="22" y="14" width="70" height="40" rx="6" fill="#CFE8D2"></rect><rect x="300" y="12" width="60" height="30" rx="6" fill="#CFE8D2"></rect><g stroke="#FFFFFF" stroke-width="6" fill="none"><path d="M0 62 H400"></path><path d="M130 0 V110"></path><path d="M250 0 L 230 110"></path><path d="M0 26 H400"></path><path d="M330 0 V110"></path><path d="M60 0 L 80 110"></path></g><path d="M-10 46 C 120 40 260 52 410 38" stroke="#FCE29A" stroke-width="7" fill="none"></path><path d="M200 66 c-6-8-15-13-15-23a15 15 0 0 1 30 0c0 10-9 15-15 23z" fill="#EA4335" stroke="#fff" stroke-width="2.5"></path><circle cx="200" cy="43" r="5" fill="#fff"></circle></svg></div>
+        <div class="lst lst--posle" role="group" aria-label="Primer kartice posle sređivanja">
+          <div class="lst__map"><img src="img/mape/mapa.webp" alt="" width="1200" height="440" loading="lazy" decoding="async"><span class="pin"><svg viewBox="0 0 34 44" aria-hidden="true"><path d="M17 42.5C13.4 33.8 2 28.6 2 16.8a15 15 0 0 1 30 0c0 11.8-11.4 17-15 25.7z" fill="#EA4335" stroke="#fff" stroke-width="2.5"/><circle cx="17" cy="16.8" r="5.4" fill="#fff"/></svg></span><small>© OpenStreetMap</small></div>
           <div class="lst__body">
             <div><div class="lst__name">Kafić Ugao</div><div class="lst__cat">Kafić · doručak · bašta · Sombor</div></div>
-            <div class="lst__rate">4,8 <i aria-hidden="true">★★★★★</i><small>126 recenzija</small></div>
-            <div class="lst__ph"><span><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#E9D3B6"></rect><ellipse cx="60" cy="58" rx="38" ry="12" fill="#FFFFFF"></ellipse><path d="M38 34 h44 v18 a22 14 0 0 1 -44 0z" fill="#FFFFFF"></path><ellipse cx="60" cy="34" rx="22" ry="6" fill="#7A4B2E"></ellipse><path d="M82 38 a7 7 0 0 1 0 12" stroke="#FFFFFF" stroke-width="4" fill="none"></path></svg></span><span><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#F2DFC6"></rect><rect y="62" width="120" height="28" fill="#C9A57E"></rect><rect x="12" y="14" width="40" height="34" rx="3" fill="#FFE7B0" stroke="#fff" stroke-width="3"></rect><circle cx="88" cy="30" r="10" fill="#FFE29A" opacity=".7"></circle><rect x="70" y="56" width="34" height="5" rx="2" fill="#7B5236"></rect><rect x="85" y="60" width="4" height="22" fill="#7B5236"></rect><circle cx="76" cy="44" r="6" fill="#F0C9A6"></circle><path d="M68 60 q0-12 8-12 q8 0 8 12z" fill="#C2522A"></path></svg></span><span><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#DCE6D3"></rect><ellipse cx="60" cy="62" rx="40" ry="11" fill="#FFFFFF"></ellipse><path d="M34 58 L60 30 L86 58z" fill="#F2C38B"></path><path d="M34 58 L86 58 L84 50 L36 50z" fill="#8A5A3B"></path><circle cx="60" cy="27" r="5" fill="#C2283A"></circle></svg></span></div>
-            <div class="lst__row"><span>Radno vreme</span><span class="open">Otvoreno · do 23h</span></div>
-            <div class="lst__row"><span>Meni</span><span>Espreso 160 din · Doručak 450 din</span></div>
-            <div class="lst__btns"><span class="on">Ruta</span><span>Pozovi</span><span>Meni</span><span>Sajt</span></div>
+            <div class="lst__rate"><span>4,8</span><i class="zv" aria-hidden="true"></i><small>126 recenzija</small></div>
+            <div class="lst__btns"><span class="on"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.2l7.8 7.8-7.8 7.8L2.2 10z"/><path d="M7.6 12V9.6h4.6M10.6 7.7l1.8 1.9-1.8 1.9"/></svg><b>Ruta</b></span><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.8 3.2l1.5 3.4-1.7 1.5a9.6 9.6 0 0 0 5.3 5.3l1.5-1.7 3.4 1.5v2.6c0 .7-.6 1.2-1.3 1.2A12.6 12.6 0 0 1 3 4.5c0-.7.5-1.3 1.2-1.3z"/></svg><b>Pozovi</b></span><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5v5M3.8 2.5v3.3a2.2 2.2 0 0 0 4.4 0V2.5M6 8v9.5M14.2 17.5v-6M14.2 11.5c-1.5 0-2.4-1.8-2.4-4.5s.9-4.5 2.4-4.5z"/></svg><b>Meni</b></span><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c2.6 2.2 2.6 12.8 0 15M10 2.5c-2.6 2.2-2.6 12.8 0 15"/></svg><b>Sajt</b></span></div>
+            <div class="lst__ph"><span><img src="img/mape/dorucak.webp" alt="" width="720" height="600" loading="lazy" decoding="async"></span><span><img src="img/mape/kafa.webp" alt="" width="480" height="320" loading="lazy" decoding="async"></span><span><img src="img/mape/basta.webp" alt="" width="480" height="320" loading="lazy" decoding="async"></span></div>
+            <div class="lst__row"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.8V10l2.8 1.8"/></svg><span>Radno vreme</span><span class="open">Otvoreno · do 23h</span></div>
+            <div class="lst__row"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5v5M3.8 2.5v3.3a2.2 2.2 0 0 0 4.4 0V2.5M6 8v9.5M14.2 17.5v-6M14.2 11.5c-1.5 0-2.4-1.8-2.4-4.5s.9-4.5 2.4-4.5z"/></svg><span>Meni</span><span>Espreso 160 din · Doručak 450 din</span></div>
           </div>
         </div>
-        <div class="ba__scene"><svg viewBox="0 0 600 330" role="img" aria-label="Pun kafić: gosti za stolovima"><rect width="600" height="330" fill="#F2DFC6"></rect><rect y="238" width="600" height="92" fill="#C9A57E"></rect><rect x="60" y="48" width="170" height="130" rx="6" fill="#FFE7B0" stroke="#FFFFFF" stroke-width="8"></rect><path d="M145 48 V178 M60 113 H230" stroke="#FFFFFF" stroke-width="6"></path><rect x="300" y="58" width="230" height="16" rx="4" fill="#8A5A3B"></rect><rect x="330" y="74" width="34" height="46" rx="4" fill="#D98E5F"></rect><rect x="400" y="74" width="34" height="46" rx="4" fill="#7FA37A"></rect><rect x="470" y="74" width="34" height="46" rx="4" fill="#E5C07B"></rect><path d="M150 0 V22" stroke="#6B6660" stroke-width="2"></path><path d="M134 34 a16 12 0 0 1 32 0z" fill="#3A3A3A"></path><circle cx="150" cy="40" r="22" fill="#FFE29A" opacity=".55"></circle><path d="M450 0 V22" stroke="#6B6660" stroke-width="2"></path><path d="M434 34 a16 12 0 0 1 32 0z" fill="#3A3A3A"></path><circle cx="450" cy="40" r="22" fill="#FFE29A" opacity=".55"></circle><path d="M57 258 q0-38 17-38 q17 0 17 38z" fill="#3F6CB4"></path><circle cx="74" cy="208" r="13" fill="#F0C9A6"></circle><path d="M149 258 q0-38 17-38 q17 0 17 38z" fill="#C2522A"></path><circle cx="166" cy="208" r="13" fill="#8D5A3B"></circle><rect x="60" y="256" width="28" height="6" rx="2" fill="#6B4A33"></rect><rect x="62" y="262" width="4" height="30" fill="#6B4A33"></rect><rect x="82" y="262" width="4" height="30" fill="#6B4A33"></rect><rect x="152" y="256" width="28" height="6" rx="2" fill="#6B4A33"></rect><rect x="154" y="262" width="4" height="30" fill="#6B4A33"></rect><rect x="174" y="262" width="4" height="30" fill="#6B4A33"></rect><rect x="86" y="244" width="68" height="8" rx="3" fill="#7B5236"></rect><rect x="117" y="252" width="6" height="48" fill="#7B5236"></rect><rect x="102" y="234" width="11" height="10" rx="2" fill="#FFFFFF"></rect><rect x="128" y="234" width="11" height="10" rx="2" fill="#FFFFFF"></rect><path d="M107 230 q3-5 0-9 M133 230 q3-5 0-9" stroke="#B9A894" stroke-width="1.6" fill="none"></path><path d="M237 270 q0-38 17-38 q17 0 17 38z" fill="#2F8F6A"></path><circle cx="254" cy="220" r="13" fill="#F3D2B4"></circle><path d="M329 270 q0-38 17-38 q17 0 17 38z" fill="#8E5BB0"></path><circle cx="346" cy="220" r="13" fill="#E9B98F"></circle><rect x="240" y="268" width="28" height="6" rx="2" fill="#6B4A33"></rect><rect x="242" y="274" width="4" height="30" fill="#6B4A33"></rect><rect x="262" y="274" width="4" height="30" fill="#6B4A33"></rect><rect x="332" y="268" width="28" height="6" rx="2" fill="#6B4A33"></rect><rect x="334" y="274" width="4" height="30" fill="#6B4A33"></rect><rect x="354" y="274" width="4" height="30" fill="#6B4A33"></rect><rect x="266" y="256" width="68" height="8" rx="3" fill="#7B5236"></rect><rect x="297" y="264" width="6" height="48" fill="#7B5236"></rect><rect x="282" y="246" width="11" height="10" rx="2" fill="#FFFFFF"></rect><rect x="308" y="246" width="11" height="10" rx="2" fill="#FFFFFF"></rect><path d="M287 242 q3-5 0-9 M313 242 q3-5 0-9" stroke="#B9A894" stroke-width="1.6" fill="none"></path><path d="M417 258 q0-38 17-38 q17 0 17 38z" fill="#D9A440"></path><circle cx="434" cy="208" r="13" fill="#7A4B2E"></circle><path d="M509 258 q0-38 17-38 q17 0 17 38z" fill="#3B3B3B"></path><circle cx="526" cy="208" r="13" fill="#F0C9A6"></circle><rect x="420" y="256" width="28" height="6" rx="2" fill="#6B4A33"></rect><rect x="422" y="262" width="4" height="30" fill="#6B4A33"></rect><rect x="442" y="262" width="4" height="30" fill="#6B4A33"></rect><rect x="512" y="256" width="28" height="6" rx="2" fill="#6B4A33"></rect><rect x="514" y="262" width="4" height="30" fill="#6B4A33"></rect><rect x="534" y="262" width="4" height="30" fill="#6B4A33"></rect><rect x="446" y="244" width="68" height="8" rx="3" fill="#7B5236"></rect><rect x="477" y="252" width="6" height="48" fill="#7B5236"></rect><rect x="462" y="234" width="11" height="10" rx="2" fill="#FFFFFF"></rect><rect x="488" y="234" width="11" height="10" rx="2" fill="#FFFFFF"></rect><path d="M467 230 q3-5 0-9 M493 230 q3-5 0-9" stroke="#B9A894" stroke-width="1.6" fill="none"></path><g transform="translate(560 214)"><path d="M-17 54 q0-40 17-40 q17 0 17 40z" fill="#1A73E8"></path><circle cx="0" cy="0" r="13" fill="#E9B98F"></circle><rect x="-24" y="18" width="12" height="20" rx="2.5" fill="#222"></rect></g></svg></div>
+        <div class="ba__scene"><img src="img/mape/pun.webp" alt="Pun kafić: gosti za stolovima" width="1200" height="660" loading="lazy" decoding="async"></div>
       </figure>
     </div>
     <div class="cval" style="margin:24px 0 14px"><div data-valuta></div></div>
     <div class="pk pk--2">
       <article class="pkc">
+        <div class="pkc__ph"><img src="img/mape/telefon.webp" alt="" width="1200" height="600" loading="lazy" decoding="async"></div>
         <div class="pkc__h"><h3>Osnovna</h3></div>
         <div class="pkc__p">6.000<small>din</small></div>
         <p class="pkc__d"><b style="color:var(--ink)">Sređena kartica.</b> Za lokal koji ima dobre fotografije, a kartica mu je prazna ili zastarela.</p>
@@ -775,6 +809,7 @@ body{overflow-x:clip}
         <a class="btn btn--line" href="https://wa.me/381621892689?text=Zdravo%21%20Zanima%20me%20Osnovna%20kartica%20na%20Google%20i%20Apple%20mapama%20%286.000%20din%29.">Izaberite Osnovnu</a>
       </article>
       <article class="pkc pkc--top">
+        <div class="pkc__ph"><img src="img/mape/aparat.webp" alt="" width="1200" height="600" loading="lazy" decoding="async"></div>
         <div class="pkc__h"><h3>Puna</h3><span class="pkc__b">Sa fotografisanjem</span></div>
         <div class="pkc__p">10.000<small>din</small></div>
         <p class="pkc__d"><b style="color:var(--ink)">Kartica koja prodaje.</b> Dolazimo u lokal, slikamo i sređujemo sve, da gost odmah vidi zašto da uđe.</p>
@@ -783,9 +818,11 @@ body{overflow-x:clip}
         <a class="btn btn--ink" href="https://wa.me/381621892689?text=Zdravo%21%20Zanima%20me%20Puna%20kartica%20na%20Google%20i%20Apple%20mapama%20%2810.000%20din%29.">Izaberite Punu</a>
       </article>
     </div>
-    <p class="note pk__n"><b>Kartica ostaje vaša.</b> Vodi se na vaš Google nalog, a mi je uređujemo kao upravnici. Google sam proverava vlasništvo, što traje od nekoliko dana do par nedelja i ne zavisi od nas. Mesto u pretrazi ne garantujemo: niko ga ne može garantovati.</p>
     <p data-kurs></p>
-    <p class="note"><b>Ilustracija.</b> Kafić Ugao, ocena i broj recenzija su primer, ne pravi podaci. Recenzije ne kupujemo i ne pišemo umesto gostiju: ostavljaju ih vaši gosti.</p>
+    <div class="notes">
+      <p class="note"><b>Kartica ostaje vaša.</b> Vodi se na vaš Google nalog, a mi je uređujemo kao upravnici. Google sam proverava vlasništvo, što traje od nekoliko dana do par nedelja i ne zavisi od nas. Mesto u pretrazi ne garantujemo: niko ga ne može garantovati.</p>
+      <p class="note"><b>Ilustracija.</b> Kafić Ugao, fotografije, ocena i broj recenzija su primer, ne pravi podaci. Recenzije ne kupujemo i ne pišemo umesto gostiju: ostavljaju ih vaši gosti.</p>
+    </div>
   </section>
   </div>
   <div class="panel" id="p-stalci" role="tabpanel" aria-labelledby="t-stalci" hidden>
@@ -995,6 +1032,7 @@ function show(k,scroll){
 [].forEach.call(document.querySelectorAll('[role=tablist]'),function(l){l.addEventListener('keydown',function(e){var bs=[].slice.call(l.querySelectorAll('[data-t]')),i=bs.indexOf(document.activeElement);if(i<0)return;var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();var n=bs[(i+d+bs.length)%bs.length];n.focus();n.click()})});
 function fromHash(scroll){var h=location.hash.slice(1);var k=keys.indexOf(h)>=0?h:alias[h];if(!k)return;show(k,false);if(scroll){var el=document.getElementById(h);if(keys.indexOf(h)>=0)el=document.querySelector('.tb2');setTimeout(function(){el&&el.scrollIntoView()},0)}}
 window.addEventListener('hashchange',function(){fromHash(true)});fromHash(true);
+var ba=document.getElementById('prePosle');if(ba&&'IntersectionObserver' in window){var bo=new IntersectionObserver(function(es){if(es[0].isIntersecting){ba.classList.add('ide');bo.disconnect()}},{rootMargin:'0px 0px -25% 0px'});bo.observe(ba)}
 var ht=document.querySelector('.tabs'),tb=document.querySelector('.tb2');if(ht&&tb&&'IntersectionObserver' in window){new IntersectionObserver(function(es){tb.classList.toggle('off',es[0].isIntersecting)}).observe(ht)}
 var f=document.getElementById('ordForm');
 if(f){f.addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('oLokal').value.trim(),q=parseInt(document.getElementById('oKom').value,10),err=document.getElementById('ordErr');
